@@ -286,12 +286,12 @@ Estado SST: [ ]
 20. lib32 zstd
 Paquete: lib32-zstd
 Repositorio: multilib
-Versión: 1.5.7-2
+Versión: 1.6.0-1
 Arquitectura: x86_64
 Descripción: Zstandard - Fast real-time compression algorithm (32-bit)
 Upstream: https://facebook.github.io/zstd/
 Licencia: BSD-3-Clause, GPL-2.0-only
-Dependencias: zstd, lib32-glibc
+Dependencias: zstd, lib32-glibc, lib32-xz, lib32-zlib
 Opcionales: —
 Compilación: cmake, gtest, ninja
 Pruebas: —
