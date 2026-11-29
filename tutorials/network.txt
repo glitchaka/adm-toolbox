@@ -31,6 +31,8 @@ Sin argumentos:
 3. Conexiones
 
   net connections
+  notsh connections --established --remote
+  notsh connections --established --remote --csv
   net connections --established
   net connections --state LISTENING
   net connections --pid PID
@@ -46,6 +48,8 @@ Sin argumentos:
 Muestra protocolo, local, remoto, estado, PID propietario y nombre del proceso. Los filtros se pueden combinar; no hay límite de 50 registros. --established equivale al filtro TCP ESTABLISHED de netstat.
 Disponibilidad: los filtros nuevos y sys groups requieren la próxima versión de SST que los incluya; no están presentes en blue.11.
 
+
+La opción --remote separa la IP remota y el puerto, e incluye PID y programa propietario. Se usa con --established para reproducir la consulta de destinos TCP establecidos sin PowerShell. Esta opción requiere la próxima versión de SST; no está disponible en blue.11.
 
 4. Rutas
 
