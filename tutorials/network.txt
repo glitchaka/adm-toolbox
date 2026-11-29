@@ -53,7 +53,7 @@ Disponibilidad: los filtros nuevos y sys groups requieren la próxima versión d
 
 La opción --remote separa la IP remota y el puerto, e incluye PID y programa propietario. Se usa con --established para reproducir la consulta de destinos TCP establecidos sin PowerShell. Esta opción requiere la próxima versión de SST; no está disponible en blue.11.
 
-Las consultas net connections y net established muestran hasta 12 registros por página, con total y número de página cuando existen más resultados. --page N consulta otra página de una nueva instantánea; --all muestra el listado completo. CSV y JSON exportan todas las coincidencias.
+net connections y net established abren una tabla interactiva que se adapta al espacio visible. Flechas y PgUp/PgDn permiten recorrer todos los registros de una instantánea; Esc cierra la tabla. --all muestra texto completo; CSV y JSON exportan todas las coincidencias.
 
 4. Rutas
 
