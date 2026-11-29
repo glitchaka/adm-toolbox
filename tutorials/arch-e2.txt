@@ -1,14 +1,14 @@
 1. bitcoin daemon
 Paquete: bitcoin-daemon
 Repositorio: extra
-Versión: 32.1-1
+Versión: 32.1-2
 Arquitectura: x86_64
 Descripción: Fully validating Bitcoin peer-to-peer network node - daemon
 Upstream: https://bitcoin.org/en/wallets/desktop/linux/bitcoincore/
 Licencia: MIT
 Dependencias: bitcoin-tx, capnproto, libcapnp.so=1.5.0-64, libcapnp-rpc.so=1.5.0-64, glibc, libevent, libgcc, libstdc++, libstdc++.so=6-64, sqlite, libsqlite3.so=0-64
 Opcionales: —
-Compilación: gcc15, boost, capnproto, cmake, capnproto, libevent, libgcc, libstdc++, qrencode, qt6-base, qt6-tools, sqlite
+Compilación: boost, capnproto, cmake, capnproto, libevent, libgcc, libstdc++, qrencode, qt6-base, qt6-tools, sqlite
 Pruebas: python
 Proporciona: bitcoin-cli
 Estado SST: [ ]
@@ -373,22 +373,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. llvm18 libs
-Paquete: llvm18-libs
-Repositorio: extra
-Versión: 18.1.8-2
-Arquitectura: x86_64
-Descripción: LLVM 18 runtime libraries
-Upstream: https://llvm.org/
-Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: gcc-libs, zlib, zstd, libffi, libedit, ncurses, libxml2
-Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, ncurses, libxml2, python
-Pruebas: python-psutil
-Proporciona: —
-Estado SST: [ ]
-
-27. lua53 argparse
+26. lua53 argparse
 Paquete: lua53-argparse
 Repositorio: extra
 Versión: 0.7.2-1
@@ -403,7 +388,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. lua54 luarocks build rust mlua
+27. lua54 luarocks build rust mlua
 Paquete: lua54-luarocks-build-rust-mlua
 Repositorio: extra
 Versión: 0.2.7-1
@@ -418,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. mupen64plus
+28. mupen64plus
 Paquete: mupen64plus
 Repositorio: extra
 Versión: 2.6.0-1
@@ -433,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. nvidia utils
+29. nvidia utils
 Paquete: nvidia-utils
 Repositorio: extra
 Versión: 620.73.04-1
@@ -448,7 +433,7 @@ Pruebas: —
 Proporciona: vulkan-driver, opengl-driver, nvidia-libgl
 Estado SST: [ ]
 
-31. ocaml result
+30. ocaml result
 Paquete: ocaml-result
 Repositorio: extra
 Versión: 1.5-17
@@ -463,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. openbao plugin secrets nomad
+31. openbao plugin secrets nomad
 Paquete: openbao-plugin-secrets-nomad
 Repositorio: extra
 Versión: 0.1.6-1
@@ -478,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. openscap
+32. openscap
 Paquete: openscap
 Repositorio: extra
 Versión: 1.4.5-4
@@ -493,7 +478,7 @@ Pruebas: perl-xml-parser, perl-xml-xpath
 Proporciona: libopenscap.so=33-64, libopenscap_sce.so=33-64
 Estado SST: [ ]
 
-34. openxr
+33. openxr
 Paquete: openxr
 Repositorio: extra
 Versión: 1.1.60-2
@@ -508,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. pandoc plot
+34. pandoc plot
 Paquete: pandoc-plot
 Repositorio: extra
 Versión: 1.9.2-119
@@ -523,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. perl acme alien dontpanic
+35. perl acme alien dontpanic
 Paquete: perl-acme-alien-dontpanic
 Repositorio: extra
 Versión: 2.7200-9
@@ -538,7 +523,7 @@ Pruebas: perl-inline, perl-inline-c, perl-inline-cpp
 Proporciona: —
 Estado SST: [ ]
 
-37. perl convert uulib
+36. perl convert uulib
 Paquete: perl-convert-uulib
 Repositorio: extra
 Versión: 1.8-6
@@ -553,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. perl eval closure
+37. perl eval closure
 Paquete: perl-eval-closure
 Repositorio: extra
 Versión: 0.14-13
@@ -568,7 +553,7 @@ Pruebas: perl-test-requires, perl-test-fatal, perl-test-output
 Proporciona: —
 Estado SST: [ ]
 
-39. perl object accessor
+38. perl object accessor
 Paquete: perl-object-accessor
 Repositorio: extra
 Versión: 0.48-13
@@ -583,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. perl test fatal
+39. perl test fatal
 Paquete: perl-test-fatal
 Repositorio: extra
 Versión: 0.019-1
@@ -598,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. perl test manifest
+40. perl test manifest
 Paquete: perl-test-manifest
 Repositorio: extra
 Versión: 2.026-1
@@ -613,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. postfix mongodb
+41. postfix mongodb
 Paquete: postfix-mongodb
 Repositorio: extra
 Versión: 3.11.8-1
@@ -628,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python flask marshmallow
+42. python flask marshmallow
 Paquete: python-flask-marshmallow
 Repositorio: extra
 Versión: 1.5.0-1
@@ -643,7 +628,7 @@ Pruebas: python-flask-sqlalchemy, python-marshmallow-sqlalchemy, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python i3ipc
+43. python i3ipc
 Paquete: python-i3ipc
 Repositorio: extra
 Versión: 2.2.1-9
@@ -658,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. python opentelemetry instrumentation falcon
+44. python opentelemetry instrumentation falcon
 Paquete: python-opentelemetry-instrumentation-falcon
 Repositorio: extra
 Versión: 0.66b2-1
@@ -673,7 +658,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-46. python osc lib
+45. python osc lib
 Paquete: python-osc-lib
 Repositorio: extra
 Versión: 4.7.1-1
@@ -688,7 +673,7 @@ Pruebas: python-fixtures, python-requests-mock, python-stestr, python-testtools
 Proporciona: —
 Estado SST: [ ]
 
-47. python proton vpn local agent
+46. python proton vpn local agent
 Paquete: python-proton-vpn-local-agent
 Repositorio: extra
 Versión: 1.6.3-1
@@ -703,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. qemu system ppc firmware
+47. qemu system ppc firmware
 Paquete: qemu-system-ppc-firmware
 Repositorio: extra
 Versión: 11.1.3-1
@@ -718,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. qhull
+48. qhull
 Paquete: qhull
 Repositorio: extra
 Versión: 2020.2-6
@@ -733,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. ruby protocol http1
+49. ruby protocol http1
 Paquete: ruby-protocol-http1
 Repositorio: extra
 Versión: 0.41.1-1
@@ -748,7 +733,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bake-test-external, ruby-bundler, ruby-
 Proporciona: —
 Estado SST: [ ]
 
-51. sigutils
+50. sigutils
 Paquete: sigutils
 Repositorio: extra
 Versión: 0.3.0-5
@@ -763,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. soapyaudio
+51. soapyaudio
 Paquete: soapyaudio
 Repositorio: extra
 Versión: 0.2.0-1
@@ -778,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. sweeper
+52. sweeper
 Paquete: sweeper
 Repositorio: extra
 Versión: 26.08.3-1
@@ -793,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. switchboard plug online accounts
+53. switchboard plug online accounts
 Paquete: switchboard-plug-online-accounts
 Repositorio: extra
 Versión: 8.0.2-4
@@ -808,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. unicode cldr annotations
+54. unicode cldr annotations
 Paquete: unicode-cldr-annotations
 Repositorio: extra
 Versión: 49-1
@@ -823,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. wasm component ld
+55. wasm component ld
 Paquete: wasm-component-ld
 Repositorio: extra
 Versión: 0.5.31-1
@@ -838,7 +823,7 @@ Pruebas: rust-wasm
 Proporciona: —
 Estado SST: [ ]
 
-57. xfce4 generic slider
+56. xfce4 generic slider
 Paquete: xfce4-generic-slider
 Repositorio: extra
 Versión: 1.1.0-1
@@ -853,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. yosys
+57. yosys
 Paquete: yosys
 Repositorio: extra
 Versión: 0.66-1
