@@ -31,11 +31,21 @@ Sin argumentos:
 3. Conexiones
 
   net connections
+  net connections --established
+  net connections --state LISTENING
+  net connections --pid PID
+  net connections --process NOMBRE
+  net connections --tcp
+  net connections --udp
+  net connections --established --csv
+  net connections --json
   notsh ss
   notsh socket
   notsh sockets
 
-Muestra protocolo, local, remoto, estado y PID propietario.
+Muestra protocolo, local, remoto, estado, PID propietario y nombre del proceso. Los filtros se pueden combinar; no hay límite de 50 registros. --established equivale al filtro TCP ESTABLISHED de netstat.
+Disponibilidad: los filtros nuevos y sys groups requieren la próxima versión de SST que los incluya; no están presentes en blue.11.
+
 
 4. Rutas
 
