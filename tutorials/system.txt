@@ -82,6 +82,15 @@ Por nombre termina coincidencias del nombre de proceso. --tree/-t incluye descen
 
 --impact es una vista de seguridad/rendimiento: correlaciona servicios con PID, CPU y RAM; no recomienda deshabilitarlos.
 
+5.1. Consulta exacta por PID (próxima revisión)
+
+  ps 12996
+  sys processes --pid 12996
+  process info 12996
+  ps 12996 --csv
+
+Devuelve nombre, PID, sesión e ID de sesión si son accesibles, memoria KiB, PPID y CPU. Sin tasklist.exe. Si el PID no existe devuelve error, no procesos relacionados.
+
 6. Usuarios
 
   sys users
