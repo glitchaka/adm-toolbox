@@ -31,8 +31,8 @@ Sin argumentos:
 3. Conexiones
 
   net connections
-  notsh connections --established --remote
-  notsh connections --established --remote --csv
+  net established
+  net established --csv
   net connections --established
   net connections --state LISTENING
   net connections --pid PID
