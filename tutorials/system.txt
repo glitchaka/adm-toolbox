@@ -88,6 +88,13 @@ Por nombre termina coincidencias del nombre de proceso. --tree/-t incluye descen
   sys users USUARIO
   sys users --domain
   sys users USUARIO --domain
+  sys users --csv
+  sys users USUARIO --json
+
+En la revisión en desarrollo, la consulta de cuentas usa Win32 NetAPI, no net.exe. No confundir las cuentas SAM con las carpetas de perfiles.
+
+Las funciones nativas nuevas requieren una versión de SST posterior a blue.11; todavía no están publicadas.
+
 
 6.1. Grupos locales y miembros (solo consulta)
 
@@ -99,6 +106,17 @@ Por nombre termina coincidencias del nombre de proceso. --tree/-t incluye descen
 Enumera grupos locales o los miembros directos de un grupo por su nombre real en Windows. No modifica permisos ni pertenencias. No expande grupos de dominio anidados.
 
 Disponibilidad: los filtros nuevos y sys groups requieren la próxima versión de SST que los incluya; no están presentes en blue.11.
+
+6.2. Prefetch (inventario, solo lectura)
+
+  sys prefetch
+  sys prefetch OUTLOOK
+  sys prefetch --csv
+  sys prefetch --json
+
+Lista archivos .pf, tamaño y última modificación UTC. No interpreta aún el contenido PF/MAM ni atribuye la modificación a una ejecución.
+
+Las funciones nativas nuevas requieren una versión de SST posterior a blue.11; todavía no están publicadas.
 
 7. Impresoras
 
