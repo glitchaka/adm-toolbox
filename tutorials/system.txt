@@ -89,6 +89,17 @@ Por nombre termina coincidencias del nombre de proceso. --tree/-t incluye descen
   sys users --domain
   sys users USUARIO --domain
 
+6.1. Grupos locales y miembros (solo consulta)
+
+  sys groups
+  sys groups "Administradores"
+  sys groups --csv
+  sys groups "Administradores" --json
+
+Enumera grupos locales o los miembros directos de un grupo por su nombre real en Windows. No modifica permisos ni pertenencias. No expande grupos de dominio anidados.
+
+Disponibilidad: los filtros nuevos y sys groups requieren la próxima versión de SST que los incluya; no están presentes en blue.11.
+
 7. Impresoras
 
   sys printers
