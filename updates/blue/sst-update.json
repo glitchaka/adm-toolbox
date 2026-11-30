@@ -1,27 +1,32 @@
 {
   "schema": 1,
-  "version": "0.1.14-blue.11",
+  "version": "0.1.15-blue.2",
   "channel": "blue",
-  "published_at": "2026-11-27T01:10:31.8542668+00:00",
-  "asset_url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.14-blue.11/sst.exe",
-  "sha256": "8e8137bcebd51f5e1cbd9287b101ac0c6afd2319c7288458601ad4c4026b8821",
-  "size": 61690880,
-  "updater_asset_url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.14-blue.11/sst-updater.exe",
-  "updater_sha256": "f65b2cb075abdfb3223c4cc2e74d135e379a839589f125470275161b17025f66",
+  "published_at": "2026-11-29T23:55:33.5861720+00:00",
+  "asset_url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.15-blue.2/sst.exe",
+  "sha256": "fefcd097038b5fd1feeecaeee5ae8c9939b2a9183957eb5e7356d7de0f02b0b7",
+  "size": 64150528,
+  "updater_asset_url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.15-blue.2/sst-updater.exe",
+  "updater_sha256": "02e6c96f286156b1d00c071ff6fbebd5814e3fefe671b9cd1c2d7de5805651e9",
   "updater_size": 433664,
   "changes": [
-    "Restaura la isla superior exactamente al diseño de la versión .7: privilegios, reloj, CPU/RAM en texto y controles originales.",
-    "Traslada los indicadores radiales, anillo y escalas al área de contenido de la terminal, vinculados a métricas de los comandos y al monitor de procesos.",
-    "Mantiene los datos existentes de sys info y agrega mediciones de CPU y RAM en porcentaje.",
-    "Conserva el fondo, logotipo, paletas y controles de ventana.",
-    "Evita regenerar todas las dependencias al sincronizar el número de versión."
+    "Correcciones de presentación: escalas lineales de CPU y RAM, anillos reservados a esperas reales, eliminación de la línea inferida y jerarquía de salida compacta.",
+    "Selector de paletas con muestras de colores originales y vista previa sin guardar hasta confirmar.",
+    "Configuración compacta, alineación de cuentas locales y eliminación de encabezados redundantes.",
+    "Conversión de la salida localizada de ipconfig desde la página de códigos OEM de Windows a UTF-8, tanto en consola interactiva como en captura directa.",
+    "`sys tasks`, `task list` y `task show`: consultas Task Scheduler 2.0 COM, detalle, XML y exportación.",
+    "`notsh dns`: consultas DNS directas UDP/TCP, tipos A, AAAA, PTR, CNAME, MX, TXT, SRV, NS y SOA, TTL y servidor explícito.",
+    "`sys resources`: CPU, RAM, E/S, red ETW y conexiones por proceso; vista interactiva y exportación.",
+    "`sys perf`: objetos, contadores, instancias y muestreo PDH.",
+    "`sys prefetch`: lectura SCCA/PF y MAM, fechas internas, ejecuciones y referencias.",
+    "Ayudas, README, autocompletado y CSV/JSON de las consultas nuevas."
   ],
   "setup": {
-    "name": "SST-Setup-0.1.14-blue.11.exe",
-    "url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.14-blue.11/SST-Setup-0.1.14-blue.11.exe",
-    "sha256": "d537955517a5479d72cfe1158dcc0d745754a8dead98492c825e979a037eedaa",
-    "size": 70879667,
+    "name": "SST-Setup-0.1.15-blue.2.exe",
+    "url": "https://github.com/glitchaka/sst-blueversion/releases/download/v0.1.15-blue.2/SST-Setup-0.1.15-blue.2.exe",
+    "sha256": "f62b5d938d6925a60b70cce75394b1c4d9fb8bf6493126dd149f0f3c66d4d3c9",
+    "size": 73340047,
     "single_use": true,
-    "package_id": "9a5572028f79286ed7adb25ecc01ba52"
+    "package_id": "4d36e440413c52300c5c85947862b6a3"
   }
 }
