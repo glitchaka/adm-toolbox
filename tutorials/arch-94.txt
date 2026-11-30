@@ -316,12 +316,12 @@ Estado SST: [ ]
 22. pdal
 Paquete: pdal
 Repositorio: extra
-Versión: 2.10.1-2
+Versión: 2.10.2-1
 Arquitectura: x86_64
 Descripción: A C++ library for translating and manipulating point cloud data
 Upstream: http://www.pdal.io
-Licencia: BSD
-Dependencias: gdal, libgeotiff, jsoncpp
+Licencia: BSD-3-Clause
+Dependencias: gdal, libgeotiff, jsoncpp, proj, glibc, curl, libstdc++, zlib, openssl, libxml2, libgcc
 Opcionales: python-numpy: for the Python plugin, sqlite: for the sqlite plugin, postgresql-libs: for the postgresql plugin
 Compilación: cmake, python, python-numpy, ninja, postgresql-libs
 Pruebas: —

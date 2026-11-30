@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n oc
 Paquete: firefox-developer-edition-i18n-oc
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: Occitan language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. linux hardened headers
 Paquete: linux-hardened-headers
 Repositorio: extra
-Versión: 7.3.6.hardened1-1
+Versión: 7.3.6.hardened1-2
 Arquitectura: x86_64
 Descripción: Headers and scripts for building modules for the Security-Hardened Linux kernel
 Upstream: https://github.com/anthraxx/linux-hardened
@@ -736,12 +736,12 @@ Estado SST: [ ]
 50. rocm flang
 Paquete: rocm-flang
 Repositorio: extra
-Versión: 2:10.1-6
+Versión: 2:10.2-1
 Arquitectura: x86_64
 Descripción: Radeon Open Compute - Fortran compiler
 Upstream: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: rocm-llvm=2:10.1-6, rocm-llvm-libs, rocm-mlir-libs, gcc-libs, glibc, libgcc, libstdc++
+Dependencias: rocm-llvm=2:10.2-1, rocm-llvm-libs, rocm-mlir-libs, gcc-libs, glibc, libgcc, libstdc++
 Opcionales: rocm-openmp: OpenMP GPU offloading from Fortran
 Compilación: git, cmake, python, ninja, clang, rocm-core, rocm-cmake, perl, gcc-libs, zlib, zstd, libffi, libedit, ncurses, libxml2, patchelf, robin-map
 Pruebas: —

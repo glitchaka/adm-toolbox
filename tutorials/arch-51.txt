@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n rm
 Paquete: firefox-developer-edition-i18n-rm
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: Romansh language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -406,12 +406,12 @@ Estado SST: [ ]
 28. libkrun
 Paquete: libkrun
 Repositorio: extra
-Versión: 1.19.8-2
+Versión: 1.19.8-3
 Arquitectura: x86_64
 Descripción: A dynamic library providing Virtualization-based process isolation capabilities
 Upstream: https://github.com/containers/libkrun
 Licencia: Apache-2.0
-Dependencias: glibc, libgcc, zstd, bzip2, libkrunfw, libpipewire, virglrenderer
+Dependencias: glibc, libgcc, zstd, bzip2, libkrunfw5, libpipewire, virglrenderer
 Opcionales: —
 Compilación: cargo, patchelf, clang
 Pruebas: —
@@ -751,7 +751,7 @@ Estado SST: [ ]
 51. rocm language runtime
 Paquete: rocm-language-runtime
 Repositorio: extra
-Versión: 10.1-1
+Versión: 10.2-1
 Arquitectura: any
 Descripción: ROCm runtime
 Upstream: https://rocm.docs.amd.com/en/latest/

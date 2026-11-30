@@ -31,12 +31,12 @@ Estado SST: [ ]
 3. firefox developer edition i18n en ca
 Paquete: firefox-developer-edition-i18n-en-ca
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: English (Canadian) language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -46,12 +46,12 @@ Estado SST: [ ]
 4. firefox developer edition i18n es cl
 Paquete: firefox-developer-edition-i18n-es-cl
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: Spanish (Chile) language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -436,7 +436,7 @@ Estado SST: [ ]
 30. python icecream
 Paquete: python-icecream
 Repositorio: extra
-Versión: 2.2.0-1
+Versión: 2.3.0-1
 Arquitectura: any
 Descripción: Sweet and creamy print debugging
 Upstream: https://github.com/gruns/icecream
@@ -448,7 +448,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. python librosa
+31. python latexcodec
+Paquete: python-latexcodec
+Repositorio: extra
+Versión: 3.0.1-3
+Arquitectura: any
+Descripción: A lexer and codec to work with LaTeX code in Python
+Upstream: https://github.com/mcmtroffaes/latexcodec
+Licencia: MIT
+Dependencias: python
+Opcionales: —
+Compilación: git, python-build, python-installer, python-setuptools
+Pruebas: python-pytest
+Proporciona: —
+Estado SST: [ ]
+
+32. python librosa
 Paquete: python-librosa
 Repositorio: extra
 Versión: 1.0.1-1
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. python openrazer
+33. python openrazer
 Paquete: python-openrazer
 Repositorio: extra
 Versión: 3.12.4-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. python packageurl python
+34. python packageurl python
 Paquete: python-packageurl-python
 Repositorio: extra
 Versión: 0.17.6-1
@@ -493,7 +508,7 @@ Pruebas: python-pytest, python-pydantic
 Proporciona: —
 Estado SST: [ ]
 
-34. python pixelmatch
+35. python pixelmatch
 Paquete: python-pixelmatch
 Repositorio: extra
 Versión: 0.4.0-1
@@ -508,7 +523,7 @@ Pruebas: libpng, python-pytest, python-pytest-benchmark
 Proporciona: —
 Estado SST: [ ]
 
-35. python pudb
+36. python pudb
 Paquete: python-pudb
 Repositorio: extra
 Versión: 2026.1-1
@@ -523,7 +538,7 @@ Pruebas: python-pytest, python-pytest-mock
 Proporciona: —
 Estado SST: [ ]
 
-36. python pyscreenshot
+37. python pyscreenshot
 Paquete: python-pyscreenshot
 Repositorio: extra
 Versión: 3.1-9
@@ -538,7 +553,7 @@ Pruebas: python-pytest, python-pyvirtualdisplay, python-pillow, python-path.py, 
 Proporciona: —
 Estado SST: [ ]
 
-37. python pytest recording
+38. python pytest recording
 Paquete: python-pytest-recording
 Repositorio: extra
 Versión: 0.15.0-1
@@ -553,7 +568,7 @@ Pruebas: python-pytest-httpbin, python-pytest-mock, python-requests, python-werk
 Proporciona: —
 Estado SST: [ ]
 
-38. python pyxbe
+39. python pyxbe
 Paquete: python-pyxbe
 Repositorio: extra
 Versión: 1.0.4-1
@@ -568,7 +583,7 @@ Pruebas: python-pytest, python-pytest-cov
 Proporciona: —
 Estado SST: [ ]
 
-39. python pyxdg
+40. python pyxdg
 Paquete: python-pyxdg
 Repositorio: extra
 Versión: 0.28-8
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: python-xdg
 Estado SST: [ ]
 
-40. python standard cgi
+41. python standard cgi
 Paquete: python-standard-cgi
 Repositorio: extra
 Versión: 3.13.0-4
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: python-standard-cgi, python-cgi
 Estado SST: [ ]
 
-41. qcoro
+42. qcoro
 Paquete: qcoro
 Repositorio: extra
 Versión: 0.13.0-2
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: qcoro-qt6
 Estado SST: [ ]
 
-42. qmapshack
+43. qmapshack
 Paquete: qmapshack
 Repositorio: extra
 Versión: 1.21.1-1
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. ruby async rest
+44. ruby async rest
 Paquete: ruby-async-rest
 Repositorio: extra
 Versión: 0.20.0-1
@@ -643,7 +658,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bake-test-external, ruby-bundler, ruby-
 Proporciona: —
 Estado SST: [ ]
 
-44. ruby minitest
+45. ruby minitest
 Paquete: ruby-minitest
 Repositorio: extra
 Versión: 5.27.0-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. rust analyzer
+46. rust analyzer
 Paquete: rust-analyzer
 Repositorio: extra
 Versión: 20260907-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. skanlite
+47. skanlite
 Paquete: skanlite
 Repositorio: extra
 Versión: 26.08.3-1
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. tesseract data jav
+48. tesseract data jav
 Paquete: tesseract-data-jav
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-48. vlc plugin chromecast
+49. vlc plugin chromecast
 Paquete: vlc-plugin-chromecast
 Repositorio: extra
 Versión: 3.0.24-4
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. wf recorder
+50. wf recorder
 Paquete: wf-recorder
 Repositorio: extra
 Versión: 0.6.0-2
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. xdg desktop portal gnome
+51. xdg desktop portal gnome
 Paquete: xdg-desktop-portal-gnome
 Repositorio: extra
 Versión: 51.0-2
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: xdg-desktop-portal-impl
 Estado SST: [ ]
 
-51. xkbsel
+52. xkbsel
 Paquete: xkbsel
 Repositorio: extra
 Versión: 0.13-12
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. xorg xpr
+53. xorg xpr
 Paquete: xorg-xpr
 Repositorio: extra
 Versión: 1.2.1-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. zita at1
+54. zita at1
 Paquete: zita-at1
 Repositorio: extra
 Versión: 0.8.2-2

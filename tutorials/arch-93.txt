@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. ansible navigator
 Paquete: ansible-navigator
 Repositorio: extra
-Versión: 26.11.0-1
+Versión: 26.11.1-1
 Arquitectura: any
 Descripción: A text-based user interface (TUI) for Ansible
 Upstream: https://github.com/ansible/ansible-navigator
@@ -571,7 +571,7 @@ Estado SST: [ ]
 39. python json rpc
 Paquete: python-json-rpc
 Repositorio: extra
-Versión: 1.15.0-1
+Versión: 1.15.1-1
 Arquitectura: any
 Descripción: JSON-RPC transport realisation
 Upstream: https://github.com/pavlov99/json-rpc
@@ -579,7 +579,7 @@ Licencia: MIT
 Dependencias: python
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
-Pruebas: python-pytest
+Pruebas: python-django, python-flask, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
@@ -631,14 +631,14 @@ Estado SST: [ ]
 43. python pykka
 Paquete: python-pykka
 Repositorio: extra
-Versión: 4.4.2-1
+Versión: 4.5.0-1
 Arquitectura: any
 Descripción: Easy to use concurrency abstractions for Python using the actor model
 Upstream: http://pykka.readthedocs.org/
 Licencia: Apache-2.0
 Dependencias: python
-Opcionales: python-gevent: Use gevent based actors from pykka.gevent
-Compilación: python-build, python-installer, python-hatchling
+Opcionales: —
+Compilación: git, python-build, python-installer, python-hatchling
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

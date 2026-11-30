@@ -1,14 +1,14 @@
 1. biome
 Paquete: biome
 Repositorio: extra
-Versión: 2.6.8-1
+Versión: 2.6.9-1
 Arquitectura: x86_64
 Descripción: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
 Upstream: https://biomejs.dev
 Licencia: MIT
-Dependencias: glibc, libgcc
+Dependencias: glibc, jemalloc, libgcc, libjemalloc.so=2-64
 Opcionales: —
-Compilación: cargo
+Compilación: cargo, lld
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -76,12 +76,12 @@ Estado SST: [ ]
 6. firefox developer edition i18n tg
 Paquete: firefox-developer-edition-i18n-tg
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: Tajik language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -826,7 +826,7 @@ Estado SST: [ ]
 56. workrave
 Paquete: workrave
 Repositorio: extra
-Versión: 1.11.5-1
+Versión: 1.11.6-1
 Arquitectura: x86_64
 Descripción: Assist in the recovery and prevention of Repetitive Strain Injury (RSI)
 Upstream: https://workrave.org/

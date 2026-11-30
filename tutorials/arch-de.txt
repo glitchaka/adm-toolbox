@@ -406,14 +406,14 @@ Estado SST: [ ]
 28. python django q2
 Paquete: python-django-q2
 Repositorio: extra
-Versión: 1.10.0-1
+Versión: 1.11.0-1
 Arquitectura: any
 Descripción: A multiprocessing distributed task queue for Django
 Upstream: https://github.com/django-q2/django-q2
 Licencia: MIT
 Dependencias: python-django, python-django-picklefield
-Opcionales: python-blessed: Display the statistics in the terminal, python-setproctitle: customize the proctitle, python-hiredis: redis support, python-boto3: Amazon Simple Queue Service message queue support, python-psutil: resource usage limit support, python-pymongo: MongoDB as a message broker support
-Compilación: python-build, python-installer, python-poetry-core
+Opcionales: python-blessed: Display the statistics in the terminal, python-croniter: Schedule tasks with cron expressions, python-setproctitle: customize the proctitle, python-hiredis: redis support, python-boto3: Amazon Simple Queue Service message queue support, python-psutil: resource usage limit support, python-pymongo: MongoDB as a message broker support
+Compilación: git, python-build, python-installer, python-uv-build
 Pruebas: —
 Proporciona: python-django-q
 Estado SST: [ ]

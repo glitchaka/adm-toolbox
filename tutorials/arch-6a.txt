@@ -406,7 +406,7 @@ Estado SST: [ ]
 28. opendeck
 Paquete: opendeck
 Repositorio: extra
-Versión: 2.14.2-2
+Versión: 2.14.3-1
 Arquitectura: x86_64
 Descripción: A desktop application that provides functionality for stream controller devices
 Upstream: https://github.com/nekename/OpenDeck
@@ -538,7 +538,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. python bracex
+37. python apt
+Paquete: python-apt
+Repositorio: extra
+Versión: 3.1.0-2
+Arquitectura: x86_64
+Descripción: Python interface to libapt-pkg
+Upstream: https://salsa.debian.org/apt-team/python-apt
+Licencia: GPL-2.0-or-later
+Dependencias: apt, glibc, libgcc, libgcc_s.so=1-64, libstdc++, libstdc++.so=6-64, python
+Opcionales: —
+Compilación: python-build, python-installer, python-setuptools, python-wheel
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+38. python bracex
 Paquete: python-bracex
 Repositorio: extra
 Versión: 3.2.4-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. python cookiecutter
+39. python cookiecutter
 Paquete: python-cookiecutter
 Repositorio: extra
 Versión: 2.7.1-1
@@ -568,7 +583,7 @@ Pruebas: python-freezegun, python-pytest, python-pytest-mock
 Proporciona: —
 Estado SST: [ ]
 
-39. python ipip ipdb
+40. python ipip ipdb
 Paquete: python-ipip-ipdb
 Repositorio: extra
 Versión: 1.6.1-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. python pooch
+41. python pooch
 Paquete: python-pooch
 Repositorio: extra
 Versión: 1.9.0-1
@@ -598,10 +613,10 @@ Pruebas: python-pytest, python-pytest-httpserver
 Proporciona: —
 Estado SST: [ ]
 
-41. python tensile
+42. python tensile
 Paquete: python-tensile
 Repositorio: extra
-Versión: 10.1-2
+Versión: 10.2-1
 Arquitectura: any
 Descripción: benchmark-driven backend libraries for general matrix-matrix multiplications
 Upstream: https://rocm.docs.amd.com/projects/Tensile/en/latest/
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. qrcodegen cmake
+43. qrcodegen cmake
 Paquete: qrcodegen-cmake
 Repositorio: extra
 Versión: 1.8.0-5
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: qrcodegen
 Estado SST: [ ]
 
-43. restic
+44. restic
 Paquete: restic
 Repositorio: extra
 Versión: 0.20.0-1
@@ -643,7 +658,7 @@ Pruebas: fuse2
 Proporciona: —
 Estado SST: [ ]
 
-44. rhvoice language english
+45. rhvoice language english
 Paquete: rhvoice-language-english
 Repositorio: extra
 Versión: 1.16.5-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. ruby async service
+46. ruby async service
 Paquete: ruby-async-service
 Repositorio: extra
 Versión: 0.25.0-1
@@ -673,7 +688,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bake-test-external, ruby-bundler, ruby-
 Proporciona: —
 Estado SST: [ ]
 
-46. ruby parser
+47. ruby parser
 Paquete: ruby-parser
 Repositorio: extra
 Versión: 3.3.14.0-1
@@ -688,7 +703,7 @@ Pruebas: ruby-erb, ruby-minitest, ruby-simplecov
 Proporciona: —
 Estado SST: [ ]
 
-47. sage data cunningham tables
+48. sage data cunningham tables
 Paquete: sage-data-cunningham_tables
 Repositorio: extra
 Versión: 1.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. slurp
+49. slurp
 Paquete: slurp
 Repositorio: extra
 Versión: 1.5.0-2
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. syslog ng amqp
+50. syslog ng amqp
 Paquete: syslog-ng-amqp
 Repositorio: extra
 Versión: 4.12.0-4
@@ -733,7 +748,7 @@ Pruebas: criterion, python-pytest, python-pytest-mock, qpdf
 Proporciona: —
 Estado SST: [ ]
 
-50. vim spell tet
+51. vim spell tet
 Paquete: vim-spell-tet
 Repositorio: extra
 Versión: 20220628-2
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. viu
+52. viu
 Paquete: viu
 Repositorio: extra
 Versión: 1.6.1-2
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. vulscan
+53. vulscan
 Paquete: vulscan
 Repositorio: extra
 Versión: 2.1-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: nmap-vulscan
 Estado SST: [ ]
 
-53. xorg fonts cyrillic
+54. xorg fonts cyrillic
 Paquete: xorg-fonts-cyrillic
 Repositorio: extra
 Versión: 1.0.4-2

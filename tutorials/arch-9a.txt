@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. firefox developer edition i18n km
 Paquete: firefox-developer-edition-i18n-km
 Repositorio: extra
-Versión: 162.0b3-1
+Versión: 162.0b4-1
 Arquitectura: any
 Descripción: Khmer language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b3
+Dependencias: firefox-developer-edition>=162.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -616,13 +616,13 @@ Estado SST: [ ]
 42. rocm openmp
 Paquete: rocm-openmp
 Repositorio: extra
-Versión: 10.1-1
+Versión: 10.2-1
 Arquitectura: x86_64
 Descripción: Radeon Open Compute - OpenMP host runtime and GPU target offloading
 Upstream: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: rocm-core, rocm-llvm, rocm-device-libs, hsa-rocr, glibc, gcc-libs, zlib, zstd, libffi, libxml2, ncurses
-Opcionales: rocm-flang: Fortran GPU offloading
+Opcionales: rocm-flang: Fortran GPU offloading, python: gpurun, amdsmi: GPU topology for gpurun
 Compilación: git, cmake, ninja, python, perl, rocm-cmake, rocm-flang, rocm-llvm-static, rocm-llvm-headers
 Pruebas: —
 Proporciona: —

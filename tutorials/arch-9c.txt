@@ -538,7 +538,22 @@ Pruebas: —
 Proporciona: libbd_mpath.so=3-64
 Estado SST: [ ]
 
-37. libretro play
+37. libkrunfw5
+Paquete: libkrunfw5
+Repositorio: extra
+Versión: 5.6.4-2
+Arquitectura: x86_64
+Descripción: A dynamic library bundling the guest payload consumed by libkrun (v5)
+Upstream: https://github.com/containers/libkrunfw
+Licencia: GPL-2.0-only, LGPL-2.1-only
+Dependencias: glibc
+Opcionales: —
+Compilación: bc, python-pyelftools, cpio
+Pruebas: —
+Proporciona: libkrunfw=5.6.4
+Estado SST: [ ]
+
+38. libretro play
 Paquete: libretro-play
 Repositorio: extra
 Versión: 20261022.144909.g505dac73149f-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. listenbrainz mpd
+39. listenbrainz mpd
 Paquete: listenbrainz-mpd
 Repositorio: extra
 Versión: 2.6.0-2
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. lua53 cldr
+40. lua53 cldr
 Paquete: lua53-cldr
 Repositorio: extra
 Versión: 0.3.0-3
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. lua53 luaepnf
+41. lua53 luaepnf
 Paquete: lua53-luaepnf
 Repositorio: extra
 Versión: 0.3-10
@@ -598,7 +613,7 @@ Pruebas: lua-lpeg
 Proporciona: lua53-epnf=0.3
 Estado SST: [ ]
 
-41. mate user guide
+42. mate user guide
 Paquete: mate-user-guide
 Repositorio: extra
 Versión: 1.28.0-3
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. perl number compare
+43. perl number compare
 Paquete: perl-number-compare
 Repositorio: extra
 Versión: 0.03-17
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. perl readonly
+44. perl readonly
 Paquete: perl-readonly
 Repositorio: extra
 Versión: 2.05-5
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. php legacy fpm
+45. php legacy fpm
 Paquete: php-legacy-fpm
 Repositorio: extra
 Versión: 8.3.37-1
@@ -658,7 +673,7 @@ Pruebas: procps-ng
 Proporciona: php-fpm-interpreter=8.3
 Estado SST: [ ]
 
-45. pixiewps
+46. pixiewps
 Paquete: pixiewps
 Repositorio: extra
 Versión: 1.4.2-5
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. postgrey
+47. postgrey
 Paquete: postgrey
 Repositorio: extra
 Versión: 1.37-7
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. python cloudpickle
+48. python cloudpickle
 Paquete: python-cloudpickle
 Repositorio: extra
 Versión: 3.1.3-1
@@ -703,10 +718,10 @@ Pruebas: python-pytest, python-psutil, python-tornado, python-numpy
 Proporciona: —
 Estado SST: [ ]
 
-48. python coverage
+49. python coverage
 Paquete: python-coverage
 Repositorio: extra
-Versión: 7.17.5-1
+Versión: 7.18.0-1
 Arquitectura: x86_64
 Descripción: A tool for measuring code coverage of Python programs
 Upstream: https://coverage.readthedocs.io/en/latest/
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. python incremental
+50. python incremental
 Paquete: python-incremental
 Repositorio: extra
 Versión: 24.11.0-1
@@ -733,7 +748,7 @@ Pruebas: python-pytest, python-twisted
 Proporciona: —
 Estado SST: [ ]
 
-50. python pandocfilters
+51. python pandocfilters
 Paquete: python-pandocfilters
 Repositorio: extra
 Versión: 1.5.1-4
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. python pure eval
+52. python pure eval
 Paquete: python-pure-eval
 Repositorio: extra
 Versión: 0.2.3-3
@@ -763,7 +778,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-52. python pycountry
+53. python pycountry
 Paquete: python-pycountry
 Repositorio: extra
 Versión: 24.6.1-5
@@ -778,7 +793,7 @@ Pruebas: python-pytest, python-importlib-metadata
 Proporciona: —
 Estado SST: [ ]
 
-53. python pyspnego
+54. python pyspnego
 Paquete: python-pyspnego
 Repositorio: extra
 Versión: 0.12.4-1
@@ -793,7 +808,7 @@ Pruebas: cython, python-pytest, python-pytest-mock, python-gssapi, python-krb5, 
 Proporciona: —
 Estado SST: [ ]
 
-54. qt5 multimedia
+55. qt5 multimedia
 Paquete: qt5-multimedia
 Repositorio: extra
 Versión: 5.15.19+kde+r2-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. qt5 svg
+56. qt5 svg
 Paquete: qt5-svg
 Repositorio: extra
 Versión: 5.15.19+kde+r5-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. rainfrog
+57. rainfrog
 Paquete: rainfrog
 Repositorio: extra
 Versión: 0.4.7-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. ratty
+58. ratty
 Paquete: ratty
 Repositorio: extra
 Versión: 0.6.0-2
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. retro gtk
+59. retro gtk
 Paquete: retro-gtk
 Repositorio: extra
 Versión: 1.0.2-6
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. rhvoice voice clb
+60. rhvoice voice clb
 Paquete: rhvoice-voice-clb
 Repositorio: extra
 Versión: 1.16.5-1
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. rime essay
+61. rime essay
 Paquete: rime-essay
 Repositorio: extra
 Versión: 0.0.0.20250227-1
@@ -898,10 +913,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. rocwmma
+62. rocwmma
 Paquete: rocwmma
 Repositorio: extra
-Versión: 10.1-1
+Versión: 10.2-1
 Arquitectura: x86_64
 Descripción: Library for accelerating mixed precision matrix multiplication
 Upstream: https://rocm.docs.amd.com/projects/rocWMMA/en/latest/
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. ruby async rspec
+63. ruby async rspec
 Paquete: ruby-async-rspec
 Repositorio: extra
 Versión: 1.17.1-3
@@ -928,7 +943,7 @@ Pruebas: ruby-async, ruby-bake, ruby-bake-test, ruby-bundler, ruby-covered
 Proporciona: —
 Estado SST: [ ]
 
-63. shiboken6 generator
+64. shiboken6 generator
 Paquete: shiboken6-generator
 Repositorio: extra
 Versión: 6.12.0-4
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. snixembed
+65. snixembed
 Paquete: snixembed
 Repositorio: extra
 Versión: 0.3.3-2
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. thunderbird i18n is
+66. thunderbird i18n is
 Paquete: thunderbird-i18n-is
 Repositorio: extra
 Versión: 160.0-1
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. ttf hack nerd
+67. ttf hack nerd
 Paquete: ttf-hack-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -988,7 +1003,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-67. ttf sharetech mono nerd
+68. ttf sharetech mono nerd
 Paquete: ttf-sharetech-mono-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-68. utox
+69. utox
 Paquete: utox
 Repositorio: extra
 Versión: 0.18.1-8
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-69. vint
+70. vint
 Paquete: vint
 Repositorio: extra
 Versión: 0.3.21-6
@@ -1033,7 +1048,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-70. vulkan mesa implicit layers
+71. vulkan mesa implicit layers
 Paquete: vulkan-mesa-implicit-layers
 Repositorio: extra
 Versión: 1:26.3.1-3
@@ -1048,7 +1063,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-71. xreader
+72. xreader
 Paquete: xreader
 Repositorio: extra
 Versión: 4.6.12-1

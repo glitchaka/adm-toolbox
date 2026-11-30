@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. pcp pmda postgresql
 Paquete: pcp-pmda-postgresql
 Repositorio: extra
-Versión: 7.2.2-3
+Versión: 7.2.3-1
 Arquitectura: x86_64
 Descripción: PCP Performance Metrics Domain Agent (PMDA) for collecting metrics from PostgreSQL
 Upstream: https://pcp.io
@@ -751,12 +751,12 @@ Estado SST: [ ]
 51. rocm llvm static
 Paquete: rocm-llvm-static
 Repositorio: extra
-Versión: 2:10.1-6
+Versión: 2:10.2-1
 Arquitectura: x86_64
 Descripción: Radeon Open Compute - LLVM static libraries and CMake configuration
 Upstream: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: rocm-llvm-headers=2:10.1-6, rocm-llvm-tools=2:10.1-6
+Dependencias: rocm-llvm-headers=2:10.2-1, rocm-llvm-tools=2:10.2-1
 Opcionales: rocm-flang: find_package(Flang), python-numpy: MLIR Python bindings
 Compilación: git, cmake, python, ninja, clang, rocm-core, rocm-cmake, perl, gcc-libs, zlib, zstd, libffi, libedit, ncurses, libxml2, patchelf, robin-map
 Pruebas: —

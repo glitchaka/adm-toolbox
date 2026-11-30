@@ -301,14 +301,14 @@ Estado SST: [ ]
 21. lungo
 Paquete: lungo
 Repositorio: extra
-Versión: 1.0.10-1
+Versión: 1.0.12-1
 Arquitectura: x86_64
 Descripción: A simple systray applet to prevent the system from going idle or suspending on demand
 Upstream: https://github.com/Antiz96/lungo
 Licencia: GPL-3.0-or-later
 Dependencias: glibc, libgcc, systemd, hicolor-icon-theme
 Opcionales: —
-Compilación: cargo, scdoc, git
+Compilación: cargo, git
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -481,7 +481,7 @@ Estado SST: [ ]
 33. perlbrew
 Paquete: perlbrew
 Repositorio: extra
-Versión: 1.02-2
+Versión: 1.03-1
 Arquitectura: any
 Descripción: Manage perl installations in your $HOME
 Upstream: https://metacpan.org/release/App-perlbrew
@@ -691,7 +691,7 @@ Estado SST: [ ]
 47. python pyzstd
 Paquete: python-pyzstd
 Repositorio: extra
-Versión: 0.20.0-1
+Versión: 0.20.1-1
 Arquitectura: x86_64
 Descripción: Python bindings to Zstandard (zstd) compression library
 Upstream: https://pypi.org/project/pyzstd
@@ -751,12 +751,12 @@ Estado SST: [ ]
 51. rocm llvm headers
 Paquete: rocm-llvm-headers
 Repositorio: extra
-Versión: 2:10.1-6
+Versión: 2:10.2-1
 Arquitectura: x86_64
 Descripción: Radeon Open Compute - LLVM headers
 Upstream: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: rocm-llvm=2:10.1-6
+Dependencias: rocm-llvm=2:10.2-1
 Opcionales: —
 Compilación: git, cmake, python, ninja, clang, rocm-core, rocm-cmake, perl, gcc-libs, zlib, zstd, libffi, libedit, ncurses, libxml2, patchelf, robin-map
 Pruebas: —
