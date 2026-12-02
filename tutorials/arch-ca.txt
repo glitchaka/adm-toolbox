@@ -61,12 +61,12 @@ Estado SST: [ ]
 5. bat
 Paquete: bat
 Repositorio: extra
-Versión: 0.26.1-3
+Versión: 0.27.0-1
 Arquitectura: x86_64
 Descripción: Cat clone with syntax highlighting and git integration
 Upstream: https://github.com/sharkdp/bat
 Licencia: Apache-2.0 OR MIT
-Dependencias: libgcc, glibc, libgit2, oniguruma, zlib, libgit2.so=1.9-64
+Dependencias: libgcc, glibc, libgit2, oniguruma, zlib, libgit2.so
 Opcionales: —
 Compilación: git, rust
 Pruebas: —
@@ -301,16 +301,16 @@ Estado SST: [ ]
 21. firefox i18n ar
 Paquete: firefox-i18n-ar
 Repositorio: extra
-Versión: 161.0-1
+Versión: 161.0.1-1
 Arquitectura: any
 Descripción: Arabic language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0
+Dependencias: firefox>=161.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0-1
+Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
 22. gcc m2
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. haskell html parse
 Paquete: haskell-html-parse
 Repositorio: extra
-Versión: 0.2.2.0-150
+Versión: 0.2.2.0-151
 Arquitectura: x86_64
 Descripción: A high-performance HTML tokenizer
 Upstream: https://github.com/bgamari/html-parse
@@ -406,7 +406,7 @@ Estado SST: [ ]
 28. haskell test framework leancheck
 Paquete: haskell-test-framework-leancheck
 Repositorio: extra
-Versión: 0.0.4-282
+Versión: 0.0.4-283
 Arquitectura: x86_64
 Descripción: LeanCheck support for test-framework
 Upstream: https://github.com/rudymatela/test-framework-leancheck
@@ -421,7 +421,7 @@ Estado SST: [ ]
 29. haskell th reify many
 Paquete: haskell-th-reify-many
 Repositorio: extra
-Versión: 0.1.10-278
+Versión: 0.1.10-279
 Arquitectura: x86_64
 Descripción: Recurseively reify template haskell datatype info
 Upstream: https://github.com/mgsloan/th-reify-many
@@ -1021,12 +1021,12 @@ Estado SST: [ ]
 69. thunderbird i18n kk
 Paquete: thunderbird-i18n-kk
 Repositorio: extra
-Versión: 160.0-1
+Versión: 161.0-1
 Arquitectura: x86_64
 Descripción: Kazakh language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=160.0
+Dependencias: thunderbird>=161.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —
@@ -1051,7 +1051,7 @@ Estado SST: [ ]
 71. vcpkg
 Paquete: vcpkg
 Repositorio: extra
-Versión: 2026.10.29-1
+Versión: 2026.11.30-1
 Arquitectura: x86_64
 Descripción: C++ library manager
 Upstream: https://vcpkg.io

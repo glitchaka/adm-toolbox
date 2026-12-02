@@ -91,16 +91,16 @@ Estado SST: [ ]
 7. firefox i18n ru
 Paquete: firefox-i18n-ru
 Repositorio: extra
-Versión: 161.0-1
+Versión: 161.0.1-1
 Arquitectura: any
 Descripción: Russian language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0
+Dependencias: firefox>=161.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0-1
+Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
 8. freetype2 docs
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell arrows
 Paquete: haskell-arrows
 Repositorio: extra
-Versión: 0.4.4.2-296
+Versión: 0.4.4.2-297
 Arquitectura: x86_64
 Descripción: Arrow classes and transformers
 Upstream: http://www.haskell.org/arrows/
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell random bytestring
 Paquete: haskell-random-bytestring
 Repositorio: extra
-Versión: 0.1.4-266
+Versión: 0.1.4-267
 Arquitectura: x86_64
 Descripción: Efficient generation of random bytestrings
 Upstream: https://www.github.com/larskuhtz/random-bytestring
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell word wrap
 Paquete: haskell-word-wrap
 Repositorio: extra
-Versión: 0.5-266
+Versión: 0.5-267
 Arquitectura: x86_64
 Descripción: A library for word-wrapping
 Upstream: https://github.com/jtdaugherty/word-wrap/
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. hlint
 Paquete: hlint
 Repositorio: extra
-Versión: 3.6.1-100
+Versión: 3.6.1-101
 Arquitectura: x86_64
 Descripción: Source code suggestions
 Upstream: https://github.com/ndmitchell/hlint
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. lib32 openssl
 Paquete: lib32-openssl
 Repositorio: multilib
-Versión: 1:4.1.0-2
+Versión: 1:4.1.1-1
 Arquitectura: x86_64
 Descripción: The Open Source toolkit for Secure Sockets Layer and Transport Layer Security (32-bit)
 Upstream: https://www.openssl.org
@@ -556,12 +556,12 @@ Estado SST: [ ]
 38. python bcrypt
 Paquete: python-bcrypt
 Repositorio: extra
-Versión: 5.0.0-2
+Versión: 5.1.0-1
 Arquitectura: x86_64
 Descripción: Modern password hashing for your software and your servers
 Upstream: https://github.com/pyca/bcrypt
 Licencia: Apache-2.0
-Dependencias: python
+Dependencias: glibc, libgcc, python
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools-rust, python-wheel
 Pruebas: python-pytest

@@ -121,14 +121,14 @@ Estado SST: [ ]
 9. garage
 Paquete: garage
 Repositorio: extra
-Versión: 2.6.0-1
+Versión: 2.6.0-2
 Arquitectura: x86_64
 Descripción: A S3-compatible distributed object storage service tailored for self-hosting
 Upstream: https://garagehq.deuxfleurs.fr/
 Licencia: AGPL-3.0-only
 Dependencias: glibc, libgcc, libsodium, sqlite, lmdb, zstd
 Opcionales: —
-Compilación: git, rust
+Compilación: git, rust, nodejs, npm
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell bower json
 Paquete: haskell-bower-json
 Repositorio: extra
-Versión: 1.1.0.0-320
+Versión: 1.1.0.0-321
 Arquitectura: x86_64
 Descripción: Read bower.json from Haskell
 Upstream: https://github.com/hdgarrood/bower-json
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell generic deriving
 Paquete: haskell-generic-deriving
 Repositorio: extra
-Versión: 1.14.7-128
+Versión: 1.14.7-130
 Arquitectura: x86_64
 Descripción: Generic programming library for generalised deriving.
 Upstream: https://github.com/dreixel/generic-deriving
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell hgmp
 Paquete: haskell-hgmp
 Repositorio: extra
-Versión: 0.1.2.1-188
+Versión: 0.1.2.1-189
 Arquitectura: x86_64
 Descripción: Haskell interface to GMP
 Upstream: https://code.mathr.co.uk/hgmp
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell iproute
 Paquete: haskell-iproute
 Repositorio: extra
-Versión: 1.7.15-160
+Versión: 1.7.15-161
 Arquitectura: x86_64
 Descripción: IP Routing Table
 Upstream: https://www.mew.org/~kazu/proj/iproute/
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell tamarin prover export
 Paquete: haskell-tamarin-prover-export
 Repositorio: extra
-Versión: 1.12.0-101
+Versión: 1.12.0-102
 Arquitectura: x86_64
 Descripción: Library for export of processes in the Sapic calculus to the Proverif calculus
 Upstream: http://www.infsec.ethz.ch/research/software/tamarin
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell type errors
 Paquete: haskell-type-errors
 Repositorio: extra
-Versión: 0.2.0.2-197
+Versión: 0.2.0.2-198
 Arquitectura: x86_64
 Descripción: Tools for writing better type errors
 Upstream: https://github.com/isovector/type-errors
@@ -631,16 +631,16 @@ Estado SST: [ ]
 43. rage encryption
 Paquete: rage-encryption
 Repositorio: extra
-Versión: 0.12.1-1
+Versión: 0.13.0-2
 Arquitectura: x86_64
 Descripción: Rust implementation of the age encryption tool
 Upstream: https://github.com/str4d/rage
 Licencia: Apache-2.0, MIT
-Dependencias: bzip2, libbz2.so=1.0-64, fuse3, glibc, libgcc, libgcc_s.so=1-64
+Dependencias: bzip2, libbz2.so, fuse3, glibc, libgcc, libgcc_s.so=1-64
 Opcionales: —
 Compilación: cargo
 Pruebas: —
-Proporciona: rust-rage=0.12.1
+Proporciona: rust-rage=0.13.0
 Estado SST: [ ]
 
 44. ruby log4r

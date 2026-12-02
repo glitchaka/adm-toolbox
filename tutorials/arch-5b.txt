@@ -1,7 +1,7 @@
 1. 389 ds base
 Paquete: 389-ds-base
 Repositorio: extra
-Versión: 3.3.1-2
+Versión: 3.4.1-1
 Arquitectura: x86_64
 Descripción: 389 Directory Server (base)
 Upstream: http://port389.org/
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell clash prelude
 Paquete: haskell-clash-prelude
 Repositorio: extra
-Versión: 1.8.3-24
+Versión: 1.8.3-25
 Arquitectura: x86_64
 Descripción: Clash: a functional hardware description language - Prelude library
 Upstream: https://github.com/clash-lang/clash-prelude
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell crypto token
 Paquete: haskell-crypto-token
 Repositorio: extra
-Versión: 0.1.2-83
+Versión: 0.1.2-84
 Arquitectura: x86_64
 Descripción: Crypto tokens
 Upstream: https://github.com/kazu-yamamoto/crypto-token
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell crypton conduit
 Paquete: haskell-crypton-conduit
 Repositorio: extra
-Versión: 0.2.3-317
+Versión: 0.2.3-318
 Arquitectura: x86_64
 Descripción: crypton conduit
 Upstream: https://github.com/psibi/crypton-conduit
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell genvalidity hspec
 Paquete: haskell-genvalidity-hspec
 Repositorio: extra
-Versión: 1.0.0.4-139
+Versión: 1.0.0.4-141
 Arquitectura: x86_64
 Descripción: Standard spec's for GenValidity instances
 Upstream: https://github.com/NorfairKing/validity
@@ -646,15 +646,15 @@ Estado SST: [ ]
 44. ruby rubytest
 Paquete: ruby-rubytest
 Repositorio: extra
-Versión: 0.10.0-1
+Versión: 0.11.0-1
 Arquitectura: any
 Descripción: Core API for Ruby Universal Test Harness
 Upstream: https://github.com/rubyworks/rubytest
 Licencia: BSD-2-Clause
 Dependencias: ruby, ruby-ansi
-Opcionales: —
+Opcionales: ruby-rake: Rake task integration
 Compilación: git, ruby-rdoc
-Pruebas: ruby-ae, ruby-erb, ruby-qed
+Pruebas: ruby-ae, ruby-erb, ruby-qed, ruby-rake
 Proporciona: —
 Estado SST: [ ]
 

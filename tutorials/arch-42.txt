@@ -136,31 +136,31 @@ Estado SST: [ ]
 10. firefox i18n nb no
 Paquete: firefox-i18n-nb-no
 Repositorio: extra
-Versión: 161.0-1
+Versión: 161.0.1-1
 Arquitectura: any
 Descripción: Norwegian (Bokmål) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0
+Dependencias: firefox>=161.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0-1
+Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
 11. firefox i18n pl
 Paquete: firefox-i18n-pl
 Repositorio: extra
-Versión: 161.0-1
+Versión: 161.0.1-1
 Arquitectura: any
 Descripción: Polish language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0
+Dependencias: firefox>=161.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0-1
+Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
 12. gambas3 gb image effect
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell atomic write
 Paquete: haskell-atomic-write
 Repositorio: extra
-Versión: 0.2.1.1-167
+Versión: 0.2.1.1-168
 Arquitectura: x86_64
 Descripción: Atomically write to a file
 Upstream: https://github.com/stackbuilders/atomic-write
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell concurrent extra
 Paquete: haskell-concurrent-extra
 Repositorio: extra
-Versión: 0.7.0.12-221
+Versión: 0.7.0.12-222
 Arquitectura: x86_64
 Descripción: Extra concurrency primitives
 Upstream: https://github.com/basvandijk/concurrent-extra
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell haddock library
 Paquete: haskell-haddock-library
 Repositorio: extra
-Versión: 1.11.0-285
+Versión: 1.11.0-286
 Arquitectura: x86_64
 Descripción: A documentation-generation tool for Haskell libraries
 Upstream: https://www.haskell.org/haddock/
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell here
 Paquete: haskell-here
 Repositorio: extra
-Versión: 1.2.14-205
+Versión: 1.2.14-206
 Arquitectura: x86_64
 Descripción: Here docs & interpolated strings via quasiquotation
 Upstream: https://github.com/tmhedberg/here
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell transformers base
 Paquete: haskell-transformers-base
 Repositorio: extra
-Versión: 0.4.6.1-140
+Versión: 0.4.6.1-142
 Arquitectura: x86_64
 Descripción: Lift computations from the bottom of a transformer stack
 Upstream: https://github.com/mvv/transformers-base
@@ -916,12 +916,12 @@ Estado SST: [ ]
 62. unarchiver
 Paquete: unarchiver
 Repositorio: extra
-Versión: 1.10.8-6
+Versión: 1.10.8-7
 Arquitectura: x86_64
 Descripción: unar and lsar: Objective-C tools for uncompressing archive files
 Upstream: https://github.com/MacPaw/XADMaster
 Licencia: LGPL-2.1-only
-Dependencias: gnustep-base, openssl, bzip2, icu, gcc-libs, zlib, wavpack
+Dependencias: gnustep-base, openssl, bzip2, icu, libgcc, libobjc, libstdc++, zlib, wavpack
 Opcionales: —
 Compilación: gcc-objc, gnustep-make
 Pruebas: —

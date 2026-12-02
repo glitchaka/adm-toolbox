@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. haskell breakpoint
 Paquete: haskell-breakpoint
 Repositorio: extra
-Versión: 0.1.5.1-31
+Versión: 0.1.5.1-32
 Arquitectura: x86_64
 Descripción: Set breakpoints using a GHC plugin
 Upstream: https://hackage.haskell.org/package/breakpoint
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell graphite
 Paquete: haskell-graphite
 Repositorio: extra
-Versión: 0.10.0.1-422
+Versión: 0.10.0.1-423
 Arquitectura: x86_64
 Descripción: Graphs and networks library
 Upstream: https://github.com/alx741/graphite#readme
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell numbers
 Paquete: haskell-numbers
 Repositorio: extra
-Versión: 3000.2.0.2-217
+Versión: 3000.2.0.2-218
 Arquitectura: x86_64
 Descripción: Various number types
 Upstream: https://github.com/jwiegley/numbers#readme
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell stringbuilder
 Paquete: haskell-stringbuilder
 Repositorio: extra
-Versión: 0.5.1-728
+Versión: 0.5.1-730
 Arquitectura: x86_64
 Descripción: A writer monad for multi-line string literals
 Upstream: https://github.com/sol/stringbuilder
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. hindent
 Paquete: hindent
 Repositorio: extra
-Versión: 6.2.1-19
+Versión: 6.2.1-21
 Arquitectura: x86_64
 Descripción: Extensible Haskell pretty printer
 Upstream: https://github.com/mihaimaruseac/hindent
@@ -541,7 +541,7 @@ Estado SST: [ ]
 37. python opentelemetry distro
 Paquete: python-opentelemetry-distro
 Repositorio: extra
-Versión: 0.66b2-1
+Versión: 0.66b3-1
 Arquitectura: any
 Descripción: OpenTelemetry Python Distro
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -568,7 +568,22 @@ Pruebas: python-pytest, python-pytest-xdist, python-matplotlib, python-hypothesi
 Proporciona: python-polars-runtime
 Estado SST: [ ]
 
-39. python pytest lazy fixtures
+39. python pybtex docutils
+Paquete: python-pybtex-docutils
+Repositorio: extra
+Versión: 1.0.3-3
+Arquitectura: any
+Descripción: A docutils backend for pybtex
+Upstream: https://github.com/mcmtroffaes/pybtex-docutils
+Licencia: MIT
+Dependencias: python, python-docutils, python-pybtex
+Opcionales: —
+Compilación: git, python-build, python-installer, python-setuptools
+Pruebas: python-pytest
+Proporciona: —
+Estado SST: [ ]
+
+40. python pytest lazy fixtures
 Paquete: python-pytest-lazy-fixtures
 Repositorio: extra
 Versión: 1.4.1-1
@@ -583,7 +598,7 @@ Pruebas: python-pytest-deadfixtures, python-pytest-fixture-classes
 Proporciona: —
 Estado SST: [ ]
 
-40. python setuptools git versioning
+41. python setuptools git versioning
 Paquete: python-setuptools-git-versioning
 Repositorio: extra
 Versión: 3.2.2-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. python vosk
+42. python vosk
 Paquete: python-vosk
 Repositorio: extra
 Versión: 0.3.50-7
@@ -613,7 +628,7 @@ Pruebas: ffmpeg, python-numpy
 Proporciona: —
 Estado SST: [ ]
 
-42. python yaspin
+43. python yaspin
 Paquete: python-yaspin
 Repositorio: extra
 Versión: 3.5.1-1
@@ -628,7 +643,7 @@ Pruebas: python-pytest, python-pytest-mock
 Proporciona: —
 Estado SST: [ ]
 
-43. rubberband
+44. rubberband
 Paquete: rubberband
 Repositorio: extra
 Versión: 4.0.0-2
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: librubberband.so=3-64, librubberband-jni.so=librubberband-jni.so-64
 Estado SST: [ ]
 
-44. synfigstudio
+45. synfigstudio
 Paquete: synfigstudio
 Repositorio: extra
 Versión: 1.4.5-2
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. teamspeak3 server
+46. teamspeak3 server
 Paquete: teamspeak3-server
 Repositorio: extra
 Versión: 3.13.9-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. treeify
+47. treeify
 Paquete: treeify
 Repositorio: extra
 Versión: r7958.90292b20-3
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. xorg xkbcomp
+48. xorg xkbcomp
 Paquete: xorg-xkbcomp
 Repositorio: extra
 Versión: 1.5.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. zip
+49. zip
 Paquete: zip
 Repositorio: extra
 Versión: 3.0-14
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. zvbi
+50. zvbi
 Paquete: zvbi
 Repositorio: extra
 Versión: 0.2.46-1

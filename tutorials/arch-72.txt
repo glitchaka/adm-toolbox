@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. dhall lsp server
 Paquete: dhall-lsp-server
 Repositorio: extra
-Versión: 1.1.4-224
+Versión: 1.1.4-225
 Arquitectura: x86_64
 Descripción: Language Server Protocol (LSP) server for Dhall
 Upstream: https://github.com/dhall-lang/dhall-haskell/tree/master/dhall-lsp-server#readme
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell path
 Paquete: haskell-path
 Repositorio: extra
-Versión: 0.9.6-100
+Versión: 0.9.6-102
 Arquitectura: x86_64
 Descripción: Path
 Upstream: https://hackage.haskell.org/package/path
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell posix paths
 Paquete: haskell-posix-paths
 Repositorio: extra
-Versión: 0.3.0.1-70
+Versión: 0.3.0.1-71
 Arquitectura: x86_64
 Descripción: POSIX filepath/directory functionality
 Upstream: https://github.com/JohnLato/posix-paths.git
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell wl pprint extras
 Paquete: haskell-wl-pprint-extras
 Repositorio: extra
-Versión: 3.5.0.5-632
+Versión: 3.5.0.5-633
 Arquitectura: x86_64
 Descripción: A free monad based on the Wadler/Leijen pretty printer
 Upstream: https://github.com/ekmett/wl-pprint-extras/
@@ -466,15 +466,15 @@ Estado SST: [ ]
 32. noctalia
 Paquete: noctalia
 Repositorio: extra
-Versión: 5.6.0-1
+Versión: 5.6.0-2
 Arquitectura: x86_64
 Descripción: A sleek, customizable desktop shell crafted for Wayland
 Upstream: https://github.com/noctalia-dev/noctalia
 Licencia: MIT
 Dependencias: bash, cairo, curl, fontconfig, freetype2, git, glib2, glibc, harfbuzz, hicolor-icon-theme, jemalloc, libgcc, libglvnd, libical, libjxl, libpipewire, libqalculate, librsvg, libsecret, libsndfile, libsodium, libstdc++, libwebp, libwireplumber, libxkbcommon, libxml2, md4c, pam, polkit, pango, sdbus-cpp, tomlplusplus, wayland
 Opcionales: ddcutil: monitor brightness control, power-profiles-daemon: power profile management, upower: battery and power device integration
-Compilación: meson, ninja, nlohmann-json, pkgconf, stb, wayland-protocols
-Pruebas: —
+Compilación: meson, nlohmann-json, stb, wayland-protocols
+Pruebas: pipewire, ttf-dejavu
 Proporciona: —
 Estado SST: [ ]
 

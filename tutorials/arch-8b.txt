@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. drm info
 Paquete: drm-info
 Repositorio: extra
-Versión: 2.10.0-1
+Versión: 2.11.0-1
 Arquitectura: x86_64
 Descripción: Small utility to dump info about DRM devices
 Upstream: https://gitlab.freedesktop.org/emersion/drm_info
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell test framework smallcheck
 Paquete: haskell-test-framework-smallcheck
 Repositorio: extra
-Versión: 0.2-428
+Versión: 0.2-429
 Arquitectura: x86_64
 Descripción: SmallCheck support for the test-framework package
 Upstream: https://github.com/feuerbach/smallcheck
@@ -451,14 +451,14 @@ Estado SST: [ ]
 31. noctalia greeter
 Paquete: noctalia-greeter
 Repositorio: extra
-Versión: 1.7.1-1
+Versión: 1.7.1-2
 Arquitectura: x86_64
 Descripción: Minimal greetd greeter matching the look and feel of Noctalia Shell
 Upstream: https://github.com/noctalia-dev/noctalia-greeter
-Licencia: MIT AND (Apache-2.0 OR MIT)
-Dependencias: bash, cairo, dbus, fontconfig, freetype2, gcc-libs, glib2, glibc, greetd, libglvnd, libinput, libjxl, librsvg, libwebp, libxkbcommon, libxml2, pango, tomlplusplus, wayland, wlroots0.20
+Licencia: MIT
+Dependencias: bash, cairo, dbus, fontconfig, freetype2, gcc-libs, glib2, glibc, greetd, libgcc, libglvnd, libinput, libjxl, librsvg, libstdc++, libwebp, libxkbcommon, libxml2, pango, tomlplusplus, wayland, wlroots0.20
 Opcionales: noctalia: wallpaper and palette sync from Noctalia Shell, polkit: authorize appearance sync from Noctalia Shell, xorg-xinit: start X11 sessions
-Compilación: meson, nlohmann-json, stb, wayland-protocols
+Compilación: git, meson, nlohmann-json, stb, wayland-protocols
 Pruebas: —
 Proporciona: greetd-greeter
 Estado SST: [ ]

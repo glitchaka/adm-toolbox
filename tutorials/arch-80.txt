@@ -31,14 +31,14 @@ Estado SST: [ ]
 3. deepin terminal
 Paquete: deepin-terminal
 Repositorio: extra
-Versión: 6.5.42-2
+Versión: 6.5.43-1
 Arquitectura: x86_64
 Descripción: Default terminal emulation application for Deepin
 Upstream: https://github.com/linuxdeepin/deepin-terminal
-Licencia: BSD-3-Clause, CC-BY-4.0, CC0-1.0, GPL-2.0-or-later, GPL-3.0-or-later, LGPL-3.0-or-later
-Dependencias: dtk6core, dtk6gui, dtk6widget, fontconfig, glib2, glibc, hicolor-icon-theme, icu, libgcc, libstdc++, qt6-5compat, qt6-base, libchardet, libsecret, libxcb, uchardet
+Licencia: BSD-3-Clause, CC-BY-4.0, CC0-1.0, GPL-2.0-or-later, GPL-3.0-or-later, LGPL-3.0-or-later, MIT
+Dependencias: dtk6core, dtk6gui, dtk6widget, fontconfig, glib2, glibc, hicolor-icon-theme, icu, libgcc, libstdc++, qt6-5compat, qt6-base, qt6-wayland, libchardet, libsecret, libxcb, uchardet
 Opcionales: zssh: for remote management support
-Compilación: git, cmake, ninja, lxqt-build-tools, qt6-tools
+Compilación: git, cmake, ninja, lxqt-build-tools, qt6-tools, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. haskell gi cairo
 Paquete: haskell-gi-cairo
 Repositorio: extra
-Versión: 1.0.30-131
+Versión: 1.0.30-132
 Arquitectura: x86_64
 Descripción: Cairo bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. haskell indexed traversable instances
 Paquete: haskell-indexed-traversable-instances
 Repositorio: extra
-Versión: 0.1.2.1-61
+Versión: 0.1.2.1-62
 Arquitectura: x86_64
 Descripción: More instances of FunctorWithIndex, FoldableWithIndex, TraversableWithIndex
 Upstream: https://github.com/haskellari/indexed-traversable
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. mbedtls3
 Paquete: mbedtls3
 Repositorio: extra
-Versión: 3.6.7-1
+Versión: 3.6.8-1
 Arquitectura: x86_64
 Descripción: An open source, portable, easy to use, readable and flexible TLS library
 Upstream: https://tls.mbed.org
@@ -601,12 +601,12 @@ Estado SST: [ ]
 41. thunderbird i18n bg
 Paquete: thunderbird-i18n-bg
 Repositorio: extra
-Versión: 160.0-1
+Versión: 161.0-1
 Arquitectura: x86_64
 Descripción: Bulgarian language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=160.0
+Dependencias: thunderbird>=161.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —

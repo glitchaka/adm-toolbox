@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. firefox ublock origin
 Paquete: firefox-ublock-origin
 Repositorio: extra
-Versión: 1.77.2-1
+Versión: 1.77.4-1
 Arquitectura: any
 Descripción: Efficient blocker add-on for various browsers. Fast, potent, and lean
 Upstream: https://github.com/gorhill/uBlock
@@ -211,14 +211,14 @@ Estado SST: [ ]
 15. git graph
 Paquete: git-graph
 Repositorio: extra
-Versión: 0.8.3-1
+Versión: 0.9.0-1
 Arquitectura: x86_64
 Descripción: show clear git graphs arranged following different branching model
 Upstream: https://github.com/mlange-42/git-graph
 Licencia: MIT
 Dependencias: glibc, libgcc, libgit2, libgit2.so=1.9-64, zlib, libz.so
 Opcionales: —
-Compilación: cargo
+Compilación: cargo, cargo-edit
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell bytestring handle
 Paquete: haskell-bytestring-handle
 Repositorio: extra
-Versión: 0.1.0.6-336
+Versión: 0.1.0.6-337
 Arquitectura: x86_64
 Descripción: ByteString-backed Handles
 Upstream: http://hub.darcs.net/ganesh/bytestring-handle
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell lens action
 Paquete: haskell-lens-action
 Repositorio: extra
-Versión: 0.2.6-410
+Versión: 0.2.6-411
 Arquitectura: x86_64
 Descripción: Monadic Getters and Folds
 Upstream: https://github.com/ekmett/lens-action
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell polysemy
 Paquete: haskell-polysemy
 Repositorio: extra
-Versión: 1.9.2.0-180
+Versión: 1.9.2.0-181
 Arquitectura: x86_64
 Descripción: Higher-order, low-boilerplate, zero-cost free monads
 Upstream: https://github.com/isovector/polysemy
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell retrie
 Paquete: haskell-retrie
 Repositorio: extra
-Versión: 2.0.0-17
+Versión: 2.0.0-18
 Arquitectura: x86_64
 Descripción: A powerful, easy-to-use codemodding tool for Haskell.
 Upstream: https://github.com/xich/retrie
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell unicode transforms
 Paquete: haskell-unicode-transforms
 Repositorio: extra
-Versión: 0.4.0.1-252
+Versión: 0.4.0.1-253
 Arquitectura: x86_64
 Descripción: Unicode transforms (normalization NFC/NFD/NFKC/NFKD)
 Upstream: https://github.com/composewell/unicode-transforms/
@@ -748,7 +748,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. python typing extensions
+51. python sphinxcontrib bibtex
+Paquete: python-sphinxcontrib-bibtex
+Repositorio: extra
+Versión: 2.7.0-1
+Arquitectura: any
+Descripción: A Sphinx extension for BibTeX style citations
+Upstream: https://sphinxcontrib-bibtex.readthedocs.org
+Licencia: BSD-3-Clause
+Dependencias: python, python-docutils, python-pybtex, python-pybtex-docutils, python-sphinx
+Opcionales: —
+Compilación: git, python-build, python-installer, python-setuptools
+Pruebas: python-pytest, python-sphinx-autoapi
+Proporciona: —
+Estado SST: [ ]
+
+52. python typing extensions
 Paquete: python-typing_extensions
 Repositorio: extra
 Versión: 4.16.0-1
@@ -763,7 +778,7 @@ Pruebas: python-tests
 Proporciona: —
 Estado SST: [ ]
 
-52. qemu system xtensa
+53. qemu system xtensa
 Paquete: qemu-system-xtensa
 Repositorio: extra
 Versión: 11.1.3-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. qpdf docs
+54. qpdf docs
 Paquete: qpdf-docs
 Repositorio: extra
 Versión: 12.4.2-2
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. qsopt ex
+55. qsopt ex
 Paquete: qsopt-ex
 Repositorio: extra
 Versión: 2.5.10.3-2
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. qt6 lottie
+56. qt6 lottie
 Paquete: qt6-lottie
 Repositorio: extra
 Versión: 6.12.1-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. qt6 networkauth
+57. qt6 networkauth
 Paquete: qt6-networkauth
 Repositorio: extra
 Versión: 6.12.1-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. rsnapshot
+58. rsnapshot
 Paquete: rsnapshot
 Repositorio: extra
 Versión: 1.5.1-1
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. ruby jekyll feed
+59. ruby jekyll feed
 Paquete: ruby-jekyll-feed
 Repositorio: extra
 Versión: 0.18.0-1
@@ -868,7 +883,7 @@ Pruebas: ruby-nokogiri, ruby-rspec, ruby-rss, ruby-typhoeus
 Proporciona: —
 Estado SST: [ ]
 
-59. ruby net scp
+60. ruby net scp
 Paquete: ruby-net-scp
 Repositorio: extra
 Versión: 4.0.0-5
@@ -883,7 +898,7 @@ Pruebas: ruby-minitest, ruby-mocha, ruby-test-unit
 Proporciona: —
 Estado SST: [ ]
 
-60. swaync
+61. swaync
 Paquete: swaync
 Repositorio: extra
 Versión: 0.12.6-2
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. texworks
+62. texworks
 Paquete: texworks
 Repositorio: extra
 Versión: 0.6.11-2
@@ -913,10 +928,10 @@ Pruebas: gsfonts, poppler-data
 Proporciona: —
 Estado SST: [ ]
 
-62. trivy
+63. trivy
 Paquete: trivy
 Repositorio: extra
-Versión: 0.76.2-1
+Versión: 0.77.0-1
 Arquitectura: x86_64
 Descripción: A Simple and Comprehensive Vulnerability Scanner for Containers, Suitable for CI
 Upstream: https://github.com/aquasecurity/trivy
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: trivy
 Estado SST: [ ]
 
-63. ttf fantasque nerd
+64. ttf fantasque nerd
 Paquete: ttf-fantasque-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-64. vlc plugin opus
+65. vlc plugin opus
 Paquete: vlc-plugin-opus
 Repositorio: extra
 Versión: 3.0.24-4
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. yabridge
+66. yabridge
 Paquete: yabridge
 Repositorio: extra
 Versión: 5.1.1-10
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. zathura pdf mupdf
+67. zathura pdf mupdf
 Paquete: zathura-pdf-mupdf
 Repositorio: extra
 Versión: 2026.07.18-8

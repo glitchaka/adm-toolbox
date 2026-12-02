@@ -121,16 +121,16 @@ Estado SST: [ ]
 9. firefox i18n en gb
 Paquete: firefox-i18n-en-gb
 Repositorio: extra
-Versión: 161.0-1
+Versión: 161.0.1-1
 Arquitectura: any
 Descripción: English (British) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0
+Dependencias: firefox>=161.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0-1
+Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
 10. glibc
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell ech config
 Paquete: haskell-ech-config
 Repositorio: extra
-Versión: 0.0.2-4
+Versión: 0.0.2-5
 Arquitectura: x86_64
 Descripción: Config for TLS Encrypted Client Hello
 Upstream: https://github.com/haskell-tls/hs-tls
@@ -466,12 +466,12 @@ Estado SST: [ ]
 32. openra
 Paquete: openra
 Repositorio: extra
-Versión: 20250330-6
+Versión: 20250330-7
 Arquitectura: x86_64
 Descripción: An open-source implementation of the Red Alert engine using .NET/Mono and OpenGL
 Upstream: https://www.openra.net
-Licencia: GPL3
-Dependencias: openal, libgl, freetype2, sdl2, lua51, hicolor-icon-theme, gtk-update-icon-cache, desktop-file-utils, xdg-utils, zenity, dotnet-runtime-8.0
+Licencia: GPL-3.0-only
+Dependencias: openal, libgl, freetype2, sdl2, lua51, hicolor-icon-theme, gtk-update-icon-cache, desktop-file-utils, xdg-utils, zenity, dotnet-runtime-10.0, glibc, libstdc++
 Opcionales: —
 Compilación: git, dotnet-sdk-10.0
 Pruebas: —
