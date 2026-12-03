@@ -91,12 +91,12 @@ Estado SST: [ ]
 7. firefox developer edition i18n hsb
 Paquete: firefox-developer-edition-i18n-hsb
 Repositorio: extra
-Versión: 162.0b4-1
+Versión: 162.0b5-1
 Arquitectura: any
 Descripción: Upper Sorbian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b4
+Dependencias: firefox-developer-edition>=162.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell casa types
 Paquete: haskell-casa-types
 Repositorio: extra
-Versión: 0.0.3-147
+Versión: 0.0.3-148
 Arquitectura: x86_64
 Descripción: Content Addressable Storage Archive types
 Upstream: https://github.com/commercialhaskell/casa
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hw hspec hedgehog
 Paquete: haskell-hw-hspec-hedgehog
 Repositorio: extra
-Versión: 0.1.1.1-304
+Versión: 0.1.1.1-305
 Arquitectura: x86_64
 Descripción: Interoperability between hspec and hedgehog
 Upstream: https://github.com/haskell-works/hw-hspec-hedgehog#readme
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell lucid
 Paquete: haskell-lucid
 Repositorio: extra
-Versión: 2.11.20260427-38
+Versión: 2.11.20260427-39
 Arquitectura: x86_64
 Descripción: Clear to write, read and edit DSL for HTML
 Upstream: https://github.com/chrisdone/lucid
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell ranged sets
 Paquete: haskell-ranged-sets
 Repositorio: extra
-Versión: 0.5.0-142
+Versión: 0.5.0-143
 Arquitectura: x86_64
 Descripción: Ranged sets for Haskell
 Upstream: https://code.haskell.org/ranged-sets
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell sourcemap
 Paquete: haskell-sourcemap
 Repositorio: extra
-Versión: 0.1.7-390
+Versión: 0.1.7-391
 Arquitectura: x86_64
 Descripción: Implementation of source maps as proposed by Google and Mozilla.
 Upstream: https://github.com/juhp/sourcemap
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell tasty hspec
 Paquete: haskell-tasty-hspec
 Repositorio: extra
-Versión: 1.2.0.4-122
+Versión: 1.2.0.4-123
 Arquitectura: x86_64
 Descripción: Hspec support for the Tasty test framework
 Upstream: https://github.com/mitchellwrosen/tasty-hspec
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell vty crossplatform
 Paquete: haskell-vty-crossplatform
 Repositorio: extra
-Versión: 0.5.0.0-24
+Versión: 0.5.0.0-25
 Arquitectura: x86_64
 Descripción: Cross-platform support for Vty
 Upstream: https://github.com/jtdaugherty/vty-crossplatform
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. kubectl
 Paquete: kubectl
 Repositorio: extra
-Versión: 1.37.2-1
+Versión: 1.37.3-1
 Arquitectura: x86_64
 Descripción: A command line tool for communicating with a Kubernetes API server
 Upstream: https://kubernetes.io/
@@ -541,12 +541,12 @@ Estado SST: [ ]
 37. qemu vhost user gpu
 Paquete: qemu-vhost-user-gpu
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU vhost-user-gpu display device
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: glib2, libgcc, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, glibc, pixman, libepoxy, libpixman-1.so=0-64, mesa, numactl, libnuma.so=1-64, qemu-common=11.1.3-1, virglrenderer
+Dependencias: glib2, libgcc, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, glibc, pixman, libepoxy, libpixman-1.so=0-64, mesa, numactl, libnuma.so=1-64, qemu-common=11.1.4-1, virglrenderer
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —

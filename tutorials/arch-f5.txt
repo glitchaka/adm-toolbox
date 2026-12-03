@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. cargo semver checks
 Paquete: cargo-semver-checks
 Repositorio: extra
-Versión: 0.51.0-1
+Versión: 0.52.0-1
 Arquitectura: x86_64
 Descripción: Scan your Rust crate for semver violations
 Upstream: https://github.com/obi1kenobi/cargo-semver-checks
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. fcitx5
 Paquete: fcitx5
 Repositorio: extra
-Versión: 5.1.24-1
+Versión: 5.1.25-1
 Arquitectura: x86_64
 Descripción: Next generation of fcitx, cross-platform input method framework
 Upstream: https://github.com/fcitx/fcitx5
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hslua core
 Paquete: haskell-hslua-core
 Repositorio: extra
-Versión: 2.3.2.1-30
+Versión: 2.3.2.1-31
 Arquitectura: x86_64
 Descripción: Bindings to Lua, an embeddable scripting language
 Upstream: https://hslua.org/
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell openpgp asciiarmor
 Paquete: haskell-openpgp-asciiarmor
 Repositorio: extra
-Versión: 1.0-29
+Versión: 1.0-30
 Arquitectura: x86_64
 Descripción: OpenPGP (RFC9580) ASCII Armor codec
 Upstream: https://salsa.debian.org/clint/openpgp-asciiarmor
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell pretty simple
 Paquete: haskell-pretty-simple
 Repositorio: extra
-Versión: 4.1.4.0-78
+Versión: 4.1.4.0-79
 Arquitectura: x86_64
 Descripción: Pretty printer for data types with a 'Show' instance
 Upstream: https://github.com/cdepillabout/pretty-simple
@@ -751,16 +751,16 @@ Estado SST: [ ]
 51. qemu base
 Paquete: qemu-base
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: A basic QEMU setup for headless environments
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: qemu-common=11.1.3-1, qemu-img=11.1.3-1, qemu-system-x86=11.1.3-1, virtiofsd
+Dependencias: qemu-common=11.1.4-1, qemu-img=11.1.4-1, qemu-system-x86=11.1.4-1, virtiofsd
 Opcionales: qemu-user-static: for static user mode emulation of QEMU targets, samba: for SMB/CIFS server support, qemu-block-iscsi: for iSCSI block driver, qemu-chardev-baum: for Baum chardev driver, qemu-docs: for documentation, qemu-emulators-full: for all system emulators, qemu-full: for a full QEMU installation, qemu-hw-s390x-virtio-gpu-ccw: for s390x-virtio-gpu-ccw display device, qemu-pr-helper: for persistent reservation utility, qemu-system-aarch64: for AARCH64 system emulator, qemu-system-alpha: for Alpha system emulator, qemu-system-arm: for ARM system emulator, qemu-system-avr: for AVR system emulator, qemu-system-hexagon: for Hexagon system emulator, qemu-system-hppa: for HPPA system emulator, qemu-system-m68k: for ColdFire (m68k) system emulator, qemu-system-microblaze: for Microblaze system emulator, qemu-system-mips: for MIPS system emulator, qemu-system-or1k: for OpenRisc32 system emulator, qemu-system-ppc: for PPC system emulator, qemu-system-riscv: for RISC-V system emulator, qemu-system-rx: for RX system emulator, qemu-system-s390x: for S390 system emulator, qemu-system-sh4: for SH4 system emulator, qemu-system-sparc: for SPARC system emulator, qemu-system-tricore: for tricore system emulator, qemu-system-xtensa: for Xtensa system emulator, qemu-tests: for QEMU tests, qemu-tools: for QEMU tools, qemu-user: for user mode emulation of QEMU targets, qemu-audio-alsa: for ALSA audio driver, qemu-audio-dbus: for D-Bus audio driver, qemu-audio-jack: for JACK audio driver, qemu-audio-oss: for OSS audio driver, qemu-audio-pa: for PulseAudio audio driver, qemu-audio-pipewire: for PipeWire audio driver, qemu-audio-sdl: for SDL audio driver, qemu-audio-spice: for spice audio driver, qemu-block-curl: for curl block driver, qemu-block-dmg: for DMG block driver, qemu-block-nfs: for NFS block driver, qemu-block-ssh: for SSH block driver, qemu-chardev-spice: for the spice chardev driver, qemu-desktop: for dependencies commonly used on a desktop, qemu-hw-display-qxl: for the QXL display device, qemu-hw-display-virtio-vga: for the virtio-vga display device, qemu-hw-display-virtio-vga-gl: for the virtio-vga-gl display device, qemu-hw-display-virtio-vga-rutabaga: for the virtio-vga-rutabaga display device, qemu-hw-display-virtio-gpu: for the virtio-gpu display device, qemu-hw-display-virtio-gpu-gl: for the virtio-gpu-gl display device, qemu-hw-display-virtio-gpu-rutabaga: for the virtio-gpu-rutabaga display device, qemu-hw-display-virtio-gpu-pci: for the virtio-gpu-pci display device, qemu-hw-display-virtio-gpu-pci-gl: for the virtio-gpu-pci-gl display device, qemu-hw-display-virtio-gpu-pci-rutabaga: for the virtio-gpu-pci-rutabaga display device, qemu-hw-uefi-vars: for UEFI variable support, qemu-hw-usb-host: for host USB support, qemu-hw-usb-redirect: for USB redirect support, qemu-hw-usb-smartcard: for USB smartcard support, qemu-ui-curses: for ncurses UI driver, qemu-ui-dbus: for D-Bus UI driver, qemu-ui-egl-headless: for EGL headless UI driver, qemu-ui-gtk: for GTK UI driver, qemu-ui-opengl: for OpenGL UI driver, qemu-ui-sdl: for SDL UI driver, qemu-ui-spice-app: for spice app UI driver, qemu-ui-spice-core: for spice core UI driver, qemu-user: for user mode emulation of QEMU targets, qemu-vhost-user-gpu: for vhost-user-gpu display device, qemu-vmsr-helper: for accessing the Running Average Power Limit (RAPL) MSR
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —
-Proporciona: qemu=11.1.3
+Proporciona: qemu=11.1.4
 Estado SST: [ ]
 
 52. ruby launchy

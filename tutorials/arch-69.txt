@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell configurator pg
 Paquete: haskell-configurator-pg
 Repositorio: extra
-Versión: 0.2.11-76
+Versión: 0.2.11-77
 Arquitectura: x86_64
 Descripción: Reduced parser for configurator-ng config files
 Upstream: https://github.com/robx/configurator-pg
@@ -511,7 +511,7 @@ Estado SST: [ ]
 35. misfortune
 Paquete: misfortune
 Repositorio: extra
-Versión: 0.1.2.1-235
+Versión: 0.1.2.1-236
 Arquitectura: x86_64
 Descripción: fortune-mod clone
 Upstream: https://github.com/ncfavier/misfortune
@@ -556,14 +556,14 @@ Estado SST: [ ]
 38. oxyromon
 Paquete: oxyromon
 Repositorio: extra
-Versión: 0.24.0-1
+Versión: 0.26.0-1
 Arquitectura: x86_64
 Descripción: Rusty ROM OrgaNizer
 Upstream: https://github.com/alucryd/oxyromon
-Licencia: GPL-3.0-only
+Licencia: GPL-3.0-or-later
 Dependencias: glibc, libgcc, zlib
-Opcionales: bchunk: BIN to ISO support, cdrtools: IRD support, ctrtool: CIA support, dolphin-emu-tool: RVZ support, mame-tools: CHD support, maxcso: CSO support, p7zip: 7Z and ZIP support, wit: WBFS support
-Compilación: bchunk, cmake, ctrtool, dolphin-emu-tool, git, mame-tools, maxcso, p7zip, qt6-base, rustup, trunk, wit
+Opcionales: —
+Compilación: cargo-nextest, git, qt6-base, rustup, trunk
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

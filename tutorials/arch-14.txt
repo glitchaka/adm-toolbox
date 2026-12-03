@@ -31,13 +31,13 @@ Estado SST: [ ]
 3. archlinux contrib
 Paquete: archlinux-contrib
 Repositorio: extra
-Versión: 20261025-1
+Versión: 20261025-2
 Arquitectura: any
 Descripción: Collection of contrib scripts used in Arch Linux
 Upstream: https://github.com/archlinux/contrib
 Licencia: GPL-2.0-or-later
-Dependencias: python, bash, pyalpm
-Opcionales: python-requests: for security tracker, jq: for rebuild-todo, devtools: for rebuild-todo, pacman-contrib: to enable pacdiff usage in the checkservices script, python-httpx: for check-pkg-urls, python-tqdm: for check-pkg-urls, ripgrep: for pkggrep, parallel: for pkggrep & greposcope, rebuilderd-tools: for greposcope
+Dependencias: python, bash
+Opcionales: python-requests: for security tracker, pyalpm: for check-pkg-urls & srcinfo-pkg-graph, jq: for rebuild-todo, devtools: for rebuild-todo, pacman-contrib: to enable pacdiff usage in the checkservices script, python-httpx: for check-pkg-urls, python-tqdm: for check-pkg-urls, ripgrep: for pkggrep, parallel: for pkggrep & greposcope, rebuilderd-tools: for greposcope
 Compilación: git
 Pruebas: —
 Proporciona: —
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell lambdahack
 Paquete: haskell-lambdahack
 Repositorio: extra
-Versión: 0.11.0.1-302
+Versión: 0.11.0.1-303
 Arquitectura: x86_64
 Descripción: A game engine library for tactical squad ASCII roguelike dungeon crawlers
 Upstream: https://lambdahack.github.io
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell terminal progress bar
 Paquete: haskell-terminal-progress-bar
 Repositorio: extra
-Versión: 0.4.2-194
+Versión: 0.4.2-195
 Arquitectura: x86_64
 Descripción: A progress bar in the terminal
 Upstream: https://github.com/roelvandijk/terminal-progress-bar
@@ -991,7 +991,7 @@ Estado SST: [ ]
 67. vivaldi
 Paquete: vivaldi
 Repositorio: extra
-Versión: 8.3.4191.47-1
+Versión: 8.3.4191.52-1
 Arquitectura: x86_64
 Descripción: An advanced browser made with the power user in mind.
 Upstream: https://vivaldi.com

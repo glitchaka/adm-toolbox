@@ -76,7 +76,7 @@ Estado SST: [ ]
 6. edk2 shell
 Paquete: edk2-shell
 Repositorio: extra
-Versión: 202608-1
+Versión: 202611-1
 Arquitectura: any
 Descripción: EDK2 UEFI Shell
 Upstream: https://github.com/tianocore/edk2
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell regex applicative text
 Paquete: haskell-regex-applicative-text
 Repositorio: extra
-Versión: 0.1.0.1-384
+Versión: 0.1.0.1-385
 Arquitectura: x86_64
 Descripción: Wrapped regex-applicative primitives to work with Text
 Upstream: https://github.com/phadej/regex-applicative-text#readme
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell uuid
 Paquete: haskell-uuid
 Repositorio: extra
-Versión: 1.3.16.1-58
+Versión: 1.3.16.1-59
 Arquitectura: x86_64
 Descripción: For creating, comparing, parsing and printing Universally Unique Identifiers
 Upstream: https://github.com/aslatter/uuid
@@ -676,12 +676,12 @@ Estado SST: [ ]
 46. qemu ui opengl
 Paquete: qemu-ui-opengl
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU OpenGL UI driver
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: glibc, libgcc, libepoxy, mesa, pixman, libpixman-1.so=0-64, qemu-common=11.1.3-1
+Dependencias: glibc, libgcc, libepoxy, mesa, pixman, libpixman-1.so=0-64, qemu-common=11.1.4-1
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —
@@ -736,12 +736,12 @@ Estado SST: [ ]
 50. rosegarden
 Paquete: rosegarden
 Repositorio: extra
-Versión: 26.06-1
+Versión: 26.12-1
 Arquitectura: x86_64
 Descripción: MIDI/audio sequencer and notation editor
 Upstream: https://www.rosegardenmusic.com/
 Licencia: GPL-2.0-or-later
-Dependencias: glibc, lilv, lirc, hicolor-icon-theme, libgcc, libstdc++, qt5-base, zlib, alsa-lib, libasound.so=2-64, fftw, libfftw3f.so=3-64, jack, libjack.so=0-64, liblrdf, liblrdf.so=2-64, liblo, liblo.so=7-64, libsamplerate, libsamplerate.so=0-64, libsndfile, libsndfile.so=1-64
+Dependencias: glibc, lilv, hicolor-icon-theme, libgcc, libstdc++, qt5-base, zlib, alsa-lib, libasound.so=2-64, fftw, libfftw3f.so=3-64, jack, libjack.so=0-64, liblrdf, liblrdf.so=2-64, liblo, liblo.so=7-64, libsamplerate, libsamplerate.so=0-64, libsndfile, libsndfile.so=1-64
 Opcionales: cups: Printing support, evince: Print preview support, flac: FLAC support, lilypond: Notation display support, mupdf: Print preview support, okular: Print preview support, timidity++: Softsynth support, wavpack: Lossless audio codec support
 Compilación: alsa-lib, cmake, dssi, fftw, git, jack, ladspa, liblrdf, liblo, libsamplerate, libsndfile, qt5-tools
 Pruebas: lilypond, python, tex-gyre-fonts, ttf-dejavu, xorg-server-xvfb

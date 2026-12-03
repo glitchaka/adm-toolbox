@@ -31,7 +31,7 @@ Estado SST: [ ]
 3. deepin qt6platform plugins
 Paquete: deepin-qt6platform-plugins
 Repositorio: extra
-Versión: 6.7.54-1
+Versión: 6.7.55-1
 Arquitectura: x86_64
 Descripción: Qt 6 platform plugins for DDE
 Upstream: https://github.com/linuxdeepin/dde-qtplatform-plugins
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. gsl
 Paquete: gsl
 Repositorio: extra
-Versión: 2.8-1
+Versión: 2.9-1
 Arquitectura: x86_64
 Descripción: The GNU Scientific Library (GSL) is a modern numerical library for C and C++ programmers
 Upstream: https://www.gnu.org/software/gsl/gsl.html
@@ -175,13 +175,13 @@ Dependencias: cblas, glibc, sh
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: —
+Proporciona: libgsl.so=28-64
 Estado SST: [ ]
 
 13. haskell direct sqlite
 Paquete: haskell-direct-sqlite
 Repositorio: extra
-Versión: 2.3.29-178
+Versión: 2.3.29-179
 Arquitectura: x86_64
 Descripción: Low-level binding to SQLite3. Includes UTF8 and BLOB support.
 Upstream: https://github.com/IreneKnapp/direct-sqlite
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell persistent sqlite
 Paquete: haskell-persistent-sqlite
 Repositorio: extra
-Versión: 2.13.3.0-68
+Versión: 2.13.3.0-69
 Arquitectura: x86_64
 Descripción: Backend for the persistent library using sqlite3
 Upstream: https://www.yesodweb.com/book/persistent
@@ -736,12 +736,12 @@ Estado SST: [ ]
 50. qemu hw display virtio gpu pci gl
 Paquete: qemu-hw-display-virtio-gpu-pci-gl
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU virtio-gpu-pci-gl display device
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: qemu-common=11.1.3-1
+Dependencias: qemu-common=11.1.4-1
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —

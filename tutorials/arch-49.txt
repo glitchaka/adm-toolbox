@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell equivalence
 Paquete: haskell-equivalence
 Repositorio: extra
-Versión: 0.4.1.1-119
+Versión: 0.4.1.1-120
 Arquitectura: x86_64
 Descripción: Maintaining an equivalence relation implemented as union-find using STT.
 Upstream: https://bitbucket.org/paba/equivalence/
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell gi harfbuzz
 Paquete: haskell-gi-harfbuzz
 Repositorio: extra
-Versión: 0.0.10-247
+Versión: 0.0.10-248
 Arquitectura: x86_64
 Descripción: HarfBuzz bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell hslua module text
 Paquete: haskell-hslua-module-text
 Repositorio: extra
-Versión: 1.2.0-28
+Versión: 1.2.0-29
 Arquitectura: x86_64
 Descripción: Lua module for text
 Upstream: https://github.com/hslua/hslua-module-text
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell lukko
 Paquete: haskell-lukko
 Repositorio: extra
-Versión: 0.1.2-90
+Versión: 0.1.2-91
 Arquitectura: x86_64
 Descripción: Access to platform dependent file locking APIs
 Upstream: https://github.com/phadej/lukko
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell old time
 Paquete: haskell-old-time
 Repositorio: extra
-Versión: 1.1.1.0-66
+Versión: 1.1.1.0-67
 Arquitectura: x86_64
 Descripción: This package provides the ability to adapt to locale conventions such as date and time formats.
 Upstream: https://hackage.haskell.org/package/old-time
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell text builder dev
 Paquete: haskell-text-builder-dev
 Repositorio: extra
-Versión: 0.3.4.4-3
+Versión: 0.3.4.4-4
 Arquitectura: x86_64
 Descripción: Edge of developments for "text-builder"
 Upstream: https://github.com/nikita-volkov/text-builder-dev
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell yesod
 Paquete: haskell-yesod
 Repositorio: extra
-Versión: 1.6.2.3-104
+Versión: 1.6.2.3-105
 Arquitectura: x86_64
 Descripción: Creation of type-safe, RESTful web applications.
 Upstream: http://www.yesodweb.com/
@@ -766,12 +766,12 @@ Estado SST: [ ]
 52. qemu hw display qxl
 Paquete: qemu-hw-display-qxl
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU QXL display device
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: glibc, pixman, libgcc, libpixman-1.so=0-64, qemu-common=11.1.3-1, qemu-ui-spice-core=11.1.3-1, spice, libspice-server.so=1-64
+Dependencias: glibc, pixman, libgcc, libpixman-1.so=0-64, qemu-common=11.1.4-1, qemu-ui-spice-core=11.1.4-1, spice, libspice-server.so=1-64
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —
@@ -781,12 +781,12 @@ Estado SST: [ ]
 53. qemu ui gtk
 Paquete: qemu-ui-gtk
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU GTK UI driver
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: cairo, gdk-pixbuf2, libgdk_pixbuf-2.0.so=0-64, glib2, libgobject-2.0.so=0-64, libglib-2.0.so=0-64, glibc, gtk3, libgdk-3.so=0-64, libgtk-3.so=0-64, libepoxy, libgcc, libx11, pixman, libpixman-1.so=0-64, qemu-common=11.1.3-1, qemu-ui-opengl, vte3, libvte-2.91.so=0-64
+Dependencias: cairo, gdk-pixbuf2, libgdk_pixbuf-2.0.so=0-64, glib2, libgobject-2.0.so=0-64, libglib-2.0.so=0-64, glibc, gtk3, libgdk-3.so=0-64, libgtk-3.so=0-64, libepoxy, libgcc, libx11, pixman, libpixman-1.so=0-64, qemu-common=11.1.4-1, qemu-ui-opengl, vte3, libvte-2.91.so=0-64
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —

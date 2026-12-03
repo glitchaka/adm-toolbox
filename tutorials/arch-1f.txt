@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. firefox developer edition i18n sl
 Paquete: firefox-developer-edition-i18n-sl
 Repositorio: extra
-Versión: 162.0b4-1
+Versión: 162.0b5-1
 Arquitectura: any
 Descripción: Slovenian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b4
+Dependencias: firefox-developer-edition>=162.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -211,14 +211,14 @@ Estado SST: [ ]
 15. git graph
 Paquete: git-graph
 Repositorio: extra
-Versión: 0.9.0-1
+Versión: 0.9.1-1
 Arquitectura: x86_64
 Descripción: show clear git graphs arranged following different branching model
 Upstream: https://github.com/mlange-42/git-graph
 Licencia: MIT
 Dependencias: glibc, libgcc, libgit2, libgit2.so=1.9-64, zlib, libz.so
 Opcionales: —
-Compilación: cargo, cargo-edit
+Compilación: cargo
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell bytestring handle
 Paquete: haskell-bytestring-handle
 Repositorio: extra
-Versión: 0.1.0.6-337
+Versión: 0.1.0.6-338
 Arquitectura: x86_64
 Descripción: ByteString-backed Handles
 Upstream: http://hub.darcs.net/ganesh/bytestring-handle
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell lens action
 Paquete: haskell-lens-action
 Repositorio: extra
-Versión: 0.2.6-411
+Versión: 0.2.6-412
 Arquitectura: x86_64
 Descripción: Monadic Getters and Folds
 Upstream: https://github.com/ekmett/lens-action
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell polysemy
 Paquete: haskell-polysemy
 Repositorio: extra
-Versión: 1.9.2.0-181
+Versión: 1.9.2.0-182
 Arquitectura: x86_64
 Descripción: Higher-order, low-boilerplate, zero-cost free monads
 Upstream: https://github.com/isovector/polysemy
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell retrie
 Paquete: haskell-retrie
 Repositorio: extra
-Versión: 2.0.0-18
+Versión: 2.0.0-19
 Arquitectura: x86_64
 Descripción: A powerful, easy-to-use codemodding tool for Haskell.
 Upstream: https://github.com/xich/retrie
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell unicode transforms
 Paquete: haskell-unicode-transforms
 Repositorio: extra
-Versión: 0.4.0.1-253
+Versión: 0.4.0.1-254
 Arquitectura: x86_64
 Descripción: Unicode transforms (normalization NFC/NFD/NFKC/NFKD)
 Upstream: https://github.com/composewell/unicode-transforms/
@@ -781,12 +781,12 @@ Estado SST: [ ]
 53. qemu system xtensa
 Paquete: qemu-system-xtensa
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU system emulator for Xtensa
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: capstone, fuse3, libgcc, glibc, glib2, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, gnutls, keyutils, libaio, libelf, libbpf, libbpf.so=1-64, libjpeg-turbo, libjpeg.so=8-64, libpng, libsasl, libseccomp, libseccomp.so=2-64, libslirp, libslirp.so=0-64, liburing, liburing.so=2-64, libxdp, libxdp.so=1-64, lzo, ndctl, numactl, libnuma.so=1-64, pam, libpam.so=0-64, pixman, libpixman-1.so=0-64, qemu-common=11.1.3-1, rdma-core, snappy, vde2, zlib, zstd, libzstd.so=1-64, dtc, systemd-libs, libudev.so=1-64
+Dependencias: capstone, fuse3, libgcc, glibc, glib2, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, gnutls, keyutils, libaio, libelf, libbpf, libbpf.so=1-64, libjpeg-turbo, libjpeg.so=8-64, libpng, libsasl, libseccomp, libseccomp.so=2-64, libslirp, libslirp.so=0-64, liburing, liburing.so=2-64, libxdp, libxdp.so=1-64, lzo, ndctl, numactl, libnuma.so=1-64, pam, libpam.so=0-64, pixman, libpixman-1.so=0-64, qemu-common=11.1.4-1, rdma-core, snappy, vde2, zlib, zstd, libzstd.so=1-64, dtc, systemd-libs, libudev.so=1-64
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —

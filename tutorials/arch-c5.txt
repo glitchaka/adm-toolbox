@@ -16,7 +16,7 @@ Estado SST: [ ]
 2. c2hs
 Paquete: c2hs
 Repositorio: extra
-Versión: 0.28.8-417
+Versión: 0.28.8-418
 Arquitectura: x86_64
 Descripción: C->Haskell FFI tool that gives some cross-language type safety
 Upstream: https://github.com/haskell/c2hs
@@ -76,12 +76,12 @@ Estado SST: [ ]
 6. firefox developer edition i18n be
 Paquete: firefox-developer-edition-i18n-be
 Repositorio: extra
-Versión: 162.0b4-1
+Versión: 162.0b5-1
 Arquitectura: any
 Descripción: Belarusian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b4
+Dependencias: firefox-developer-edition>=162.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell criterion measurement
 Paquete: haskell-criterion-measurement
 Repositorio: extra
-Versión: 0.2.5.0-40
+Versión: 0.2.5.0-41
 Arquitectura: x86_64
 Descripción: Criterion measurement functionality and associated types
 Upstream: https://github.com/haskell/criterion
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell hspec smallcheck
 Paquete: haskell-hspec-smallcheck
 Repositorio: extra
-Versión: 0.5.3-215
+Versión: 0.5.3-216
 Arquitectura: x86_64
 Descripción: SmallCheck support for the Hspec testing framework
 Upstream: http://hspec.github.io/
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell src exts
 Paquete: haskell-src-exts
 Repositorio: extra
-Versión: 1.23.1-527
+Versión: 1.23.1-529
 Arquitectura: x86_64
 Descripción: Manipulating Haskell source: abstract syntax, lexer, parser, and pretty-printer
 Upstream: https://github.com/haskell-suite/haskell-src-exts
@@ -616,15 +616,15 @@ Estado SST: [ ]
 42. python standardwebhooks
 Paquete: python-standardwebhooks
 Repositorio: extra
-Versión: 1.3.0-1
+Versión: 1.4.0-1
 Arquitectura: any
 Descripción: Python library for verifying and signing Standard Webhooks
 Upstream: https://github.com/standard-webhooks/standard-webhooks
 Licencia: MIT
 Dependencias: python
-Opcionales: —
+Opcionales: python-cryptography: Ed25519 webhook signing and verification
 Compilación: git, python-build, python-hatchling, python-installer
-Pruebas: python-pytest
+Pruebas: python-cryptography, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
@@ -646,12 +646,12 @@ Estado SST: [ ]
 44. qemu system riscv
 Paquete: qemu-system-riscv
 Repositorio: extra
-Versión: 11.1.3-1
+Versión: 11.1.4-1
 Arquitectura: x86_64
 Descripción: QEMU system emulator for RISC-V
 Upstream: https://www.qemu.org/
 Licencia: BSD-2-Clause, BSD-2-Clause-Patent, BSD-3-Clause, CC0-1.0, FSFAP, GPL-1.0-or-later, GPL-2.0-only, GPL-2.0-only WITH Linux-syscall-note, GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause, GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause, GPL-2.0-or-later, GPL-2.0-or-later OR BSD-3-Clause, GPL-2.0-or-later WITH Linux-syscall-note, ISC, LGPL-2.1-only OR BSD-3-Clause, LGPL-2.0-or-later, LGPL-2.1-or-later, LicenseRef-Public-Domain, MIT
-Dependencias: capstone, fuse3, libgcc, glibc, glib2, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, gnutls, keyutils, libaio, libelf, libbpf, libbpf.so=1-64, libjpeg-turbo, libjpeg.so=8-64, libpng, libsasl, libseccomp, libseccomp.so=2-64, libslirp, libslirp.so=0-64, liburing, liburing.so=2-64, libxdp, libxdp.so=1-64, lzo, ndctl, numactl, libnuma.so=1-64, pam, libpam.so=0-64, pixman, libpixman-1.so=0-64, qemu-common=11.1.3-1, rdma-core, snappy, vde2, zlib, zstd, libzstd.so=1-64, dtc, edk2-riscv64, qemu-system-riscv-firmware=11.1.3-1, systemd-libs, libudev.so=1-64
+Dependencias: capstone, fuse3, libgcc, glibc, glib2, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libgmodule-2.0.so=0-64, gnutls, keyutils, libaio, libelf, libbpf, libbpf.so=1-64, libjpeg-turbo, libjpeg.so=8-64, libpng, libsasl, libseccomp, libseccomp.so=2-64, libslirp, libslirp.so=0-64, liburing, liburing.so=2-64, libxdp, libxdp.so=1-64, lzo, ndctl, numactl, libnuma.so=1-64, pam, libpam.so=0-64, pixman, libpixman-1.so=0-64, qemu-common=11.1.4-1, rdma-core, snappy, vde2, zlib, zstd, libzstd.so=1-64, dtc, edk2-riscv64, qemu-system-riscv-firmware=11.1.4-1, systemd-libs, libudev.so=1-64
 Opcionales: —
 Compilación: alsa-lib, brltty, bzip2, cairo, capstone, curl, dtc, fuse3, libgcc, gdk-pixbuf2, glib2, glib2-devel, gnutls, gtk3, jack, keyutils, libaio, libbpf, libcacard, libcap-ng, libcbor, libepoxy, libiscsi, libnfs, libpipewire, libpng, libpulse, libsasl, libseccomp, libslirp, libssh, liburing, libusb, libx11, libxdp, libxml2, libxkbcommon, lzo, mesa, meson, multipath-tools, ncurses, ndctl, numactl, pam, pcre2, python, python-distlib, python-setuptools, python-pip, python-sphinx, python-sphinx_rtd_theme, rdma-core, rutabaga-ffi, sdl2, sdl2_image, snappy, spice-protocol, spice, systemd, usbredir, vde2, virglrenderer, vte3, zlib, zlib-static, zstd
 Pruebas: —
