@@ -616,14 +616,14 @@ Estado SST: [ ]
 42. python aotriton
 Paquete: python-aotriton
 Repositorio: extra
-Versión: 0.13b-2
+Versión: 0.15b-2
 Arquitectura: x86_64
 Descripción: Ahead of Time Triton Math Library
 Upstream: https://github.com/ROCm/aotriton
 Licencia: MIT
-Dependencias: libgcc, libstdc++, glibc, hip-runtime-amd, hipsparselt, python, python-triton, rocm-core
+Dependencias: libgcc, libstdc++, glibc, hip-runtime-amd, hipsparselt, python, python-triton>=3.9.0, rocm-core, xz
 Opcionales: —
-Compilación: cmake, git, ninja, pybind11, python-filelock, python-iniconfig, python-msgpack, python-numpy, python-packaging, python-pandas, python-pluggy, python-setuptools, python-wheel, python-yaml, rocm-toolchain, rocm-llvm
+Compilación: cmake, git, ninja, pybind11, python-filelock, python-iniconfig, python-msgpack, python-numpy, python-packaging, python-pandas, python-pluggy, python-setuptools, python-wheel, python-yaml, rocm-toolchain, rocm-llvm, python-flydsl=0.3.1
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -856,7 +856,7 @@ Estado SST: [ ]
 58. qwen code
 Paquete: qwen-code
 Repositorio: extra
-Versión: 0.25.2-1
+Versión: 0.25.3-1
 Arquitectura: x86_64
 Descripción: Open-source AI agent for the terminal, optimized for Qwen-Coder
 Upstream: https://github.com/QwenLM/qwen-code

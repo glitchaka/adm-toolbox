@@ -433,7 +433,22 @@ Pruebas: busted
 Proporciona: —
 Estado SST: [ ]
 
-30. maui pix
+30. luciole
+Paquete: luciole
+Repositorio: extra
+Versión: 1.0.0-1
+Arquitectura: x86_64
+Descripción: A smooth, native Wayland file manager
+Upstream: https://github.com/noctalia-dev/luciole
+Licencia: MIT
+Dependencias: acl, adwaita-icon-theme, cairo, curl, dconf, fontconfig, freetype2, gdk-pixbuf2, glib2, glibc, gsettings-desktop-schemas, gvfs, harfbuzz, hicolor-icon-theme, libarchive, libgcc, libglvnd, libpng, librsvg, libstdc++, libxkbcommon, libxml2, pango, shared-mime-info, tomlplusplus, wayland, xz
+Opcionales: ffmpeg: video and audio thumbnails and metadata, ffmpegthumbnailer: filmstrip edges on video thumbnails, poppler: PDF thumbnails and metadata, 7zip: encrypted 7z archives, gvfs-smb: SMB network locations, gvfs-dnssd: WebDAV and DNS-SD network discovery, glib-networking: secure WebDAV (TLS), xdg-terminal-exec: automatic terminal selection, xdg-desktop-portal: use Luciole as the Open and Save file picker
+Compilación: git, meson, nlohmann-json, stb, wayland-protocols
+Pruebas: ffmpeg, poppler, 7zip
+Proporciona: —
+Estado SST: [ ]
+
+31. maui pix
 Paquete: maui-pix
 Repositorio: extra
 Versión: 4.0.2-2
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. neovim qt
+32. neovim qt
 Paquete: neovim-qt
 Repositorio: extra
 Versión: 0.2.20-1
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. netdata
+33. netdata
 Paquete: netdata
 Repositorio: extra
 Versión: 2.13.0-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. nickel
+34. nickel
 Paquete: nickel
 Repositorio: extra
 Versión: 1.18.0-2
@@ -493,7 +508,7 @@ Pruebas: python
 Proporciona: —
 Estado SST: [ ]
 
-34. ocaml pcre2
+35. ocaml pcre2
 Paquete: ocaml-pcre2
 Repositorio: extra
 Versión: 8.0.4-3
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl mail dkim
+36. perl mail dkim
 Paquete: perl-mail-dkim
 Repositorio: extra
 Versión: 1.20261116-1
@@ -523,7 +538,7 @@ Pruebas: perl>=5.6, perl-net-dns, perl-net-dns-resolver-mock, perl-test-requires
 Proporciona: —
 Estado SST: [ ]
 
-36. php sodium
+37. php sodium
 Paquete: php-sodium
 Repositorio: extra
 Versión: 8.5.13-1
@@ -538,7 +553,7 @@ Pruebas: procps-ng
 Proporciona: php-sodium-interpreter=8.5
 Estado SST: [ ]
 
-37. projectm
+38. projectm
 Paquete: projectm
 Repositorio: extra
 Versión: 3.1.12-5
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. python argcomplete
+39. python argcomplete
 Paquete: python-argcomplete
 Repositorio: extra
 Versión: 3.8.0-1
@@ -568,7 +583,7 @@ Pruebas: fish, python-pexpect, python-pip, python-setuptools, tcsh, zsh
 Proporciona: —
 Estado SST: [ ]
 
-39. python gssapi
+40. python gssapi
 Paquete: python-gssapi
 Repositorio: extra
 Versión: 1.12.0-1
@@ -583,7 +598,7 @@ Pruebas: python-k5test, python-parameterized
 Proporciona: —
 Estado SST: [ ]
 
-40. python lupa
+41. python lupa
 Paquete: python-lupa
 Repositorio: extra
 Versión: 2.8-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. python markdown it py
+42. python markdown it py
 Paquete: python-markdown-it-py
 Repositorio: extra
 Versión: 4.2.0-1
@@ -613,7 +628,7 @@ Pruebas: python-pytest, python-pytest-regressions, python-mdit_py_plugins, pytho
 Proporciona: —
 Estado SST: [ ]
 
-42. python opentelemetry processor baggage
+43. python opentelemetry processor baggage
 Paquete: python-opentelemetry-processor-baggage
 Repositorio: extra
 Versión: 0.66b3-1
@@ -628,7 +643,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-43. python opentelemetry propagator aws xray
+44. python opentelemetry propagator aws xray
 Paquete: python-opentelemetry-propagator-aws-xray
 Repositorio: extra
 Versión: 0.66b3-1
@@ -643,7 +658,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-44. python plexapi
+45. python plexapi
 Paquete: python-plexapi
 Repositorio: extra
 Versión: 4.18.3-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. python pyct
+46. python pyct
 Paquete: python-pyct
 Repositorio: extra
 Versión: 0.6.0-1
@@ -673,10 +688,10 @@ Pruebas: python-pytest, python-requests, python-yaml
 Proporciona: —
 Estado SST: [ ]
 
-46. python shtab
+47. python shtab
 Paquete: python-shtab
 Repositorio: extra
-Versión: 1.14.0-1
+Versión: 1.14.1-1
 Arquitectura: any
 Descripción: Automagic shell tab completion for Python CLI applications
 Upstream: https://github.com/iterative/shtab
@@ -688,7 +703,7 @@ Pruebas: python-click, python-pytest, python-pytest-timeout
 Proporciona: —
 Estado SST: [ ]
 
-47. python snappy
+48. python snappy
 Paquete: python-snappy
 Repositorio: extra
 Versión: 0.7.2-3
@@ -703,7 +718,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-48. python sphinxcontrib serializinghtml
+49. python sphinxcontrib serializinghtml
 Paquete: python-sphinxcontrib-serializinghtml
 Repositorio: extra
 Versión: 2.0.0-5
@@ -718,7 +733,7 @@ Pruebas: python-pytest, python-sphinx
 Proporciona: —
 Estado SST: [ ]
 
-49. qemu system microblaze
+50. qemu system microblaze
 Paquete: qemu-system-microblaze
 Repositorio: extra
 Versión: 11.1.4-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. qemu ui dbus
+51. qemu ui dbus
 Paquete: qemu-ui-dbus
 Repositorio: extra
 Versión: 11.1.4-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. redmine
+52. redmine
 Paquete: redmine
 Repositorio: extra
 Versión: 7.0.3-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. reproducible faketools tar
+53. reproducible faketools tar
 Paquete: reproducible-faketools-tar
 Repositorio: extra
 Versión: 0.5.5-3
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. riscv64 elf gdb
+54. riscv64 elf gdb
 Paquete: riscv64-elf-gdb
 Repositorio: extra
 Versión: 18.1-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. ruby matrix
+55. ruby matrix
 Paquete: ruby-matrix
 Repositorio: extra
 Versión: 0.4.3-1
@@ -808,7 +823,7 @@ Pruebas: ruby-bundler, ruby-test-unit, ruby-test-unit-ruby-core
 Proporciona: —
 Estado SST: [ ]
 
-55. scim
+56. scim
 Paquete: scim
 Repositorio: extra
 Versión: 1.4.18-5
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. scponly
+57. scponly
 Paquete: scponly
 Repositorio: extra
 Versión: 4.8-12
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. shader slang
+58. shader slang
 Paquete: shader-slang
 Repositorio: extra
 Versión: 2026.18.2-2
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. soapybladerf
+59. soapybladerf
 Paquete: soapybladerf
 Repositorio: extra
 Versión: 0.4.4-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. stylish haskell
+60. stylish haskell
 Paquete: stylish-haskell
 Repositorio: extra
 Versión: 0.14.5.0-104
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. switcheroo control
+61. switcheroo control
 Paquete: switcheroo-control
 Repositorio: extra
 Versión: 3.0-2
@@ -898,7 +913,7 @@ Pruebas: umockdev
 Proporciona: —
 Estado SST: [ ]
 
-61. texlive langfrench
+62. texlive langfrench
 Paquete: texlive-langfrench
 Repositorio: extra
 Versión: 2026.1-1
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: texlive-aeguill, texlive-annee-scolaire, texlive-apprendre-a-programmer-en-tex, texlive-apprends-latex, texlive-babel-basque, texlive-babel-french, texlive-basque-book, texlive-basque-date, texlive-bib-fr, texlive-bibleref-french, texlive-booktabs-fr, texlive-cahierprof, texlive-couleurs-fr, texlive-droit-fr, texlive-e-french, texlive-epslatex-fr, texlive-expose-expl3-dunkerque-2019, texlive-facture, texlive-faq-fr, texlive-faq-fr-gutenberg, texlive-formation-latex-ul, texlive-frenchmath, texlive-frletter, texlive-frpseudocode, texlive-hyphen-basque, texlive-hyphen-french, texlive-impatient-fr, texlive-impnattypo, texlive-l2tabu-french, texlive-latex2e-help-texinfo-fr, texlive-letgut, texlive-lshort-french, texlive-mafr, texlive-matapli, texlive-panneauxroute, texlive-profcollege, texlive-proflabo, texlive-proflycee, texlive-profsio, texlive-tabvar, texlive-tdsfrmath, texlive-texlive-fr, texlive-translation-array-fr, texlive-translation-dcolumn-fr, texlive-translation-natbib-fr, texlive-translation-tabbing-fr, texlive-variations, texlive-visualfaq-fr, texlive-visualtikz
 Estado SST: [ ]
 
-62. vlc gui qt
+63. vlc gui qt
 Paquete: vlc-gui-qt
 Repositorio: extra
 Versión: 3.0.24-4
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. vlc plugin mtp
+64. vlc plugin mtp
 Paquete: vlc-plugin-mtp
 Repositorio: extra
 Versión: 3.0.24-4
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. xortool
+65. xortool
 Paquete: xortool
 Repositorio: extra
 Versión: 1.1.0-1
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. z3
+66. z3
 Paquete: z3
 Repositorio: extra
 Versión: 4.16.0-1
