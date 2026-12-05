@@ -241,16 +241,16 @@ Estado SST: [ ]
 17. libuhd
 Paquete: libuhd
 Repositorio: extra
-Versión: 4.9.0.1-8
+Versión: 4.11.0.0-2
 Arquitectura: x86_64
 Descripción: Universal Software Radio Peripheral (USRP) userspace driver
 Upstream: https://github.com/EttusResearch/uhd
 Licencia: GPL-3.0-or-later
-Dependencias: boost-libs, dpdk, glibc, libgcc, libstdc++, libusb, python
+Dependencias: boost-libs, dpdk, glibc, grpc, libgcc, libstdc++, libusb, protobuf, python
 Opcionales: —
-Compilación: boost, boost-libs, cmake, doxygen, dpdk, git, pybind11, python-mako, python-numpy, python-ruamel-yaml, python-setuptools
+Compilación: boost, boost-libs, cmake, doxygen, dpdk, git, grpc, protobuf, pybind11, python-mako, python-numpy, python-ruamel-yaml, python-setuptools
 Pruebas: python-requests
-Proporciona: libuhd.so=4.9.0-64
+Proporciona: libuhd.so=4.11.0-64
 Estado SST: [ ]
 
 18. libva
@@ -601,7 +601,7 @@ Estado SST: [ ]
 41. psi plugins
 Paquete: psi-plugins
 Repositorio: extra
-Versión: 1.6-2
+Versión: 1.6.2-1
 Arquitectura: x86_64
 Descripción: Additional features for Psi
 Upstream: https://psi-im.org

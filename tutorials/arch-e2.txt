@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. openscap
 Paquete: openscap
 Repositorio: extra
-Versión: 1.4.5-4
+Versión: 1.4.6-1
 Arquitectura: x86_64
 Descripción: Open Source Security Compliance Solution
 Upstream: https://www.open-scap.org/
@@ -474,7 +474,7 @@ Licencia: LGPL-2.1-or-later
 Dependencias: acl, bash, bzip2, curl, dbus, glibc, libcap, libgcrypt, libgcc, libxml2, libxslt, libyaml, pcre2, perl, python, util-linux-libs, xmlsec
 Opcionales: libguestfs: oscap-vm utility for scanning virtual machines, openssh: oscap-ssh utility for scanning remote hosts, podman: oscap-podman utility for scanning containers, python-docker: oscap-docker utility for scanning containers, python-requests: oscap-docker utility for scanning containers, rpm-tools: scap-as-rpm utility for creating RPM packages
 Compilación: cmake, openssl, swig
-Pruebas: perl-xml-parser, perl-xml-xpath
+Pruebas: inetutils, perl-xml-parser, perl-xml-xpath, procps-ng
 Proporciona: libopenscap.so=33-64, libopenscap_sce.so=33-64
 Estado SST: [ ]
 
@@ -646,7 +646,7 @@ Estado SST: [ ]
 44. python opentelemetry instrumentation falcon
 Paquete: python-opentelemetry-instrumentation-falcon
 Repositorio: extra
-Versión: 0.66b3-1
+Versión: 0.67b0-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for Falcon
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib

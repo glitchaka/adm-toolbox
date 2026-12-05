@@ -571,7 +571,7 @@ Estado SST: [ ]
 39. python fastmcp events
 Paquete: python-fastmcp-events
 Repositorio: extra
-Versión: 4.2.6-1
+Versión: 4.2.7-1
 Arquitectura: any
 Descripción: Events for FastMCP servers and clients
 Upstream: https://github.com/PrefectHQ/fastmcp
@@ -579,7 +579,7 @@ Licencia: Apache-2.0
 Dependencias: python, python-fastmcp
 Opcionales: python-pydocket: Redis-backed event log, python-redis: Redis client for persistent event logs
 Compilación: git, python-build, python-hatchling, python-installer, python-uv-dynamic-versioning, python-wheel
-Pruebas: jq, npm, python-anthropic, python-coverage, python-cryptography, python-dirty-equals, python-fastapi, python-google-genai, python-hypothesis, python-httpx, python-inline-snapshot, python-openai, python-opentelemetry-sdk, python-prefab-ui, python-psutil, python-pydantic-monty, python-pydocket, python-pyjwt, python-pytest, python-pytest-asyncio, python-pytest-env, python-pytest-examples, python-pytest-retry, python-pytest-timeout, uv, valkey
+Pruebas: jq, npm, python-anthropic, python-coverage, python-cryptography, python-dirty-equals, python-fastapi, python-google-genai, python-hypothesis, python-httpx, python-inline-snapshot, python-openai, python-opentelemetry-sdk, python-prefab-ui, python-psutil, python-pydantic-monty, python-pydocket, python-pyjwt, python-pytest, python-pytest-asyncio, python-pytest-env, python-pytest-examples, python-pytest-retry, python-pytest-timeout, python-standardwebhooks, uv, valkey
 Proporciona: —
 Estado SST: [ ]
 
@@ -631,7 +631,7 @@ Estado SST: [ ]
 43. python opentelemetry instrumentation starlette
 Paquete: python-opentelemetry-instrumentation-starlette
 Repositorio: extra
-Versión: 0.66b3-1
+Versión: 0.67b0-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for Starlette
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -646,7 +646,7 @@ Estado SST: [ ]
 44. python opentelemetry proto
 Paquete: python-opentelemetry-proto
 Repositorio: extra
-Versión: 1.45.3-1
+Versión: 1.46.0-1
 Arquitectura: any
 Descripción: OpenTelemetry Python Proto
 Upstream: https://github.com/open-telemetry/opentelemetry-python
@@ -654,7 +654,7 @@ Licencia: Apache-2.0
 Dependencias: python, python-protobuf
 Opcionales: —
 Compilación: git, python-build, python-hatchling, python-installer
-Pruebas: python-asgiref, python-flaky, python-googleapis-common-protos, python-grpcio, python-mocket, python-protobuf, python-psutil, python-pytest, python-pytest-benchmark, python-requests, python-typing_extensions, python-urllib3
+Pruebas: python-asgiref, python-flaky, python-googleapis-common-protos, python-grpcio, python-mocket, python-protobuf, python-psutil, python-pysocks, python-pytest, python-pytest-benchmark, python-requests, python-typing_extensions, python-urllib3
 Proporciona: —
 Estado SST: [ ]
 
@@ -886,7 +886,7 @@ Estado SST: [ ]
 60. symengine
 Paquete: symengine
 Repositorio: extra
-Versión: 0.15.0-2
+Versión: 0.15.0-3
 Arquitectura: x86_64
 Descripción: Fast symbolic manipulation library, written in C++
 Upstream: http://sympy.org/

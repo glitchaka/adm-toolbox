@@ -88,7 +88,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-7. cotp
+7. cl iolib
+Paquete: cl-iolib
+Repositorio: extra
+Versión: 0.8.4.r16.g926e172-2
+Arquitectura: any
+Descripción: I/O library for Common Lisp
+Upstream: https://github.com/sionescu/iolib
+Licencia: MIT
+Dependencias: common-lisp, cl-asdf, libfixposix, cl-cffi, cl-bordeaux-threads, cl-idna, cl-swap-bytes
+Opcionales: —
+Compilación: git
+Pruebas: sbcl
+Proporciona: —
+Estado SST: [ ]
+
+8. cotp
 Paquete: cotp
 Repositorio: extra
 Versión: 1.11.1-1
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. db
+9. db
 Paquete: db
 Repositorio: core
 Versión: 6.2.32-4
@@ -118,7 +133,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. dnf5
+10. dnf5
 Paquete: dnf5
 Repositorio: extra
 Versión: 5.4.8.0-1
@@ -133,7 +148,7 @@ Pruebas: cppunit, createrepo_c, perl-test-exception
 Proporciona: —
 Estado SST: [ ]
 
-10. easyeffects
+11. easyeffects
 Paquete: easyeffects
 Repositorio: extra
 Versión: 8.3.3-1
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. enca
+12. enca
 Paquete: enca
 Repositorio: extra
 Versión: 1.22-1
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. faust
+13. faust
 Paquete: faust
 Repositorio: extra
 Versión: 2.95.5-1
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: libfaustmachine.so=0-64, libfaust.so=2-64, libOSCFaust.so=1-64, libHTTPDFaust.so=0-64
 Estado SST: [ ]
 
-13. firefox i18n gn
+14. firefox i18n gn
 Paquete: firefox-i18n-gn
 Repositorio: extra
 Versión: 161.0.1-1
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: firefox-i18n=161.0.1-1
 Estado SST: [ ]
 
-14. firewalld
+15. firewalld
 Paquete: firewalld
 Repositorio: extra
 Versión: 2.5.2-1
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. fusion icon
+16. fusion icon
 Paquete: fusion-icon
 Repositorio: extra
 Versión: 0.2.4-1
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. gensio
+17. gensio
 Paquete: gensio
 Repositorio: extra
 Versión: 3.0.4-2
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. geonkick vst3
+18. geonkick vst3
 Paquete: geonkick-vst3
 Repositorio: extra
 Versión: 3.9.0-1
@@ -253,10 +268,10 @@ Pruebas: lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-18. gmic
+19. gmic
 Paquete: gmic
 Repositorio: extra
-Versión: 4.1.0-1
+Versión: 4.1.1-1
 Arquitectura: x86_64
 Descripción: GREYC's Magic Image Converter: image processing framework
 Upstream: https://gmic.eu/
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. grafana agentctl
+20. grafana agentctl
 Paquete: grafana-agentctl
 Repositorio: extra
 Versión: 0.44.8-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. gst plugin csound
+21. gst plugin csound
 Paquete: gst-plugin-csound
 Repositorio: extra
 Versión: 0.15.4-2
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. gst plugin rstracers
+22. gst plugin rstracers
 Paquete: gst-plugin-rstracers
 Repositorio: extra
 Versión: 0.15.4-2
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. gtest
+23. gtest
 Paquete: gtest
 Repositorio: extra
 Versión: 1.18.0-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: gmock, libgmock.so=1.18.0-64, libgmock_main.so=1.18.0-64, libgtest.so=1.18.0-64, libgtest_main.so=1.18.0-64
 Estado SST: [ ]
 
-23. haskell dlist instances
+24. haskell dlist instances
 Paquete: haskell-dlist-instances
 Repositorio: extra
 Versión: 0.1.1.1-385
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. haskell hls alternate number format plugin
+25. haskell hls alternate number format plugin
 Paquete: haskell-hls-alternate-number-format-plugin
 Repositorio: extra
 Versión: 2.4.0.0-56
@@ -358,7 +373,7 @@ Pruebas: git
 Proporciona: —
 Estado SST: [ ]
 
-25. haskell http download
+26. haskell http download
 Paquete: haskell-http-download
 Repositorio: extra
 Versión: 0.2.1.0-477
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. hunspell he
+27. hunspell he
 Paquete: hunspell-he
 Repositorio: extra
 Versión: 1.4-7
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: hunspell-dictionary
 Estado SST: [ ]
 
-27. ki18n
+28. ki18n
 Paquete: ki18n
 Repositorio: extra
 Versión: 6.32.0-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. kwallet
+29. kwallet
 Paquete: kwallet
 Repositorio: extra
 Versión: 6.32.0-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: org.freedesktop.secrets
 Estado SST: [ ]
 
-29. lesspipe
+30. lesspipe
 Paquete: lesspipe
 Repositorio: extra
 Versión: 2.30-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. lib32 libxkbcommon x11
+31. lib32 libxkbcommon x11
 Paquete: lib32-libxkbcommon-x11
 Repositorio: multilib
 Versión: 1.13.2-1
@@ -448,7 +463,7 @@ Pruebas: libgl, xorg-server-xvfb
 Proporciona: libxkbcommon-x11.so=0-32
 Estado SST: [ ]
 
-31. libcamera tools
+32. libcamera tools
 Paquete: libcamera-tools
 Repositorio: extra
 Versión: 0.7.2-4
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. libreoffice still oc
+33. libreoffice still oc
 Paquete: libreoffice-still-oc
 Repositorio: extra
 Versión: 26.2.7-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: libreoffice-oc, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-33. libwpd
+34. libwpd
 Paquete: libwpd
 Repositorio: extra
 Versión: 0.10.3-6
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. libykhsmauth
+35. libykhsmauth
 Paquete: libykhsmauth
 Repositorio: extra
 Versión: 2.8.0-3
@@ -508,7 +523,7 @@ Pruebas: bats
 Proporciona: libykhsmauth.so=2-64
 Estado SST: [ ]
 
-35. lua stdlib
+36. lua stdlib
 Paquete: lua-stdlib
 Repositorio: extra
 Versión: 41.2.4-1
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. marisa
+37. marisa
 Paquete: marisa
 Repositorio: extra
 Versión: 0.3.1-2
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. noto fonts emoji 3d
+38. noto fonts emoji 3d
 Paquete: noto-fonts-emoji-3d
 Repositorio: extra
 Versión: 1:20260924-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: emoji-font
 Estado SST: [ ]
 
-38. ocaml seq
+39. ocaml seq
 Paquete: ocaml-seq
 Repositorio: extra
 Versión: 0.3.1-5
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. opus docs
+40. opus docs
 Paquete: opus-docs
 Repositorio: extra
 Versión: 1.6.1-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. poco
+41. poco
 Paquete: poco
 Repositorio: extra
 Versión: 1.15.4-2
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: libPocoActiveRecord.so=124-64, libPocoCrypto.so=124-64, libPocoData.so=124-64, libPocoDataMySQL.so=124-64, libPocoDataODBC.so=124-64, libPocoDataSQLite.so=124-64, libPocoEncodings.so=124-64, libPocoFoundation.so=124-64, libPocoJSON.so=124-64, libPocoJWT.so=124-64, libPocoMongoDB.so=124-64, libPocoNet.so=124-64, libPocoNetSSL.so=124-64, libPocoPrometheus.so=124-64, libPocoRedis.so=124-64, libPocoUtil.so=124-64, libPocoXML.so=124-64, libPocoZip.so=124-64
 Estado SST: [ ]
 
-41. promtail
+42. promtail
 Paquete: promtail
 Repositorio: extra
 Versión: 3.6.6-1
@@ -613,10 +628,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python fastmcp tasks
+43. python fastmcp tasks
 Paquete: python-fastmcp-tasks
 Repositorio: extra
-Versión: 4.2.6-1
+Versión: 4.2.7-1
 Arquitectura: any
 Descripción: Background task execution for FastMCP servers
 Upstream: https://github.com/PrefectHQ/fastmcp
@@ -624,11 +639,11 @@ Licencia: Apache-2.0
 Dependencias: python, python-cryptography, python-fastmcp, python-pydocket, python-redis
 Opcionales: —
 Compilación: git, python-build, python-hatchling, python-installer, python-uv-dynamic-versioning, python-wheel
-Pruebas: jq, npm, python-anthropic, python-coverage, python-cryptography, python-dirty-equals, python-fastapi, python-google-genai, python-hypothesis, python-httpx, python-inline-snapshot, python-openai, python-opentelemetry-sdk, python-prefab-ui, python-psutil, python-pydantic-monty, python-pydocket, python-pyjwt, python-pytest, python-pytest-asyncio, python-pytest-env, python-pytest-examples, python-pytest-retry, python-pytest-timeout, uv, valkey
+Pruebas: jq, npm, python-anthropic, python-coverage, python-cryptography, python-dirty-equals, python-fastapi, python-google-genai, python-hypothesis, python-httpx, python-inline-snapshot, python-openai, python-opentelemetry-sdk, python-prefab-ui, python-psutil, python-pydantic-monty, python-pydocket, python-pyjwt, python-pytest, python-pytest-asyncio, python-pytest-env, python-pytest-examples, python-pytest-retry, python-pytest-timeout, python-standardwebhooks, uv, valkey
 Proporciona: —
 Estado SST: [ ]
 
-43. python hvac
+44. python hvac
 Paquete: python-hvac
 Repositorio: extra
 Versión: 2.4.0-2
@@ -643,10 +658,10 @@ Pruebas: python-pytest, python-authlib, python-flask, python-flask-sqlalchemy, p
 Proporciona: —
 Estado SST: [ ]
 
-44. python opentelemetry instrumentation redis
+45. python opentelemetry instrumentation redis
 Paquete: python-opentelemetry-instrumentation-redis
 Repositorio: extra
-Versión: 0.66b3-1
+Versión: 0.67b0-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for Redis
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -658,7 +673,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-45. python pykeepass
+46. python pykeepass
 Paquete: python-pykeepass
 Repositorio: extra
 Versión: 4.2.0-1
@@ -673,7 +688,7 @@ Pruebas: python-pyotp
 Proporciona: —
 Estado SST: [ ]
 
-46. python pylint plugin utils
+47. python pylint plugin utils
 Paquete: python-pylint-plugin-utils
 Repositorio: extra
 Versión: 0.9.0-3
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: python-pylint-plugin-utils
 Estado SST: [ ]
 
-47. python pyperformance
+48. python pyperformance
 Paquete: python-pyperformance
 Repositorio: extra
 Versión: 1.14.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python pytest mpl
+49. python pytest mpl
 Paquete: python-pytest-mpl
 Repositorio: extra
 Versión: 0.19.0-1
@@ -718,7 +733,7 @@ Pruebas: python-pytest, python-jinja
 Proporciona: —
 Estado SST: [ ]
 
-49. python sympy
+50. python sympy
 Paquete: python-sympy
 Repositorio: extra
 Versión: 1.14.0-6
@@ -733,7 +748,7 @@ Pruebas: python-hypothesis, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-50. python tomli w
+51. python tomli w
 Paquete: python-tomli-w
 Repositorio: extra
 Versión: 1.2.0-2
@@ -748,7 +763,7 @@ Pruebas: python-pytest, python-tomli
 Proporciona: —
 Estado SST: [ ]
 
-51. qemu guest agent
+52. qemu guest agent
 Paquete: qemu-guest-agent
 Repositorio: extra
 Versión: 11.1.4-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. qemu pr helper
+53. qemu pr helper
 Paquete: qemu-pr-helper
 Repositorio: extra
 Versión: 11.1.4-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. rabbitmq
+54. rabbitmq
 Paquete: rabbitmq
 Repositorio: extra
 Versión: 4.3.6-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. redland storage sqlite
+55. redland storage sqlite
 Paquete: redland-storage-sqlite
 Repositorio: extra
 Versión: 1:1.0.17-10
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. refine
+56. refine
 Paquete: refine
 Repositorio: extra
 Versión: 0.9.0-2
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. riscv64 linux gnu binutils
+57. riscv64 linux gnu binutils
 Paquete: riscv64-linux-gnu-binutils
 Repositorio: extra
 Versión: 2.47-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. rocm mlir libs
+58. rocm mlir libs
 Paquete: rocm-mlir-libs
 Repositorio: extra
 Versión: 2:10.2-1
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. ruby optimist
+59. ruby optimist
 Paquete: ruby-optimist
 Repositorio: extra
 Versión: 3.2.1-1
@@ -868,7 +883,7 @@ Pruebas: ruby-minitest, ruby-chronic
 Proporciona: —
 Estado SST: [ ]
 
-59. ruby titlecase
+60. ruby titlecase
 Paquete: ruby-titlecase
 Repositorio: extra
 Versión: 0.1.1+13+1d6b4f7-9
@@ -883,10 +898,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. sing geosite rule set
+61. sing geosite rule set
 Paquete: sing-geosite-rule-set
 Repositorio: extra
-Versión: 20261203122625-1
+Versión: 20261205032744-1
 Arquitectura: any
 Descripción: Geosite Rule Sets for sing-box
 Upstream: https://github.com/SagerNet/sing-geosite
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. spire agent
+62. spire agent
 Paquete: spire-agent
 Repositorio: extra
 Versión: 1.14.1-2
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: spire-agent
 Estado SST: [ ]
 
-62. tesseract data mya
+63. tesseract data mya
 Paquete: tesseract-data-mya
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-63. totem
+64. totem
 Paquete: totem
 Repositorio: extra
 Versión: 43.2-7
@@ -943,7 +958,7 @@ Pruebas: xorg-server-xvfb
 Proporciona: libtotem.so=0-64
 Estado SST: [ ]
 
-64. twitch tui
+65. twitch tui
 Paquete: twitch-tui
 Repositorio: extra
 Versión: 3.0.1-1
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. video downloader
+66. video downloader
 Paquete: video-downloader
 Repositorio: extra
 Versión: 0.12.31-2
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. vigra
+67. vigra
 Paquete: vigra
 Repositorio: extra
 Versión: 1.12.4-3
@@ -988,7 +1003,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-67. vim spell yi
+68. vim spell yi
 Paquete: vim-spell-yi
 Repositorio: extra
 Versión: 20220628-2
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-68. xdg utils
+69. xdg utils
 Paquete: xdg-utils
 Repositorio: extra
 Versión: 1.2.1-2
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-69. ziproxy
+70. ziproxy
 Paquete: ziproxy
 Repositorio: extra
 Versión: 3.3.2-8

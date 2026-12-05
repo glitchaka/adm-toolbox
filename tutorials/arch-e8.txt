@@ -106,12 +106,12 @@ Estado SST: [ ]
 8. deepin session shell
 Paquete: deepin-session-shell
 Repositorio: extra
-Versión: 6.0.71-1
+Versión: 6.2.0-1
 Arquitectura: x86_64
 Descripción: Deepin desktop-environment - session-shell module
 Upstream: https://github.com/linuxdeepin/dde-session-shell-snipe
 Licencia: GPL-3.0-or-later, LGPL-3.0-or-later
-Dependencias: bash, deepin-daemon, deepin-network-core, deepin-qt6integration, deepin-wallpapers, liblightdm-qt6, lightdm, dtk6core, dtk6gui, dtk6widget, libx11, libxcursor, qt6-svg, qt6-base, libxi, dconf, libxtst, glibc, libxext, libxfixes, pam, libgcc, libstdc++, libxrandr, libxcb, xcb-util-wm, openssl, deepin-session, systemd, xorg-setxkbmap
+Dependencias: bash, deepin-daemon, deepin-network-core, deepin-pw-check, deepin-qt6integration, deepin-wallpapers, liblightdm-qt6, lightdm, dtk6core, dtk6gui, dtk6widget, libx11, libxcursor, qt6-svg, qt6-base, libxi, dconf, libxtst, glibc, libxext, libxfixes, pam, libgcc, libstdc++, libxrandr, libxcb, xcb-util-wm, openssl, deepin-session, systemd, xorg-setxkbmap
 Opcionales: —
 Compilación: git, cmake, gmock, gtest, ninja, qt6-tools
 Pruebas: —
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. python opentelemetry instrumentation grpc
 Paquete: python-opentelemetry-instrumentation-grpc
 Repositorio: extra
-Versión: 0.66b3-1
+Versión: 0.67b0-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for gRPC
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -736,14 +736,14 @@ Estado SST: [ ]
 50. sdl gfx
 Paquete: sdl_gfx
 Repositorio: extra
-Versión: 2.0.27-2
+Versión: 2.0.28-1
 Arquitectura: x86_64
 Descripción: SDL graphics drawing primitives and other support functions
 Upstream: https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/
 Licencia: LGPL
 Dependencias: sdl
 Opcionales: —
-Compilación: —
+Compilación: cmake
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

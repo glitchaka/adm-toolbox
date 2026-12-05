@@ -481,14 +481,14 @@ Estado SST: [ ]
 33. luanti server
 Paquete: luanti-server
 Repositorio: extra
-Versión: 5.17.0-3
+Versión: 5.18.1-2
 Arquitectura: x86_64
 Descripción: Server of infinite-world block sandbox game
 Upstream: https://www.luanti.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: luanti-common, leveldb, curl, sqlite, hiredis, luajit, postgresql-libs, spatialindex, jsoncpp
+Dependencias: curl, glibc, gmp, hiredis, jsoncpp, leveldb, libgcc, libspatialindex, libstdc++, luajit, luanti-common, ncurses, openssl, postgresql-libs, sqlite, zlib, zstd
 Opcionales: —
-Compilación: sqlite, freetype2, leveldb, postgresql, libspatialindex, openal, libvorbis, curl, hicolor-icon-theme, cmake, ninja, hiredis, luajit, sdl2, libjpeg-turbo, libgl, libxi, git
+Compilación: cmake, curl, freetype2, git, glibc, gmp, hicolor-icon-theme, hiredis, leveldb, libgcc, libglvnd, libjpeg-turbo, libpng, libspatialindex, libstdc++, libvorbis, libzip, luajit, ncurses, ninja, openal, openssl, postgresql, sdl2-compat, sqlite, zlib, zstd
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

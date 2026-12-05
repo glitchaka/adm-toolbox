@@ -73,7 +73,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-6. cl trivial backtrace
+6. cl swap bytes
+Paquete: cl-swap-bytes
+Repositorio: extra
+Versión: 1.2.r9.g43ab141-2
+Arquitectura: any
+Descripción: Efficient endianness conversion for Common Lisp
+Upstream: https://github.com/sionescu/swap-bytes
+Licencia: MIT
+Dependencias: common-lisp, cl-asdf, cl-trivial-features
+Opcionales: —
+Compilación: git
+Pruebas: sbcl, cl-fiveam
+Proporciona: —
+Estado SST: [ ]
+
+7. cl trivial backtrace
 Paquete: cl-trivial-backtrace
 Repositorio: extra
 Versión: 1.1.0.r20.g6eb65bd-2
@@ -88,7 +103,7 @@ Pruebas: sbcl, cl-lift
 Proporciona: —
 Estado SST: [ ]
 
-7. emscripten
+8. emscripten
 Paquete: emscripten
 Repositorio: extra
 Versión: 7.0.1-1
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: binaryen
 Estado SST: [ ]
 
-8. espeak ng
+9. espeak ng
 Paquete: espeak-ng
 Repositorio: extra
 Versión: 1.52.0-1
@@ -118,7 +133,7 @@ Pruebas: python
 Proporciona: espeak-ng-espeak
 Estado SST: [ ]
 
-9. gbrainy
+10. gbrainy
 Paquete: gbrainy
 Repositorio: extra
 Versión: 1:2.4.6-4
@@ -133,7 +148,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. gnome shell extension caffeine
+11. gnome shell extension caffeine
 Paquete: gnome-shell-extension-caffeine
 Repositorio: extra
 Versión: 61-1
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. gtkwave
+12. gtkwave
 Paquete: gtkwave
 Repositorio: extra
 Versión: 3.3.128-1
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. haskell cipher aes
+13. haskell cipher aes
 Paquete: haskell-cipher-aes
 Repositorio: extra
 Versión: 0.2.11-499
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. haskell conduit extra
+14. haskell conduit extra
 Paquete: haskell-conduit-extra
 Repositorio: extra
 Versión: 1.3.8-176
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell th compat
+15. haskell th compat
 Paquete: haskell-th-compat
 Repositorio: extra
 Versión: 0.1.7-71
@@ -208,7 +223,7 @@ Pruebas: haskell-hspec, haskell-hspec-discover
 Proporciona: —
 Estado SST: [ ]
 
-15. hexer
+16. hexer
 Paquete: hexer
 Repositorio: extra
 Versión: 1.0.7-1
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. java atk wrapper openjdk11
+17. java atk wrapper openjdk11
 Paquete: java-atk-wrapper-openjdk11
 Repositorio: extra
 Versión: 0.44.0-2
@@ -238,10 +253,10 @@ Pruebas: —
 Proporciona: java-atk-wrapper-openjdk=11
 Estado SST: [ ]
 
-17. java xmlgraphics commons
+18. java xmlgraphics commons
 Paquete: java-xmlgraphics-commons
 Repositorio: extra
-Versión: 2.11-1
+Versión: 2.12-1
 Arquitectura: any
 Descripción: Common components between FOP and Batik
 Upstream: https://xmlgraphics.apache.org/commons/
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. kbruch
+19. kbruch
 Paquete: kbruch
 Repositorio: extra
 Versión: 26.08.3-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. kconfig
+20. kconfig
 Paquete: kconfig
 Repositorio: extra
 Versión: 6.32.0-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. kea docs
+21. kea docs
 Paquete: kea-docs
 Repositorio: extra
 Versión: 1:3.2.1-2
@@ -298,7 +313,7 @@ Pruebas: procps-ng
 Proporciona: kea-devel-docs
 Estado SST: [ ]
 
-21. keychain
+22. keychain
 Paquete: keychain
 Repositorio: extra
 Versión: 3.0.10-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. lhasa
+23. lhasa
 Paquete: lhasa
 Repositorio: extra
 Versión: 0.6.0-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: lha
 Estado SST: [ ]
 
-23. lib32 libxrandr
+24. lib32 libxrandr
 Paquete: lib32-libxrandr
 Repositorio: multilib
 Versión: 1.5.5-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. libevent
+25. libevent
 Paquete: libevent
 Repositorio: core
 Versión: 2.1.13-3
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libevent-2.1.so=7-64, libevent_core-2.1.so=7-64, libevent_extra-2.1.so=7-64, libevent_openssl-2.1.so=7-64, libevent_pthreads-2.1.so=7-64
 Estado SST: [ ]
 
-25. libraw1394
+26. libraw1394
 Paquete: libraw1394
 Repositorio: extra
 Versión: 2.1.2-4
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. libretro mesen s
+27. libretro mesen s
 Paquete: libretro-mesen-s
 Repositorio: extra
 Versión: 20241218.084431.g1768b4fc83fa-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. libtomcrypt
+28. libtomcrypt
 Paquete: libtomcrypt
 Repositorio: extra
 Versión: 1.18.2-2
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. lua fluent
+29. lua fluent
 Paquete: lua-fluent
 Repositorio: extra
 Versión: 0.2.0-4
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. lua51 expat
+30. lua51 expat
 Paquete: lua51-expat
 Repositorio: extra
 Versión: 1.5.2-2
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. mephisto lv2
+31. mephisto lv2
 Paquete: mephisto.lv2
 Repositorio: extra
 Versión: 0.18.2-6
@@ -448,7 +463,7 @@ Pruebas: lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-31. naev
+32. naev
 Paquete: naev
 Repositorio: extra
 Versión: 0.13.5-3
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. nginx mod memc
+33. nginx mod memc
 Paquete: nginx-mod-memc
 Repositorio: extra
 Versión: 0.21-7
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. nwg readme browser
+34. nwg readme browser
 Paquete: nwg-readme-browser
 Repositorio: extra
 Versión: 0.1.7-3
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl anyevent
+35. perl anyevent
 Paquete: perl-anyevent
 Repositorio: extra
 Versión: 4:7.17-12
@@ -508,7 +523,7 @@ Pruebas: glib-perl, perl-async-interrupt, perl-ev, perl-net-ssleay
 Proporciona: —
 Estado SST: [ ]
 
-35. perl sys syscall
+36. perl sys syscall
 Paquete: perl-sys-syscall
 Repositorio: extra
 Versión: 0.25-14
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. python altair
+37. python altair
 Paquete: python-altair
 Repositorio: extra
 Versión: 6.3.0-1
@@ -538,7 +553,7 @@ Pruebas: ipython, python-anywidget, python-mistune, python-numpy, python-pandas,
 Proporciona: —
 Estado SST: [ ]
 
-37. python debian
+38. python debian
 Paquete: python-debian
 Repositorio: extra
 Versión: 1.1.1-1
@@ -553,7 +568,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-38. python generic
+39. python generic
 Paquete: python-generic
 Repositorio: extra
 Versión: 1.1.8-1
@@ -568,7 +583,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-39. python orjson
+40. python orjson
 Paquete: python-orjson
 Repositorio: extra
 Versión: 3.13.0-1
@@ -583,7 +598,7 @@ Pruebas: python-arrow, python-pendulum, python-psutil, python-pytest, python-pyt
 Proporciona: —
 Estado SST: [ ]
 
-40. python pfzy
+41. python pfzy
 Paquete: python-pfzy
 Repositorio: extra
 Versión: 0.3.4-2
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. python symengine
+42. python symengine
 Paquete: python-symengine
 Repositorio: extra
 Versión: 0.15.0-1
@@ -613,7 +628,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-42. qconf
+43. qconf
 Paquete: qconf
 Repositorio: extra
 Versión: 2.5-4
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. qt6 webengine
+44. qt6 webengine
 Paquete: qt6-webengine
 Repositorio: extra
 Versión: 6.140.0-2
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. ruby ptools
+45. ruby ptools
 Paquete: ruby-ptools
 Repositorio: extra
 Versión: 1.5.0-4
@@ -658,7 +673,7 @@ Pruebas: ruby-rake, ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-45. ruby rack protection
+46. ruby rack protection
 Paquete: ruby-rack-protection
 Repositorio: extra
 Versión: 4.2.2-1
@@ -673,7 +688,7 @@ Pruebas: asciidoctor, ruby-activesupport, ruby-builder, ruby-bundler, ruby-child
 Proporciona: —
 Estado SST: [ ]
 
-46. ssh audit
+47. ssh audit
 Paquete: ssh-audit
 Repositorio: extra
 Versión: 3.9.0-1
@@ -688,7 +703,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-47. tangram
+48. tangram
 Paquete: tangram
 Repositorio: extra
 Versión: 3.6-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. tela circle icon theme all
+49. tela circle icon theme all
 Paquete: tela-circle-icon-theme-all
 Repositorio: extra
 Versión: 2026_07_07-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: tela-circle-icon-theme
 Estado SST: [ ]
 
-49. texlive fontsrecommended
+50. texlive fontsrecommended
 Paquete: texlive-fontsrecommended
 Repositorio: extra
 Versión: 2026.1-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: texlive-avantgar, texlive-bookman, texlive-charter, texlive-cm-super, texlive-cmextra, texlive-courier, texlive-euro, texlive-euro-ce, texlive-eurosym, texlive-fpl, texlive-helvetic, texlive-lm, texlive-lm-math, texlive-manfnt-font, texlive-marvosym, texlive-mathpazo, texlive-mflogo-font, texlive-ncntrsbk, texlive-palatino, texlive-pxfonts, texlive-rsfs, texlive-symbol, texlive-tex-gyre, texlive-tex-gyre-math, texlive-times, texlive-tipa, texlive-txfonts, texlive-utopia, texlive-wasy, texlive-wasy-type1, texlive-wasysym, texlive-zapfchan, texlive-zapfding
 Estado SST: [ ]
 
-50. ttf noto nerd
+51. ttf noto nerd
 Paquete: ttf-noto-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-51. uhttpmock
+52. uhttpmock
 Paquete: uhttpmock
 Repositorio: extra
 Versión: 0.11.0-2
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. virtualbox guest iso
+53. virtualbox guest iso
 Paquete: virtualbox-guest-iso
 Repositorio: extra
 Versión: 7.2.22-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. vlc cli
+54. vlc cli
 Paquete: vlc-cli
 Repositorio: extra
 Versión: 3.0.24-4
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. xtrabackup
+55. xtrabackup
 Paquete: xtrabackup
 Repositorio: extra
 Versión: 9.7.2_3-1

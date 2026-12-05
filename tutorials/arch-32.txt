@@ -556,15 +556,15 @@ Estado SST: [ ]
 38. perl font ttf
 Paquete: perl-font-ttf
 Repositorio: extra
-Versión: 1.06-6
+Versión: 1.07-1
 Arquitectura: any
 Descripción: Font::TTF - Perl module for TrueType font hacking
 Upstream: https://search.cpan.org/dist/Font-TTF
-Licencia: Artistic2.0
-Dependencias: perl-io-string
+Licencia: Artistic-2.0
+Dependencias: perl-class-tiny, perl-clone, perl-io-string
 Opcionales: —
 Compilación: —
-Pruebas: —
+Pruebas: noto-fonts-cjk, otf-ipaexfont
 Proporciona: —
 Estado SST: [ ]
 
@@ -706,7 +706,7 @@ Estado SST: [ ]
 48. python opentelemetry instrumentation wsgi
 Paquete: python-opentelemetry-instrumentation-wsgi
 Repositorio: extra
-Versión: 0.66b3-1
+Versión: 0.67b0-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for WSGI applications
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
