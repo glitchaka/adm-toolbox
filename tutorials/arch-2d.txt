@@ -241,12 +241,12 @@ Estado SST: [ ]
 17. kde builder
 Paquete: kde-builder
 Repositorio: extra
-Versión: 26.10-1
+Versión: 26.10-2
 Arquitectura: x86_64
 Descripción: A tool to streamline the process of setting up and maintaining a development environment for KDE software
 Upstream: https://invent.kde.org/sdk/kde-builder
 Licencia: GPL-2.0-or-later
-Dependencias: python
+Dependencias: python, python-setproctitle, python-yaml
 Opcionales: python-jeepney: performance profiling
 Compilación: git, python-build, python-hatch-vcs, python-hatchling, python-installer
 Pruebas: —

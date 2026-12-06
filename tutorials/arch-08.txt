@@ -406,12 +406,12 @@ Estado SST: [ ]
 28. mygui
 Paquete: mygui
 Repositorio: extra
-Versión: 3.4.3-2
+Versión: 3.4.3-3
 Arquitectura: x86_64
 Descripción: A multilayer and overlappable GUI System
 Upstream: http://mygui.info/
 Licencia: MIT
-Dependencias: sdl2, sdl2_image, gcc-libs, glibc, freetype2
+Dependencias: sdl2, sdl2_image, libgcc, libstdc++, libglvnd, glibc, freetype2
 Opcionales: —
 Compilación: cmake, doxygen, graphviz, ttf-dejavu, ninja, glu
 Pruebas: —
@@ -631,7 +631,7 @@ Estado SST: [ ]
 43. python qpageview
 Paquete: python-qpageview
 Repositorio: extra
-Versión: 1.0.5-1
+Versión: 1.0.6-1
 Arquitectura: any
 Descripción: Page based document viewer widget for PyQt
 Upstream: https://qpageview.org/

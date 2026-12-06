@@ -496,16 +496,16 @@ Estado SST: [ ]
 34. python graph tool opt
 Paquete: python-graph-tool-opt
 Repositorio: extra
-Versión: 3.10-1
+Versión: 4.1-1
 Arquitectura: x86_64
 Descripción: A Python module for manipulation and statistical analysis of graphs (with AVX2 CPU optimizations)
 Upstream: https://graph-tool.skewed.de
 Licencia: LGPL-3.0-or-later
-Dependencias: boost-libs, cairomm-1.16, expat, glib2, glibc, gmp, libgcc, libgomp, libstdc++, python, python-cairo, python-gobject, python-numpy, python-scipy, python-zstandard
+Dependencias: boost-libs, cairomm-1.16, expat, glib2, glibc, gmp, libgcc, libgomp, libstdc++, onetbb, python, python-cairo, python-gobject, python-numpy, python-scipy, python-zstandard, xz, zstd
 Opcionales: graphviz: graph layout, python-matplotlib: graph drawing
 Compilación: autoconf-archive, boost, cgal
 Pruebas: —
-Proporciona: python-graph-tool=3.10
+Proporciona: python-graph-tool=4.1
 Estado SST: [ ]
 
 35. python heatclient
@@ -661,7 +661,7 @@ Estado SST: [ ]
 45. superlu dist
 Paquete: superlu_dist
 Repositorio: extra
-Versión: 9.3.2-1
+Versión: 9.4.0-1
 Arquitectura: x86_64
 Descripción: Distributed memory, MPI based SuperLU
 Upstream: https://github.com/xiaoyeli/superlu_dist
