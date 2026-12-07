@@ -16,12 +16,12 @@ Estado SST: [ ]
 2. cargo audit
 Paquete: cargo-audit
 Repositorio: extra
-Versión: 0.23.0-1
+Versión: 0.23.0-2
 Arquitectura: x86_64
 Descripción: Audit Cargo.lock for crates with security vulnerabilities
 Upstream: https://github.com/RustSec/cargo-audit
 Licencia: Apache-2.0, MIT
-Dependencias: cargo, libgcc, glibc
+Dependencias: cargo, glibc, libcrypto-awslc, libcrypto-awslc.so=1-64, libgcc
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. git annex
 Paquete: git-annex
 Repositorio: extra
-Versión: 10.20261026-33
+Versión: 10.20261026-35
 Arquitectura: x86_64
 Descripción: Manage files with git, without checking their contents into git
 Upstream: https://git-annex.branchable.com/

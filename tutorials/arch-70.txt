@@ -286,12 +286,12 @@ Estado SST: [ ]
 20. glances
 Paquete: glances
 Repositorio: extra
-Versión: 4.5.9-1
+Versión: 5.0.0.1-2
 Arquitectura: any
 Descripción: CLI curses-based monitoring tool
 Upstream: https://nicolargo.github.io/glances
 Licencia: LGPL-3.0-or-later
-Dependencias: python, python-psutil, python-defusedxml, python-orjson, python-pydantic, python-packaging, python-jinja, python-shtab
+Dependencias: python, python-psutil, python-requests, python-defusedxml, python-orjson, python-pydantic, python-packaging, python-jinja, python-shtab
 Opcionales: hddtemp: HDD temperature monitoring support, uvicorn: for WebUI / RestFull API, python-fastapi: for WebUI / RestFull API, python-docker: for the Docker monitoring support, python-podman: for the Podman monitoring support, python-pylxd: for the LXC/LXD Containers monitoring support, python-matplotlib: for graphical/chart support, python-netifaces2: for the IP plugin, python-zeroconf: for the autodiscover mode, python-pystache: templating engine, python-elasticsearch: for the Elastic Search export module, python-pika: for the RabbitMQ/ActiveMQ export module, python-prometheus_client: for the Prometheus export module
 Compilación: python-setuptools, python-build, python-installer, python-wheel
 Pruebas: —
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell http
 Paquete: haskell-http
 Repositorio: extra
-Versión: 4000.5.0-104
+Versión: 4000.5.0-105
 Arquitectura: x86_64
 Descripción: A library for client-side HTTP
 Upstream: https://hackage.haskell.org/package/HTTP

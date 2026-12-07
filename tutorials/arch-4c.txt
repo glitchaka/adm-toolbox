@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. hexer hobu
 Paquete: hexer-hobu
 Repositorio: extra
-Versión: 1.4.0-17
+Versión: 1.4.0-18
 Arquitectura: x86_64
 Descripción: LAS and OGR hexagonal density and boundary surface generation
 Upstream: https://github.com/hobu/hexer
@@ -436,15 +436,15 @@ Estado SST: [ ]
 30. python logfire
 Paquete: python-logfire
 Repositorio: extra
-Versión: 6.1.0-1
+Versión: 6.2.0-1
 Arquitectura: any
 Descripción: Pydantic Logfire command-line interface
 Upstream: https://github.com/pydantic/logfire
 Licencia: MIT
-Dependencias: python, python-logfire-sdk
+Dependencias: python, python-logfire-sdk, python-rich
 Opcionales: —
 Compilación: git, python-build, python-hatchling, python-installer
-Pruebas: python-aiohttp, python-aiosqlite, python-anthropic, python-anyio, python-asyncpg, python-attrs, python-beartype, python-boto3, python-botocore, python-cloudpickle, python-dirty-equals, python-django, python-elasticsearch, python-fastapi, python-flask, python-genai-prices, python-grpcio, python-httpx, python-httpx2, python-inline-snapshot, python-langchain, python-langchain-openai, python-langgraph, python-loguru, python-mcp, python-numpy, python-openai, python-opentelemetry-instrumentation-aiohttp-client, python-opentelemetry-instrumentation-aiohttp-server, python-opentelemetry-instrumentation-asgi, python-opentelemetry-instrumentation-asyncpg, python-opentelemetry-instrumentation-aws-lambda, python-opentelemetry-instrumentation-botocore, python-opentelemetry-instrumentation-django, python-opentelemetry-instrumentation-fastapi, python-opentelemetry-instrumentation-flask, python-opentelemetry-instrumentation-httpx, python-opentelemetry-instrumentation-psycopg, python-opentelemetry-instrumentation-psycopg2, python-opentelemetry-instrumentation-pymongo, python-opentelemetry-instrumentation-requests, python-opentelemetry-instrumentation-sqlalchemy, python-opentelemetry-instrumentation-sqlite3, python-opentelemetry-instrumentation-starlette, python-opentelemetry-instrumentation-system-metrics, python-opentelemetry-instrumentation-wsgi, python-packaging, python-pandas, python-psutil, python-psycopg, python-psycopg2, python-pyarrow, python-pydantic, python-pydantic-handlebars, python-pydantic-monty, python-pymongo, python-pymysql, python-pytest, python-pytest-asyncio, python-pytest-django, python-pytest-examples, python-pytest-recording, python-pytest-timeout, python-pytest-xdist, python-requests-mock, python-sqlalchemy, python-sqlmodel, python-starlette, python-structlog, python-wrapt, ruff, uv, uvicorn
+Pruebas: python-aiohttp, python-aiosqlite, python-anthropic, python-anyio, python-asyncpg, python-attrs, python-beartype, python-boto3, python-botocore, python-cloudpickle, python-dirty-equals, python-django, python-elasticsearch, python-fastapi, python-flask, python-genai-prices, python-grpcio, python-httpx, python-httpx2, python-inline-snapshot, python-langchain, python-langchain-openai, python-langgraph, python-loguru, python-mcp, python-numpy, python-openai, python-opentelemetry-instrumentation-aiohttp-client, python-opentelemetry-instrumentation-aiohttp-server, python-opentelemetry-instrumentation-asgi, python-opentelemetry-instrumentation-asyncio, python-opentelemetry-instrumentation-asyncpg, python-opentelemetry-instrumentation-aws-lambda, python-opentelemetry-instrumentation-botocore, python-opentelemetry-instrumentation-django, python-opentelemetry-instrumentation-fastapi, python-opentelemetry-instrumentation-flask, python-opentelemetry-instrumentation-httpx, python-opentelemetry-instrumentation-logging, python-opentelemetry-instrumentation-psycopg, python-opentelemetry-instrumentation-psycopg2, python-opentelemetry-instrumentation-pymongo, python-opentelemetry-instrumentation-requests, python-opentelemetry-instrumentation-sqlalchemy, python-opentelemetry-instrumentation-sqlite3, python-opentelemetry-instrumentation-starlette, python-opentelemetry-instrumentation-system-metrics, python-opentelemetry-instrumentation-urllib3, python-opentelemetry-instrumentation-wsgi, python-packaging, python-pandas, python-psutil, python-psycopg, python-psycopg2, python-pyarrow, python-pydantic, python-pydantic-handlebars, python-pydantic-monty, python-pymongo, python-pymysql, python-pytest, python-pytest-asyncio, python-pytest-django, python-pytest-examples, python-pytest-recording, python-pytest-timeout, python-pytest-xdist, python-requests-mock, python-rich, python-sqlalchemy, python-sqlmodel, python-starlette, python-structlog, python-wrapt, ruff, uv, uvicorn
 Proporciona: —
 Estado SST: [ ]
 
@@ -511,14 +511,14 @@ Estado SST: [ ]
 35. python pytorch opt
 Paquete: python-pytorch-opt
 Repositorio: extra
-Versión: 2.15.0-2
+Versión: 2.15.0-3
 Arquitectura: x86_64
 Descripción: Tensors and Dynamic neural networks in Python with strong GPU acceleration (with AVX2 CPU optimizations)
 Upstream: https://pytorch.org
 Licencia: BSD-3-Clause-Modification
 Dependencias: abseil-cpp, cpuinfo, eigen, gflags, glibc, google-glog, intel-oneapi-mkl, libgcc, libgomp, libstdc++, libuv, numactl, openmp, openmpi, protobuf, pybind11, python, python-filelock, python-fsspec, python-jinja, python-networkx, python-numpy, python-scikit-build-core, python-sympy, python-typing_extensions, python-yaml, qt6-base, vulkan-icd-loader
 Opcionales: python-onnxscript: for the ONNX exporter
-Compilación: amdsmi, cmake, cuda, cudnn, doxygen, git, hipblaslt, hipsparselt, miopen-hip, nccl, ninja, onednn, pkgconfig, python-aotriton, python-build, python-installer, python-setuptools, python-triton, python-yaml, rocm-hip-sdk, rocm-toolchain, rocprofiler-sdk, rocshmem, roctracer, procps-ng, oneccl, onedpl, level-zero-headers, level-zero-loader, intel-oneapi-common, intel-oneapi-dpcpp-cpp, intel-oneapi-mkl-sycl, intel-pti, intel-compute-runtime, shaderc, vulkan-headers
+Compilación: amdsmi, cmake, cuda, cudnn, doxygen, git, hipblaslt, hipsparselt, miopen-hip, nccl, ninja, onednn, pkgconfig, python-aotriton, python-build, python-installer, python-setuptools, python-six, python-triton, python-yaml, rocm-hip-sdk, rocm-toolchain, rocprofiler-sdk, rocshmem, roctracer, procps-ng, oneccl, onedpl, level-zero-headers, level-zero-loader, intel-oneapi-common, intel-oneapi-dpcpp-cpp, intel-oneapi-mkl-sycl, intel-pti, intel-compute-runtime, shaderc, vulkan-headers
 Pruebas: —
 Proporciona: python-pytorch=2.15.0
 Estado SST: [ ]
@@ -826,7 +826,7 @@ Estado SST: [ ]
 56. vlc plugin live555
 Paquete: vlc-plugin-live555
 Repositorio: extra
-Versión: 3.0.24-4
+Versión: 3.0.24-5
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - live555 RTP/RSTP client plugin
 Upstream: https://www.videolan.org/vlc/

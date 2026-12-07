@@ -16,14 +16,14 @@ Estado SST: [ ]
 2. atuin server
 Paquete: atuin-server
 Repositorio: extra
-Versión: 18.25.1-1
+Versión: 18.26.0-1
 Arquitectura: x86_64
 Descripción: Magical shell history - sync server
 Upstream: https://github.com/atuinsh/atuin
 Licencia: MIT
 Dependencias: glibc, libgcc, libgcc_s.so=1-64, sqlite, libsqlite3.so=0-64, atuin
 Opcionales: postgresql: server database
-Compilación: cargo
+Compilación: cargo, nodejs, pnpm
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hls graph
 Paquete: haskell-hls-graph
 Repositorio: extra
-Versión: 2.4.0.0-52
+Versión: 2.4.0.0-53
 Arquitectura: x86_64
 Descripción: Haskell Language Server internal graph API
 Upstream: https://github.com/haskell/haskell-language-server#readme
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell yesod core
 Paquete: haskell-yesod-core
 Repositorio: extra
-Versión: 1.7.0.0-11
+Versión: 1.7.0.0-13
 Arquitectura: x86_64
 Descripción: Creation of type-safe, RESTful web applications.
 Upstream: http://www.yesodweb.com/
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. hoogle
 Paquete: hoogle
 Repositorio: extra
-Versión: 5.0.18.4-419
+Versión: 5.0.18.4-420
 Arquitectura: x86_64
 Descripción: Haskell API Search
 Upstream: https://www.haskell.org/hoogle/
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. idris
 Paquete: idris
 Repositorio: extra
-Versión: 1.3.4-632
+Versión: 1.3.4-633
 Arquitectura: x86_64
 Descripción: Functional Programming Language with Dependent Types
 Upstream: https://www.idris-lang.org/
@@ -601,12 +601,12 @@ Estado SST: [ ]
 41. python protobuf
 Paquete: python-protobuf
 Repositorio: extra
-Versión: 36.1-1
+Versión: 36.2-1
 Arquitectura: x86_64
 Descripción: Python 3 bindings for Google Protocol Buffers
 Upstream: https://developers.google.com/protocol-buffers/
 Licencia: BSD-3-Clause
-Dependencias: protobuf=36.1, python
+Dependencias: protobuf=36.2, python
 Opcionales: —
 Compilación: bazelisk, cmake, git, gtest, python-build, python-installer, python-setuptools, python-wheel, ruby, ruby-erb, ruby-ffi-compiler, ruby-rake, ruby-rake-compiler
 Pruebas: python-pytest, python-numpy
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. vue language server
 Paquete: vue-language-server
 Repositorio: extra
-Versión: 3.4.0-1
+Versión: 3.4.1-1
 Arquitectura: any
 Descripción: Language server for Vue
 Upstream: https://github.com/vuejs/language-tools/tree/master/packages/language-server

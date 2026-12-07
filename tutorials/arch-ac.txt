@@ -1,7 +1,7 @@
 1. android tools
 Paquete: android-tools
 Repositorio: extra
-Versión: 37.0.0.p1-1
+Versión: 37.0.1-1
 Arquitectura: x86_64
 Descripción: Android platform tools
 Upstream: https://developer.android.com/tools
@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. cryptol
 Paquete: cryptol
 Repositorio: extra
-Versión: 3.3.0-199
+Versión: 3.3.0-201
 Arquitectura: x86_64
 Descripción: The Language of Cryptography
 Upstream: https://tools.galois.com/cryptol
@@ -841,12 +841,12 @@ Estado SST: [ ]
 57. ruff
 Paquete: ruff
 Repositorio: extra
-Versión: 0.17.6-1
+Versión: 0.17.6-2
 Arquitectura: x86_64
 Descripción: An extremely fast Python linter, written in Rust
 Upstream: https://github.com/astral-sh/ruff
 Licencia: MIT
-Dependencias: glibc, libgcc
+Dependencias: glibc, jemalloc, libgcc
 Opcionales: —
 Compilación: cargo, git, maturin, python-installer
 Pruebas: —

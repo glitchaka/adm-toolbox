@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell http types
 Paquete: haskell-http-types
 Repositorio: extra
-Versión: 0.12.4-208
+Versión: 0.12.5-1
 Arquitectura: x86_64
 Descripción: Generic HTTP types for Haskell (for both client and server code).
 Upstream: https://github.com/Vlix/http-types
@@ -219,7 +219,7 @@ Licencia: BSD-3-Clause
 Dependencias: ghc-libs, haskell-case-insensitive
 Opcionales: —
 Compilación: ghc
-Pruebas: haskell-doctest, haskell-hspec, haskell-quickcheck, haskell-quickcheck-instances
+Pruebas: haskell-doctest, haskell-hspec, haskell-hspec-discover, haskell-hspec-golden, haskell-quickcheck, haskell-quickcheck-instances
 Proporciona: —
 Estado SST: [ ]
 
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell tamarin prover theory
 Paquete: haskell-tamarin-prover-theory
 Repositorio: extra
-Versión: 1.12.0-103
+Versión: 1.12.0-104
 Arquitectura: x86_64
 Descripción: Security protocol types and constraint solver library for the tamarin prover
 Upstream: http://www.infsec.ethz.ch/research/software/tamarin
@@ -571,7 +571,7 @@ Estado SST: [ ]
 39. openscenegraph
 Paquete: openscenegraph
 Repositorio: extra
-Versión: 3.6.5-35
+Versión: 3.6.5-36
 Arquitectura: x86_64
 Descripción: Open Source, high performance real-time graphics toolkit
 Upstream: http://www.openscenegraph.org
@@ -1006,14 +1006,14 @@ Estado SST: [ ]
 68. usbguard
 Paquete: usbguard
 Repositorio: extra
-Versión: 1.1.4-11
+Versión: 1.1.4-12
 Arquitectura: x86_64
 Descripción: Software framework for implementing USB device authorization policies
 Upstream: https://github.com/USBGuard/usbguard
 Licencia: GPL-2.0-or-later
-Dependencias: abseil-cpp, audit, libaudit.so=1-64, glibc, libcap-ng, libcap-ng.so=0-64, libgcc, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libqb, libqb.so=100-64, libseccomp, libseccomp.so=2-64, libsodium, libstdc++, polkit, protobuf, libprotobuf.so=36.1.0-64
+Dependencias: abseil-cpp, audit, libaudit.so=1-64, glibc, libcap-ng, libcap-ng.so=0-64, libgcc, libgio-2.0.so=0-64, libglib-2.0.so=0-64, libqb, libqb.so=100-64, libseccomp, libseccomp.so=2-64, libsodium, libstdc++, polkit, protobuf, libprotobuf.so=36.2.0-64
 Opcionales: —
-Compilación: asciidoc, catch2, glib2-devel, libxml2, libxslt, pegtl, systemd
+Compilación: asciidoc, catch2, glib2-devel, libxml2, libxslt, pegtl3, systemd
 Pruebas: —
 Proporciona: libusbguard.so=1-64
 Estado SST: [ ]

@@ -196,12 +196,12 @@ Estado SST: [ ]
 14. hyprland
 Paquete: hyprland
 Repositorio: extra
-Versión: 0.57.2-2
+Versión: 0.57.2-3
 Arquitectura: x86_64
 Descripción: a highly customizable dynamic tiling Wayland compositor
 Upstream: https://github.com/hyprwm/Hyprland
 Licencia: BSD-3-Clause
-Dependencias: cairo, aquamarine, libgcc, libstdc++, glibc, glib2, glslang, hyprcursor, hyprgraphics, hyprland-guiutils, hyprlang, hyprutils, hyprwire, lcms2, libcanberra, libdrm, libei, libglvnd, libinput, libx11, libxcb, libxcomposite, libxcursor, libxfixes, libxkbcommon, libxrender, lua, mesa, muparser, opengl-driver, pango, pixman, re2, sdbus-cpp, tomlplusplus, util-linux-libs, wayland, wayland-protocols, xcb-proto, xcb-util, xcb-util-errors, xcb-util-image, xcb-util-keysyms, xcb-util-renderutil, xcb-util-wm, xorg-xwayland, libEGL.so=1-64, libGLESv2.so=2-64, libaquamarine.so=15-64, libcanberra.so=0-64, libeis.so=1-64, libgio-2.0.so=0-64, libgobject-2.0.so=0-64, libhyprcursor.so=0-64, libhyprgraphics.so=6-64, libhyprlang.so, libhyprutils.so=13-64, libhyprwire.so=3-64, liblcms2.so=2-64, libpango-1.0.so=0-64, libpangocairo-1.0.so=0-64, libpixman-1.so=0-64, libre2.so=11-64, libreadline.so=8-64, libsdbus-c++.so, libtomlplusplus.so, libuuid.so=1-64, libwayland-server.so=0-64, libxkbcommon.so=0-64
+Dependencias: cairo, aquamarine, libgcc, libstdc++, glibc, glib2, glslang, hyprcursor, hyprgraphics, hyprland-guiutils, hyprlang, hyprutils, hyprwire, lcms2, libcanberra, libdrm, libei, libglvnd, libinput, libx11, libxcb, libxcomposite, libxcursor, libxfixes, libxkbcommon, libxrender, lua, mesa, muparser, opengl-driver, pango, pixman, re2, sdbus-cpp, tomlplusplus, util-linux-libs, wayland, wayland-protocols, xcb-proto, xcb-util, xcb-util-errors, xcb-util-image, xcb-util-keysyms, xcb-util-renderutil, xcb-util-wm, xorg-xwayland, libEGL.so=1-64, libGLESv2.so=2-64, libaquamarine.so=15-64, libcanberra.so=0-64, libeis.so=1-64, libgio-2.0.so=0-64, libgobject-2.0.so=0-64, libhyprcursor.so=0-64, libhyprgraphics.so=7-64, libhyprlang.so, libhyprutils.so=13-64, libhyprwire.so=3-64, liblcms2.so=2-64, libpango-1.0.so=0-64, libpangocairo-1.0.so=0-64, libpixman-1.so=0-64, libre2.so=11-64, libreadline.so=8-64, libsdbus-c++.so, libtomlplusplus.so, libuuid.so=1-64, libwayland-server.so=0-64, libxkbcommon.so=0-64
 Opcionales: hyprpm: build and install plugins, hyprshutdown: clean logout and shutdown helper, xdg-desktop-portal-hyprland: xdg-desktop-portal backend for hyprland
 Compilación: cmake, glaze, hyprland-protocols, hyprwayland-scanner, meson, ninja, xorgproto
 Pruebas: —
@@ -361,12 +361,12 @@ Estado SST: [ ]
 25. mumble server
 Paquete: mumble-server
 Repositorio: extra
-Versión: 1.5.939-2
+Versión: 1.5.939-3
 Arquitectura: x86_64
 Descripción: An Open Source, low-latency, high quality voice chat software (server)
 Upstream: https://www.mumble.info/
 Licencia: BSD-3-Clause
-Dependencias: abseil-cpp, libgcc, libstdc++, glibc, qt5-base, avahi, libdns_sd.so=1-64, bash, libcap, libcap.so=2-64, openssl, libcrypto.so=4-64, libssl.so=4-64, protobuf, libprotobuf.so=36.1.0-64, zeroc-ice
+Dependencias: abseil-cpp, libgcc, libstdc++, glibc, qt5-base, avahi, libdns_sd.so=1-64, bash, libcap, libcap.so=2-64, openssl, libcrypto.so=4-64, libssl.so=4-64, protobuf, libprotobuf.so=36.2.0-64, zeroc-ice
 Opcionales: —
 Compilación: avahi, boost, cmake, openssl, protobuf, python, qt5-tools, alsa-lib, hicolor-icon-theme, jack, lib32-gcc-libs, libpulse, libsndfile, libspeechd, libx11, libxi, mesa, nlohmann-json, opus, poco, qt5-svg, rnnoise, speech-dispatcher, speexdsp, xdg-utils, libcap, systemd, zeroc-ice
 Pruebas: xorg-server-xvfb
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. python opentelemetry exporter http transport
 Paquete: python-opentelemetry-exporter-http-transport
 Repositorio: extra
-Versión: 1.46.0-1
+Versión: 1.46.1-1
 Arquitectura: any
 Descripción: OpenTelemetry Exporters HTTP transport
 Upstream: https://github.com/open-telemetry/opentelemetry-python
@@ -916,7 +916,7 @@ Estado SST: [ ]
 62. throttled
 Paquete: throttled
 Repositorio: extra
-Versión: 0.13-1
+Versión: 0.14-1
 Arquitectura: any
 Descripción: Linux daemon for Intel CPU power limits and firmware-induced throttling
 Upstream: https://github.com/erpalma/throttled
@@ -946,7 +946,7 @@ Estado SST: [ ]
 64. vlc plugins all
 Paquete: vlc-plugins-all
 Repositorio: extra
-Versión: 3.0.24-4
+Versión: 3.0.24-5
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - all plugins
 Upstream: https://www.videolan.org/vlc/
