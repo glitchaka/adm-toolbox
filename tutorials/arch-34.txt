@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. gst plugin debugseimetainserter
 Paquete: gst-plugin-debugseimetainserter
 Repositorio: extra
-Versión: 0.15.4-2
+Versión: 0.15.4-3
 Arquitectura: x86_64
 Descripción: Multimedia graph framework - debugseimetainserter plugin
 Upstream: https://gstreamer.freedesktop.org/
@@ -181,14 +181,14 @@ Estado SST: [ ]
 13. handbrake
 Paquete: handbrake
 Repositorio: extra
-Versión: 1.11.2-1
+Versión: 1.11.2-2
 Arquitectura: x86_64
 Descripción: Multithreaded video transcoder
 Upstream: https://handbrake.fr/
 Licencia: GPL-2.0-only
-Dependencias: desktop-file-utils, hicolor-icon-theme, libxml2, libass, libvorbis, opus, speex, libtheora, lame, x264, jansson, libvpx, libva, numactl, bzip2, gcc-libs, zlib, xz, libjpeg-turbo, gst-plugins-base, gtk4, librsvg
+Dependencias: desktop-file-utils, hicolor-icon-theme, libxml2, libass, libvorbis, opus, speex, libtheora, lame, x264, jansson, libvpx, libva, numactl, bzip2, libgcc, libstdc++, zlib, xz, libjpeg-turbo, gst-plugins-base, gtk4, librsvg
 Opcionales: gst-plugins-good: for video previews, gst-libav: for video previews, gvfs: for CD/DVD drive access, intel-media-sdk: Intel QuickSync support, libdvdcss: for decoding encrypted DVDs
-Compilación: python, nasm, wget, cmake, meson, git, clang, libxml2, libass, libvorbis, opus, speex, libtheora, lame, x264, jansson, libvpx, libva, numactl, bzip2, gcc-libs, zlib, xz, libjpeg-turbo, gst-plugins-base, gtk4, librsvg
+Compilación: python, nasm, wget, cmake, meson, git, clang, libxml2, libass, libvorbis, opus, speex, libtheora, lame, x264, jansson, libvpx, libva, numactl, bzip2, libgcc, libstdc++, zlib, xz, libjpeg-turbo, gst-plugins-base, gtk4, librsvg
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell fsnotify
 Paquete: haskell-fsnotify
 Repositorio: extra
-Versión: 0.4.4.0-157
+Versión: 0.4.4.0-158
 Arquitectura: x86_64
 Descripción: Cross platform library for file change notification.
 Upstream: https://github.com/haskell-fswatch/hfsnotify

@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n oc
 Paquete: firefox-developer-edition-i18n-oc
 Repositorio: extra
-Versión: 162.0b5-1
+Versión: 163.0b1-1
 Arquitectura: any
 Descripción: Occitan language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b5
+Dependencias: firefox-developer-edition>=163.0b1
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell io streams
 Paquete: haskell-io-streams
 Repositorio: extra
-Versión: 1.5.2.2-233
+Versión: 1.5.2.2-234
 Arquitectura: x86_64
 Descripción: Simple, composable, and easy-to-use stream I/O
 Upstream: https://github.com/snapframework/io-streams
@@ -736,12 +736,12 @@ Estado SST: [ ]
 50. rocm flang
 Paquete: rocm-flang
 Repositorio: extra
-Versión: 2:10.2-1
+Versión: 2:10.2-2
 Arquitectura: x86_64
 Descripción: Radeon Open Compute - Fortran compiler
 Upstream: https://rocm.docs.amd.com/en/latest/reference/rocmcc.html
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: rocm-llvm=2:10.2-1, rocm-llvm-libs, rocm-mlir-libs, gcc-libs, glibc, libgcc, libstdc++
+Dependencias: rocm-llvm=2:10.2-2, rocm-llvm-libs, rocm-mlir-libs, glibc, libgcc, libquadmath, libstdc++
 Opcionales: rocm-openmp: OpenMP GPU offloading from Fortran
 Compilación: git, cmake, python, ninja, clang, rocm-core, rocm-cmake, perl, gcc-libs, zlib, zstd, libffi, libedit, ncurses, libxml2, patchelf, robin-map
 Pruebas: —

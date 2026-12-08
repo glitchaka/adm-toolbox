@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. firefox developer edition i18n es es
 Paquete: firefox-developer-edition-i18n-es-es
 Repositorio: extra
-Versión: 162.0b5-1
+Versión: 163.0b1-1
 Arquitectura: any
 Descripción: Spanish (Spain) language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b5
+Dependencias: firefox-developer-edition>=163.0b1
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -451,12 +451,12 @@ Estado SST: [ ]
 31. noctalia greeter
 Paquete: noctalia-greeter
 Repositorio: extra
-Versión: 1.7.2-1
+Versión: 1.7.2-2
 Arquitectura: x86_64
 Descripción: Minimal greetd greeter matching the look and feel of Noctalia Shell
 Upstream: https://github.com/noctalia-dev/noctalia-greeter
 Licencia: MIT
-Dependencias: bash, cairo, dbus, fontconfig, freetype2, gcc-libs, glib2, glibc, greetd, libgcc, libglvnd, libinput, libjxl, librsvg, libstdc++, libwebp, libxkbcommon, libxml2, pango, tomlplusplus, wayland, wlroots0.20
+Dependencias: bash, cairo, dbus, fontconfig, freetype2, glib2, glibc, greetd, libgcc, libglvnd, libinput, libjxl, librsvg, libstdc++, libwebp, libxkbcommon, libxml2, pango, tomlplusplus, wayland, wlroots0.20
 Opcionales: noctalia: wallpaper and palette sync from Noctalia Shell, polkit: authorize appearance sync from Noctalia Shell, xorg-xinit: start X11 sessions
 Compilación: git, meson, nlohmann-json, stb, wayland-protocols
 Pruebas: —
@@ -466,12 +466,12 @@ Estado SST: [ ]
 32. nsync
 Paquete: nsync
 Repositorio: extra
-Versión: 1.30.0-1
+Versión: 1.30.0-2
 Arquitectura: x86_64
 Descripción: A C library that exports various synchronization primitives, such as mutexes
 Upstream: https://github.com/google/nsync
 Licencia: Apache-2.0
-Dependencias: gcc-libs
+Dependencias: libstdc++
 Opcionales: —
 Compilación: cmake
 Pruebas: —

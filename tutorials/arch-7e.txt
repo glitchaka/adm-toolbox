@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. gst plugin mpegtslive
 Paquete: gst-plugin-mpegtslive
 Repositorio: extra
-Versión: 0.15.4-2
+Versión: 0.15.4-3
 Arquitectura: x86_64
 Descripción: Multimedia graph framework - mpegtslive plugin
 Upstream: https://gstreamer.freedesktop.org/
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. gst plugin rsrtsp
 Paquete: gst-plugin-rsrtsp
 Repositorio: extra
-Versión: 0.15.4-2
+Versión: 0.15.4-3
 Arquitectura: x86_64
 Descripción: Multimedia graph framework - rsrtsp plugin
 Upstream: https://gstreamer.freedesktop.org/
@@ -895,5 +895,20 @@ Dependencias: glibc, libgcc, libgcc_s.so=1-64, zstd
 Opcionales: —
 Compilación: cargo
 Pruebas: clang, lld, rust-musl, taplo-cli, wabt, wasi-libc, wasm-tools, wasmtime
+Proporciona: —
+Estado SST: [ ]
+
+61. xdg desktop portal umbriel
+Paquete: xdg-desktop-portal-umbriel
+Repositorio: extra
+Versión: 1.0.0-1
+Arquitectura: x86_64
+Descripción: XDG Desktop Portal for Umbriel
+Upstream: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
+Licencia: MIT
+Dependencias: cairo, fontconfig, freetype2, glib2, glibc, harfbuzz, libdrm, libglvnd, libgcc, libpipewire, libstdc++, libxkbcommon, mesa, pango, sdbus-cpp, tomlplusplus, wayland, xdg-desktop-portal
+Opcionales: slurp: color picking
+Compilación: git, libei, meson, nlohmann-json, stb, wayland-protocols
+Pruebas: —
 Proporciona: —
 Estado SST: [ ]

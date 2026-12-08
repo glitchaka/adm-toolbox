@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. csound
 Paquete: csound
 Repositorio: extra
-Versión: 6.18.1-10
+Versión: 7.0.0-1
 Arquitectura: x86_64
 Descripción: Programming language for sound rendering and signal processing
 Upstream: https://csound.com
@@ -70,7 +70,7 @@ Dependencias: curl, libcurl.so=4-64, glibc, libgcc, libstdc++, libsamplerate, li
 Opcionales: alsa-lib: for librtalsa plugin, csound-doc: for the canonical Csound Reference Manual, csound-plugins: for additional opcodes, csoundqt: for frontend/ editor with integrated help, hdf5: for hdf5ops plugin, java-runtime: java integration, fluidsynth: for libfluidOpcodes plugin, jack: for libjacko, librtjack and libjackTransport plugins, liblo: for libosc plugin, ncurses: for libfaustcsound plugin, portmidi: for libpmidi plugin, portaudio: for librtpa plugin, libpulse: for librtpulse plugin, stk: for libstkops plugin, libwebsockets: for libwebsocketIO plugin, wiiuse: for libwiimote plugin, libx11: for libwidgets plugin, lua: for LUA integration, openssl: for libfaustcsound plugin, python-numpy: For Csound Python bindings, vim-csound: vim integration, zlib: for libfaustcsound plugin
 Compilación: alsa-lib, cmake, doxygen, dssi, fluidsynth, hdf5, jack, java-environment, ladspa, libmusicxml, libsamplerate, libsndfile, libwebsockets, llvm, lua, openssl, portaudio, portmidi, portsmf, python, stk, strip-nondeterminism, swig, wiiuse
 Pruebas: cunit
-Proporciona: libcsound64.so=6.0-64, libcsnd6.so=6.0-64
+Proporciona: libcsound64.so=7.0-64, libcsnd6.so
 Estado SST: [ ]
 
 6. dragon media backend
@@ -91,12 +91,12 @@ Estado SST: [ ]
 7. firefox developer edition i18n sr
 Paquete: firefox-developer-edition-i18n-sr
 Repositorio: extra
-Versión: 162.0b5-1
+Versión: 163.0b1-1
 Arquitectura: any
 Descripción: Serbian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=162.0b5
+Dependencias: firefox-developer-edition>=163.0b1
 Opcionales: —
 Compilación: —
 Pruebas: —
