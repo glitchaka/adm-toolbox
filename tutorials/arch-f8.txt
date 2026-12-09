@@ -511,12 +511,12 @@ Estado SST: [ ]
 35. nginx mod brotli
 Paquete: nginx-mod-brotli
 Repositorio: extra
-Versión: 1:1.0.0rc-30
+Versión: 1:1.0.0rc-31
 Arquitectura: x86_64
 Descripción: Brotli compression filter module for nginx
 Upstream: https://github.com/google/ngx_brotli
 Licencia: BSD-2-Clause
-Dependencias: brotli, nginx=1.30.8
+Dependencias: brotli, nginx=1.30.9
 Opcionales: —
 Compilación: nginx, nginx-src
 Pruebas: —
@@ -781,12 +781,12 @@ Estado SST: [ ]
 53. python vobject
 Paquete: python-vobject
 Repositorio: extra
-Versión: 0.9.10-1
+Versión: 0.9.12-1
 Arquitectura: any
 Descripción: Module for parsing and generating vCard and vCalendar files
 Upstream: http://py-vobject.github.io
 Licencia: Apache-2.0
-Dependencias: python, python-dateutil, python-pytz
+Dependencias: python, python-dateutil, python-pytz, python-tzdata
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: —
