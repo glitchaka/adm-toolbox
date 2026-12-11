@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. deepin pw check
 Paquete: deepin-pw-check
 Repositorio: extra
-Versión: 6.0.13-1
+Versión: 6.1.0-1
 Arquitectura: x86_64
 Descripción: Tool to verify the validity of the password
 Upstream: https://github.com/linuxdeepin/deepin-pw-check
@@ -106,31 +106,31 @@ Estado SST: [ ]
 8. firefox i18n es es
 Paquete: firefox-i18n-es-es
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Spanish (Spain) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 9. firefox i18n zh cn
 Paquete: firefox-i18n-zh-cn
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Chinese (Simplified) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 10. gambas3 gb markdown
@@ -421,7 +421,7 @@ Estado SST: [ ]
 29. lib32 libxkbcommon
 Paquete: lib32-libxkbcommon
 Repositorio: multilib
-Versión: 1.13.2-1
+Versión: 1.13.3-1
 Arquitectura: x86_64
 Descripción: Keymap handling library for toolkits and window systems (32-bit)
 Upstream: https://xkbcommon.org/
@@ -556,16 +556,16 @@ Estado SST: [ ]
 38. pastix
 Paquete: pastix
 Repositorio: extra
-Versión: 6.4.0-5
+Versión: 6.5.0-1
 Arquitectura: x86_64
 Descripción: High performance parallel solver for very large sparse linear systems based on direct methods
 Upstream: https://gitlab.inria.fr/solverstack/pastix
 Licencia: LGPL-3.0-only
 Dependencias: cblas, glibc, hwloc, lapacke, libgcc, libgfortran, libgomp, openmpi, scotch
 Opcionales: python-numpy: for Python interface, python-mpi4py: for Python interface, python-scipy: for Python interface
-Compilación: gcc-fortran, cmake, ninja, doxygen, git, python
+Compilación: gcc-fortran, cmake, ninja, doxygen, git, python, texlive-bin
 Pruebas: python-numpy, python-mpi4py, python-scipy
-Proporciona: libpastix.so=6.4-64, libpastix_kernels.so=libpastix_kernels.so-64, libspm.so=1-64, libspmf.so=1-64
+Proporciona: libpastix.so=6.5-64, libpastix_kernels.so=libpastix_kernels.so-64, libspm.so=1-64, libspmf.so=1-64
 Estado SST: [ ]
 
 39. perl moo

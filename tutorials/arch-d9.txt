@@ -1,12 +1,12 @@
 1. atuin
 Paquete: atuin
 Repositorio: extra
-Versión: 18.27.0-1
+Versión: 18.27.0-2
 Arquitectura: x86_64
 Descripción: Magical shell history
 Upstream: https://github.com/atuinsh/atuin
 Licencia: MIT
-Dependencias: glibc, libgcc, libgcc_s.so=1-64, sqlite, libsqlite3.so=0-64
+Dependencias: glibc, libgcc, libgcc_s.so=1-64, openssl, libcrypto.so=4-64, libssl.so=4-64, sqlite, libsqlite3.so=0-64, zstd, libzstd.so=1-64
 Opcionales: atuin-server: sync server, bash-preexec: bash integration
 Compilación: cargo, nodejs, pnpm
 Pruebas: —
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. marked
 Paquete: marked
 Repositorio: extra
-Versión: 18.1.3-1
+Versión: 18.2.0-1
 Arquitectura: any
 Descripción: A markdown parser built for speed
 Upstream: https://marked.js.org
@@ -931,7 +931,7 @@ Estado SST: [ ]
 63. zxing cpp
 Paquete: zxing-cpp
 Repositorio: extra
-Versión: 3.2.1-1
+Versión: 3.2.2-1
 Arquitectura: x86_64
 Descripción: An open-source, multi-format linear/matrix barcode image processing library implemented in C++
 Upstream: https://github.com/zxing-cpp/zxing-cpp

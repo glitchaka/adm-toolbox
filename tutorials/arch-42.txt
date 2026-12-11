@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. curl
 Paquete: curl
 Repositorio: core
-Versión: 8.23.0-2
+Versión: 8.24.0-1
 Arquitectura: x86_64
 Descripción: command line tool and library for transferring data with URLs
 Upstream: https://curl.se/
@@ -99,7 +99,7 @@ Licencia: curl
 Dependencias: ca-certificates, brotli, libbrotlidec.so=1-64, krb5, libgssapi_krb5.so=2-64, libidn2, libidn2.so=0-64, libnghttp2, libnghttp2.so=14-64, libnghttp3, libnghttp3.so=9-64, libngtcp2, libngtcp2.so=16-64, libpsl, libpsl.so=5-64, libssh2, libssh2.so=1-64, openssl, libcrypto.so=4-64, libssl.so=4-64, zlib, libz.so=1-64, zstd, libzstd.so=1-64
 Opcionales: —
 Compilación: git, patchelf, ca-certificates, brotli, gnutls, krb5, libidn2, libnghttp2, libnghttp3, libngtcp2, libpsl, libssh2, nettle, zlib, zstd
-Pruebas: valgrind
+Pruebas: openssh, perl, python, stunnel, valgrind
 Proporciona: libcurl.so=4-64
 Estado SST: [ ]
 
@@ -136,31 +136,31 @@ Estado SST: [ ]
 10. firefox i18n nb no
 Paquete: firefox-i18n-nb-no
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Norwegian (Bokmål) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 11. firefox i18n pl
 Paquete: firefox-i18n-pl
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Polish language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 12. gambas3 gb image effect
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. jenkins
 Paquete: jenkins
 Repositorio: extra
-Versión: 2.593-1
+Versión: 2.594-1
 Arquitectura: any
 Descripción: Extendable continuous integration server (latest)
 Upstream: https://jenkins.io

@@ -601,12 +601,12 @@ Estado SST: [ ]
 41. pluma
 Paquete: pluma
 Repositorio: extra
-Versión: 1.28.1-3
+Versión: 1.28.1-4
 Arquitectura: x86_64
 Descripción: A powerful text editor for MATE
 Upstream: https://github.com/mate-desktop/pluma
 Licencia: GPL-2.0-or-later
-Dependencias: at-spi2-core, cairo, dconf, enchant, gdk-pixbuf2, glibc, gtk3, gtksourceview4, iso-codes, libice, libpeas, libsm, libx11, libxml2, mate-desktop, pango, zenity
+Dependencias: at-spi2-core, cairo, dconf, enchant, gdk-pixbuf2, glibc, gtk3, gtksourceview4, iso-codes, libice, libpeas, libsm, libx11, libxml2, mate-desktop, pango, xenity
 Opcionales: python-gobject: for External Tools, Python Console, Quick Open, Snippets plugins
 Compilación: git, glib2-devel, gobject-introspection, gtk-doc, mate-common, yelp-tools
 Pruebas: —
@@ -706,14 +706,14 @@ Estado SST: [ ]
 48. python tensorflow
 Paquete: python-tensorflow
 Repositorio: extra
-Versión: 2.22.0-1
+Versión: 2.22.0-3
 Arquitectura: x86_64
 Descripción: Library for computation using data flow graphs for scalable machine learning
 Upstream: https://www.tensorflow.org/
 Licencia: Apache-2.0
 Dependencias: c-ares, pybind11, openssl, libpng, curl, giflib, icu, libjpeg-turbo, intel-oneapi-openmp, intel-oneapi-compiler-shared-runtime-libs, python-termcolor, python-astor, python-gast, python-numpy, python-protobuf, absl-py, python-h5py, python-keras, python-opt_einsum, python-wrapt, python-astunparse, python-pasta, python-flatbuffers, python-typing_extensions, python-ml-dtypes
 Opcionales: tensorboard: Tensorflow visualization toolkit
-Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang20, lld
+Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang22, lld
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

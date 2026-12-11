@@ -31,7 +31,7 @@ Estado SST: [ ]
 3. deepin icon theme
 Paquete: deepin-icon-theme
 Repositorio: extra
-Versión: 2026.02.28-1
+Versión: 2026.12.10-1
 Arquitectura: any
 Descripción: Deepin Icons
 Upstream: https://github.com/linuxdeepin/deepin-icon-theme
@@ -106,16 +106,16 @@ Estado SST: [ ]
 8. firefox i18n gd
 Paquete: firefox-i18n-gd
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Gaelic (Scotland) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 9. gambas3 gb image
@@ -751,14 +751,14 @@ Estado SST: [ ]
 51. tensorflow opt cuda
 Paquete: tensorflow-opt-cuda
 Repositorio: extra
-Versión: 2.22.0-1
+Versión: 2.22.0-3
 Arquitectura: x86_64
 Descripción: Library for computation using data flow graphs for scalable machine learning (with CUDA and AVX CPU optimizations)
 Upstream: https://www.tensorflow.org/
 Licencia: Apache-2.0
 Dependencias: c-ares, pybind11, openssl, libpng, curl, giflib, icu, libjpeg-turbo, intel-oneapi-openmp, intel-oneapi-compiler-shared-runtime-libs
 Opcionales: tensorboard: Tensorflow visualization toolkit
-Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang20, lld
+Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang22, lld
 Pruebas: —
 Proporciona: tensorflow, tensorflow-cuda
 Estado SST: [ ]

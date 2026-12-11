@@ -1,7 +1,7 @@
 1. anubis
 Paquete: anubis
 Repositorio: extra
-Versión: 1.28.2-1
+Versión: 1.29.0-1
 Arquitectura: x86_64
 Descripción: Reverse proxy to protect against scraper bots
 Upstream: https://anubis.techaro.lol/
@@ -106,12 +106,12 @@ Estado SST: [ ]
 8. deepin services
 Paquete: deepin-services
 Repositorio: extra
-Versión: 6.2.2-1
+Versión: 6.3.0-1
 Arquitectura: x86_64
 Descripción: Manage DBus service on Deepin
 Upstream: https://github.com/linuxdeepin/dde-services
 Licencia: LGPL-3.0-or-later, GPL-3.0-or-later, CC0-1.0
-Dependencias: glibc, libgcc, libstdc++, systemd-libs, qt6-base, qt6-wayland, dtk6core, dtk6gui, glib2, libx11, libxcb, libxext, libxss, libxtst, polkit-qt6, python, wayland, xcb-util-keysyms, deepin-service-manager, deepin-power-control
+Dependencias: glibc, libgcc, libstdc++, systemd-libs, qt6-base, qt6-wayland, dtk6core, dtk6gui, glib2, libx11, libxcb, libxext, libxkbcommon, libxss, libxtst, polkit-qt6, python, wayland, xcb-util-keysyms, deepin-service-manager, deepin-power-control
 Opcionales: deepin-daemon: for power-event sound effects, deepin-screensaver: for idle screensaver support
 Compilación: git, cmake, ninja, qt6-tools, treeland-protocols, wayland-protocols, wlr-protocols
 Pruebas: dbus, qt6-imageformats, xorg-server-xvfb, xorg-xauth
@@ -151,16 +151,16 @@ Estado SST: [ ]
 11. firefox i18n fur
 Paquete: firefox-i18n-fur
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Friulian language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 12. fuse2
@@ -526,7 +526,7 @@ Estado SST: [ ]
 36. mpd
 Paquete: mpd
 Repositorio: extra
-Versión: 0.25.1-1
+Versión: 0.25.2-1
 Arquitectura: x86_64
 Descripción: Flexible, powerful, server-side application for playing music
 Upstream: https://www.musicpd.org/

@@ -136,16 +136,16 @@ Estado SST: [ ]
 10. firefox i18n gu in
 Paquete: firefox-i18n-gu-in
 Repositorio: extra
-Versión: 161.0.1-1
+Versión: 162.0-1
 Arquitectura: any
 Descripción: Gujarati (India) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=161.0.1
+Dependencias: firefox>=162.0
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=161.0.1-1
+Proporciona: firefox-i18n=162.0-1
 Estado SST: [ ]
 
 11. ghc
@@ -751,14 +751,14 @@ Estado SST: [ ]
 51. python tensorflow opt
 Paquete: python-tensorflow-opt
 Repositorio: extra
-Versión: 2.22.0-1
+Versión: 2.22.0-3
 Arquitectura: x86_64
 Descripción: Library for computation using data flow graphs for scalable machine learning (with AVX CPU optimizations)
 Upstream: https://www.tensorflow.org/
 Licencia: Apache-2.0
 Dependencias: c-ares, pybind11, openssl, libpng, curl, giflib, icu, libjpeg-turbo, intel-oneapi-openmp, intel-oneapi-compiler-shared-runtime-libs, python-termcolor, python-astor, python-gast, python-numpy, python-protobuf, absl-py, python-h5py, python-keras, python-opt_einsum, python-wrapt, python-astunparse, python-pasta, python-flatbuffers, python-typing_extensions, python-ml-dtypes
 Opcionales: tensorboard: Tensorflow visualization toolkit
-Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang20, lld
+Compilación: bazel, git, openmp, tinyxxd, python-installer, patchelf, libxcrypt-compat, clang22, lld
 Pruebas: —
 Proporciona: python-tensorflow
 Estado SST: [ ]

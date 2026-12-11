@@ -1,7 +1,7 @@
 1. acme sh
 Paquete: acme.sh
 Repositorio: extra
-Versión: 3.1.7-1
+Versión: 3.1.8-1
 Arquitectura: any
 Descripción: An ACME Shell script, an acme client alternative to certbot
 Upstream: https://github.com/acmesh-official/acme.sh
@@ -91,14 +91,14 @@ Estado SST: [ ]
 7. gdnsd
 Paquete: gdnsd
 Repositorio: extra
-Versión: 3.8.3-2
+Versión: 3.9.0-1
 Arquitectura: x86_64
 Descripción: an Authoritative-only DNS server which does geographic balancing, redirection, weighting, and service-state-conscious failover at the DNS layer
 Upstream: https://gdnsd.org/
 Licencia: GPL3
 Dependencias: libev, libmaxminddb, libsodium, libunwind, liburcu
 Opcionales: —
-Compilación: ragel
+Compilación: git, ragel
 Pruebas: perl-socket6, perl-io-socket-inet6, perl-http-daemon, perl-libwww, perl-net-dns
 Proporciona: —
 Estado SST: [ ]
