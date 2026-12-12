@@ -76,12 +76,12 @@ Estado SST: [ ]
 6. firefox developer edition i18n my
 Paquete: firefox-developer-edition-i18n-my
 Repositorio: extra
-Versión: 163.0b2-1
+Versión: 163.0b3-1
 Arquitectura: any
 Descripción: Burmese language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b2
+Dependencias: firefox-developer-edition>=163.0b3
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. gopls
 Paquete: gopls
 Repositorio: extra
-Versión: 0.24.0-1
+Versión: 0.25.0-1
 Arquitectura: x86_64
 Descripción: Language server for Go programming language
 Upstream: https://github.com/golang/tools/tree/master/gopls
@@ -241,12 +241,12 @@ Estado SST: [ ]
 17. kalarm
 Paquete: kalarm
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Personal alarm scheduler
 Upstream: https://apps.kde.org/kalarm/
 Licencia: GPL-2.0-or-later
-Dependencias: akonadi, akonadi-contacts, akonadi-mime, glibc, kauth, kcalendarcore, kcalutils, kcodecs, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcontacts, kcoreaddons, kcrash, kdbusaddons, kglobalaccel, kguiaddons, kholidays, ki18n, kiconthemes, kidentitymanagement, kio, kitemmodels, kmailtransport, kmime, knotifications, knotifyconfig, kstatusnotifieritem, ktextaddons, ktextwidgets, kwidgetsaddons, kwindowsystem, kxmlgui, libgcc, libstdc++, qt6-base
+Dependencias: akonadi, akonadi-contacts, akonadi-mime, glibc, kauth, kcalendarcore, kcodecs, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcontacts, kcoreaddons, kcrash, kdbusaddons, kglobalaccel, kguiaddons, kholidays, ki18n, kiconthemes, kidentitymanagement, kio, kitemmodels, kmailtransport, kmime, knotifications, knotifyconfig, kstatusnotifieritem, ktextaddons, ktextwidgets, kwidgetsaddons, kwindowsystem, kxmlgui, libgcc, libstdc++, qt6-base
 Opcionales: mpv: MPV audio backend, vlc-plugins-base: VLC audio backend
 Compilación: extra-cmake-modules, kdoctools, libvlc, mpv
 Pruebas: —
@@ -826,14 +826,14 @@ Estado SST: [ ]
 56. rustdesk
 Paquete: rustdesk
 Repositorio: extra
-Versión: 1.5.5-1
+Versión: 1.5.5-2
 Arquitectura: x86_64
 Descripción: Remote desktop application that can be self-hosted
 Upstream: https://rustdesk.com
-Licencia: AGPL-3.0-only
-Dependencias: aom, at-spi2-core, cairo, dbus, ffmpeg, fontconfig, gdk-pixbuf2, glib2, glibc, gst-plugin-pipewire, gst-plugins-base, gst-plugins-base-libs, gstreamer, gtk3, hicolor-icon-theme, libayatana-appindicator, libepoxy, libgcc, libpulse, libsodium, libstdc++, libvpx, libx11, libxcb, libxfixes, libxkbcommon, libxtst, libyuv, openssl, opus, pango, wayland, which, xdotool, zstd
+Licencia: AGPL-3.0-only AND MIT
+Dependencias: aom, at-spi2-core, cairo, dbus, ffmpeg, fontconfig, gdk-pixbuf2, glib2, glibc, gst-plugin-pipewire, gst-plugins-base, gst-plugins-base-libs, gstreamer, gtk3, hicolor-icon-theme, libayatana-appindicator, libdrm, libegl, libepoxy, libgcc, libgles, libpulse, libsodium, libstdc++, libvpx, libx11, libxcb, libxfixes, libxkbcommon, libxtst, libyuv, openssl, opus, pango, wayland, which, xdotool, zstd
 Opcionales: fuse3: copy and paste files between machines, kdialog: file dialogs for the recording directory and screenshots, sudo: unlock the security settings and run rustdesk.service, xdg-desktop-portal: screen capture on Wayland, xorg-xrandr: change the resolution of a controlled X11 display, zenity: file dialogs for the recording directory and screenshots
-Compilación: cargo, clang, cmake, fvm, git, ninja, patchelf, wayland-protocols
+Compilación: cargo, clang, cmake, fvm, git, meson, ninja, patchelf, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

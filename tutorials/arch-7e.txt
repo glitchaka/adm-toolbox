@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. go tools
 Paquete: go-tools
 Repositorio: extra
-Versión: 4:0.53.0-1
+Versión: 4:0.54.0-1
 Arquitectura: x86_64
 Descripción: Developer tools for the Go programming language
 Upstream: https://golang.org/
@@ -286,14 +286,14 @@ Estado SST: [ ]
 20. krdc
 Paquete: krdc
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Remote Desktop Client
 Upstream: https://apps.kde.org/krdc/
 Licencia: GPL-2.0-or-later, LGPL-2.0-or-later
-Dependencias: glibc, kbookmarks, kcmutils, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdnssd, kguiaddons, ki18n, kio, knotifyconfig, kstatusnotifieritem, kwidgetsaddons, kxmlgui, libssh, libstdc++, qt6-base, qtkeychain-qt6, wayland
-Opcionales: libvncserver: VNC support, freerdp: RDP support, keditbookmarks: to edit bookmarks
-Compilación: extra-cmake-modules, freerdp, kdoctools, libvncserver
+Dependencias: glibc, kbookmarks, kcmutils, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdnssd, kguiaddons, ki18n, knotifyconfig, kstatusnotifieritem, kwidgetsaddons, kxmlgui, libssh, libstdc++, qt6-base, qtkeychain-qt6, wayland
+Opcionales: freerdp: RDP support, keditbookmarks: to edit bookmarks, libkscreen: RDP support, libvncserver: VNC support, spice-gtk: SPICE support
+Compilación: extra-cmake-modules, freerdp, kdoctools, libkscreen, libvncserver, spice-gtk
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -901,7 +901,7 @@ Estado SST: [ ]
 61. xdg desktop portal umbriel
 Paquete: xdg-desktop-portal-umbriel
 Repositorio: extra
-Versión: 1.0.0-1
+Versión: 1.0.0-2
 Arquitectura: x86_64
 Descripción: XDG Desktop Portal for Umbriel
 Upstream: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
@@ -910,5 +910,5 @@ Dependencias: cairo, fontconfig, freetype2, glib2, glibc, harfbuzz, libdrm, libg
 Opcionales: slurp: color picking
 Compilación: git, libei, meson, nlohmann-json, stb, wayland-protocols
 Pruebas: —
-Proporciona: —
+Proporciona: xdg-desktop-portal-impl
 Estado SST: [ ]

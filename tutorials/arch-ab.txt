@@ -196,12 +196,12 @@ Estado SST: [ ]
 14. firefox developer edition i18n el
 Paquete: firefox-developer-edition-i18n-el
 Repositorio: extra
-Versión: 163.0b2-1
+Versión: 163.0b3-1
 Arquitectura: any
 Descripción: Greek language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b2
+Dependencias: firefox-developer-edition>=163.0b3
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell fast logger
 Paquete: haskell-fast-logger
 Repositorio: extra
-Versión: 3.2.6-3
+Versión: 3.2.7-1
 Arquitectura: x86_64
 Descripción: A fast logging system
 Upstream: https://github.com/kazu-yamamoto/logger
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell gi gdkx11
 Paquete: haskell-gi-gdkx11
 Repositorio: extra
-Versión: 4.0.8-232
+Versión: 4.0.8-233
 Arquitectura: x86_64
 Descripción: GdkX11 bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -451,7 +451,7 @@ Estado SST: [ ]
 31. kitinerary
 Paquete: kitinerary
 Repositorio: extra
-Versión: 26.08.3-3
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Data model and extraction system for travel reservation information
 Upstream: https://kontact.kde.org
@@ -796,12 +796,12 @@ Estado SST: [ ]
 54. python pytest xdist
 Paquete: python-pytest-xdist
 Repositorio: extra
-Versión: 3.8.0-4
+Versión: 3.9.0-1
 Arquitectura: any
 Descripción: py.test xdist plugin for distributed testing and loop-on-failing modes
 Upstream: https://github.com/pytest-dev/pytest-xdist
 Licencia: MIT
-Dependencias: python-execnet, python-pytest
+Dependencias: python-execnet, python-pluggy, python-pytest
 Opcionales: python-psutil: to use psutil for detection of the number of CPUs available, python-setproctitle: to update the process title
 Compilación: git, python-build, python-installer, python-setuptools-scm, python-wheel
 Pruebas: python-filelock, python-psutil

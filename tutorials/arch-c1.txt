@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. firefox developer edition i18n gu in
 Paquete: firefox-developer-edition-i18n-gu-in
 Repositorio: extra
-Versión: 163.0b2-1
+Versión: 163.0b3-1
 Arquitectura: any
 Descripción: Gujarati (India) language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b2
+Dependencias: firefox-developer-edition>=163.0b3
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell gi gdkpixbuf
 Paquete: haskell-gi-gdkpixbuf
 Repositorio: extra
-Versión: 2.0.32-244
+Versión: 2.0.32-245
 Arquitectura: x86_64
 Descripción: GdkPixbuf bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -796,15 +796,15 @@ Estado SST: [ ]
 54. python railroad diagrams
 Paquete: python-railroad-diagrams
 Repositorio: extra
-Versión: 3.0.1-6
+Versión: 4.0.0-1
 Arquitectura: any
 Descripción: Generate SVG railroad syntax diagrams, like on JSON.org.
 Upstream: https://github.com/tabatkins/railroad-diagrams
 Licencia: MIT
-Dependencias: python
+Dependencias: python, python-kdl-py
 Opcionales: —
 Compilación: git, python-build, python-installer, python-wheel, python-setuptools
-Pruebas: —
+Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 

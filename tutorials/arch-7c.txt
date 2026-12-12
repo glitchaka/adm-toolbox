@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell casa client
 Paquete: haskell-casa-client
 Repositorio: extra
-Versión: 0.0.4-109
+Versión: 0.0.4-111
 Arquitectura: x86_64
 Descripción: Content Addressable Storage Archive client
 Upstream: https://github.com/commercialhaskell/casa
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell lsp
 Paquete: haskell-lsp
 Repositorio: extra
-Versión: 2.2.0.0-111
+Versión: 2.2.0.0-112
 Arquitectura: x86_64
 Descripción: Haskell library for the Microsoft Language Server Protocol
 Upstream: https://github.com/haskell/lsp
@@ -226,12 +226,12 @@ Estado SST: [ ]
 16. kcron
 Paquete: kcron
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Configure and schedule tasks
 Upstream: https://apps.kde.org/kcron/
 Licencia: GPL-2.0-or-later, LGPL-2.0-or-later
-Dependencias: cron, glibc, kauth, kcoreaddons, kcmutils, ki18n, kirigami, kirigami-addons, libstdc++, qt6-base, qt6-declarative
+Dependencias: cron, glibc, kauth, kconfig, kcoreaddons, kcmutils, ki18n, kirigami, kirigami-addons, libstdc++, qt6-base, qt6-declarative
 Opcionales: —
 Compilación: extra-cmake-modules, kdeclarative, kdoctools
 Pruebas: —
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. keysmith
 Paquete: keysmith
 Repositorio: extra
-Versión: 26.08.3-2
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: OTP client for Plasma Mobile and Desktop
 Upstream: https://apps.kde.org/keysmith/
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. kpkpass
 Paquete: kpkpass
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Apple Wallet Pass reader
 Upstream: https://kontact.kde.org
@@ -778,22 +778,7 @@ Pruebas: xorg-server-xvfb
 Proporciona: phosh-osk-provider
 Estado SST: [ ]
 
-53. strike
-Paquete: strike
-Repositorio: extra
-Versión: 2.0.0-2
-Arquitectura: x86_64
-Descripción: A simple minimal IDE for the Linux phones
-Upstream: https://mauikit.org/
-Licencia: LGPL-3.0-only
-Dependencias: glibc, kcoreaddons, ki18n, kirigami, libstdc++, mauikit, mauikit-filebrowsing, mauikit-texteditor, mauikit-terminal, qt6-base, qt6-declarative
-Opcionales: —
-Compilación: extra-cmake-modules
-Pruebas: —
-Proporciona: —
-Estado SST: [ ]
-
-54. tcplay
+53. tcplay
 Paquete: tcplay
 Repositorio: extra
 Versión: 3.3-4
@@ -808,7 +793,7 @@ Pruebas: —
 Proporciona: libtcplay.so=3.3-64
 Estado SST: [ ]
 
-55. tesseract data fry
+54. tesseract data fry
 Paquete: tesseract-data-fry
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -823,7 +808,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-56. ttf atkinson hyperlegible
+55. ttf atkinson hyperlegible
 Paquete: ttf-atkinson-hyperlegible
 Repositorio: extra
 Versión: 1.006-2
@@ -838,7 +823,7 @@ Pruebas: —
 Proporciona: atkinson-hyperlegible-font
 Estado SST: [ ]
 
-57. ttf iosevka nerd
+56. ttf iosevka nerd
 Paquete: ttf-iosevka-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -853,7 +838,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-58. vlc plugin ogg
+57. vlc plugin ogg
 Paquete: vlc-plugin-ogg
 Repositorio: extra
 Versión: 3.0.24-5
@@ -868,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. wolf shaper standalone
+58. wolf shaper standalone
 Paquete: wolf-shaper-standalone
 Repositorio: extra
 Versión: 1.0.2-3

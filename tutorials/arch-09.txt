@@ -241,12 +241,12 @@ Estado SST: [ ]
 17. haskell dns
 Paquete: haskell-dns
 Repositorio: extra
-Versión: 4.2.1-10
+Versión: 4.2.2-1
 Arquitectura: x86_64
 Descripción: DNS library in Haskell
 Upstream: https://hackage.haskell.org/package/dns
 Licencia: BSD-3-Clause
-Dependencias: ghc-libs, haskell-async, haskell-auto-update, haskell-attoparsec, haskell-base16-bytestring, haskell-base64-bytestring, haskell-case-insensitive, haskell-crypton, haskell-hourglass, haskell-iproute, haskell-network, haskell-psqueues
+Dependencias: ghc-libs, haskell-async, haskell-auto-update, haskell-attoparsec, haskell-base16-bytestring, haskell-base64-bytestring, haskell-case-insensitive, haskell-crypton, haskell-iproute, haskell-network, haskell-psqueues, haskell-unix-time
 Opcionales: —
 Compilación: ghc, haskell-hspec, haskell-hspec-discover, haskell-word8, haskell-quickcheck
 Pruebas: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell hls explicit imports plugin
 Paquete: haskell-hls-explicit-imports-plugin
 Repositorio: extra
-Versión: 2.4.0.0-62
+Versión: 2.4.0.0-63
 Arquitectura: x86_64
 Descripción: Explicit imports plugin for Haskell Language Server
 Upstream: https://hackage.haskell.org/package/hls-explicit-imports-plugin
@@ -406,14 +406,14 @@ Estado SST: [ ]
 28. libre graph api
 Paquete: libre-graph-api
 Repositorio: extra
-Versión: 1.0.4-4
+Versión: 1.0.8-1
 Arquitectura: x86_64
 Descripción: An API for open Cloud Collaboration
-Upstream: http://owncloud.org/
+Upstream: https://docs.opencloud.eu/swagger/libre-graph-api/
 Licencia: Apache
 Dependencias: glibc, libgcc, libstdc++, qt6-base
 Opcionales: —
-Compilación: cmake
+Compilación: cmake, git
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. mailimporter
 Paquete: mailimporter
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: Mail importer library
 Upstream: https://kontact.kde.org
@@ -721,7 +721,7 @@ Estado SST: [ ]
 49. python idna
 Paquete: python-idna
 Repositorio: extra
-Versión: 3.21-1
+Versión: 3.22-1
 Arquitectura: any
 Descripción: Internationalized Domain Names in Applications (IDNA)
 Upstream: https://github.com/kjd/idna

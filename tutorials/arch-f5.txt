@@ -241,14 +241,14 @@ Estado SST: [ ]
 17. kdebugsettings
 Paquete: kdebugsettings
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: An application to enable/disable qCDebug
 Upstream: https://apps.kde.org/kdebugsettings/
 Licencia: GPL-2.0-or-later
-Dependencias: glibc, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdbusaddons, ki18n, kiconthemes, kwidgetsaddons, kwindowsystem, kxmlgui, libstdc++, qt6-base
+Dependencias: glibc, kcmutils, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdbusaddons, ki18n, kiconthemes, kirigami, kirigami-addons, kwidgetsaddons, kwindowsystem, kxmlgui, libstdc++, qt6-base, qt6-declarative
 Opcionales: —
-Compilación: extra-cmake-modules
+Compilación: extra-cmake-modules, kdoctools
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. ksirk
 Paquete: ksirk
 Repositorio: extra
-Versión: 26.08.3-1
+Versión: 26.12.0-1
 Arquitectura: x86_64
 Descripción: A computerized version of a well known strategy game
 Upstream: https://apps.kde.org/ksirk/
@@ -481,12 +481,12 @@ Estado SST: [ ]
 33. openai codex voice
 Paquete: openai-codex-voice
 Repositorio: extra
-Versión: 0.177.0-1
+Versión: 0.177.3-1
 Arquitectura: x86_64
 Descripción: Voice mode support for the Codex CLI
 Upstream: https://github.com/openai/codex
 Licencia: Apache-2.0
-Dependencias: alsa-lib, glib2, glibc, gst-plugins-base, gst-plugins-base-libs, gst-plugins-good, gstreamer, libgcc, openai-codex=0.177.0-1
+Dependencias: alsa-lib, glib2, glibc, gst-plugins-base, gst-plugins-base-libs, gst-plugins-good, gstreamer, libgcc, openai-codex=0.177.3-1
 Opcionales: —
 Compilación: alsa-lib, cargo, cmake, glib2, gst-plugins-base, gst-plugins-base-libs, gst-plugins-good, gstreamer
 Pruebas: —
@@ -541,7 +541,7 @@ Estado SST: [ ]
 37. passt
 Paquete: passt
 Repositorio: extra
-Versión: 2026_10_02.cba3570-1
+Versión: 2026_12_04.a39d958-1
 Arquitectura: x86_64
 Descripción: Plug A Simple Socket Transport
 Upstream: https://passt.top/passt/about/
