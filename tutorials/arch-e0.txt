@@ -271,14 +271,14 @@ Estado SST: [ ]
 19. labplot
 Paquete: labplot
 Repositorio: extra
-Versión: 3.0.0-1
+Versión: 3.0.0-2
 Arquitectura: x86_64
 Descripción: KDE Application for interactive graphing and analysis of scientific data
 Upstream: https://labplot.kde.org/
 Licencia: GPL-2.0-or-later
 Dependencias: arrow, cantor, cblas, cfitsio, dbc-parser-cpp, discount, fftw, glibc, gsl, hdf5, karchive, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, ki18n, kiconthemes, kio, kparts, ktexteditor, ktextwidgets, kuserfeedback, kwidgetsaddons, kxmlgui, libcerf, libgcc, libixion, libmatio, liborcus, liborigin, libstdc++, lz4, netcdf, poppler-qt6, purpose, qt-advanced-docking-system, qt6-base, qt6-mqtt, qt6-serialport, qt6-svg, qxlsx, readstat, syntax-highlighting, vector-blf, zlib, zstd
-Opcionales: —
-Compilación: boost, eigen, extra-cmake-modules, kdoctools
+Opcionales: pyside6: Python bindings
+Compilación: boost, eigen, extra-cmake-modules, kdoctools, pyside6, shiboken6-generator
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -886,7 +886,7 @@ Estado SST: [ ]
 60. shellcheck
 Paquete: shellcheck
 Repositorio: extra
-Versión: 0.12.0-1
+Versión: 0.12.0-2
 Arquitectura: x86_64
 Descripción: Shell script analysis tool
 Upstream: https://www.shellcheck.net
@@ -946,12 +946,12 @@ Estado SST: [ ]
 64. thunderbird i18n da
 Paquete: thunderbird-i18n-da
 Repositorio: extra
-Versión: 161.0-1
+Versión: 162.0-1
 Arquitectura: x86_64
 Descripción: Danish language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=161.0
+Dependencias: thunderbird>=162.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —
@@ -961,12 +961,12 @@ Estado SST: [ ]
 65. thunderbird i18n ga ie
 Paquete: thunderbird-i18n-ga-ie
 Repositorio: extra
-Versión: 161.0-1
+Versión: 162.0-1
 Arquitectura: x86_64
 Descripción: Irish language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=161.0
+Dependencias: thunderbird>=162.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —

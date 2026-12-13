@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. clang libs
 Paquete: clang-libs
 Repositorio: extra
-Versión: 23.1.5-1
+Versión: 23.1.7-1
 Arquitectura: x86_64
 Descripción: Clang runtime libraries
 Upstream: https://llvm.org/
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell skylighting format ansi
 Paquete: haskell-skylighting-format-ansi
 Repositorio: extra
-Versión: 0.1-395
+Versión: 0.1-397
 Arquitectura: x86_64
 Descripción: ANSI formatter for skylighting syntax highlighting library
 Upstream: https://github.com/jgm/skylighting
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. kicad demos
 Paquete: kicad-demos
 Repositorio: extra
-Versión: 10.0.8-2
+Versión: 10.0.9-1
 Arquitectura: x86_64
 Descripción: Demo projects for KiCad
 Upstream: http://kicad.org/
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. libc abi
 Paquete: libc++abi
 Repositorio: extra
-Versión: 23.1.5-1
+Versión: 23.1.7-1
 Arquitectura: x86_64
 Descripción: Low level support for the LLVM C++ standard library
 Upstream: https://llvm.org/
@@ -751,12 +751,12 @@ Estado SST: [ ]
 51. thunderbird i18n uk
 Paquete: thunderbird-i18n-uk
 Repositorio: extra
-Versión: 161.0-1
+Versión: 162.0-1
 Arquitectura: x86_64
 Descripción: Ukrainian language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=161.0
+Dependencias: thunderbird>=162.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —
@@ -856,14 +856,14 @@ Estado SST: [ ]
 58. xca
 Paquete: xca
 Repositorio: extra
-Versión: 2.9.0-3
+Versión: 2.9.0-4
 Arquitectura: x86_64
 Descripción: Graphical user interface to OpenSSL, RSA/DSA public keys, certificates, signing requests and revokation lists
 Upstream: https://hohnstaedt.de/xca/
 Licencia: BSD-3-Clause
-Dependencias: qt6-tools, libltdl, desktop-file-utils, gtk-update-icon-cache
+Dependencias: qt6-tools
 Opcionales: —
-Compilación: cmake
+Compilación: cmake, python-sphinx
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

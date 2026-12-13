@@ -151,16 +151,16 @@ Estado SST: [ ]
 11. clang
 Paquete: clang
 Repositorio: extra
-Versión: 23.1.5-1
+Versión: 23.1.7-1
 Arquitectura: x86_64
 Descripción: C language family frontend for LLVM
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: clang-libs=23.1.5-1, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
+Dependencias: clang-libs=23.1.7-1, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
 Opcionales: openmp: OpenMP support in clang with -fopenmp, python: for scan-view and git-clang-format
 Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
 Pruebas: llvm-libs
-Proporciona: clang-analyzer=23.1.5, clang-tools-extra=23.1.5
+Proporciona: clang-analyzer=23.1.7, clang-tools-extra=23.1.7
 Estado SST: [ ]
 
 12. cockpit docker
@@ -1021,12 +1021,12 @@ Estado SST: [ ]
 69. thunderbird i18n kk
 Paquete: thunderbird-i18n-kk
 Repositorio: extra
-Versión: 161.0-1
+Versión: 162.0-1
 Arquitectura: x86_64
 Descripción: Kazakh language pack for Thunderbird
 Upstream: https://www.thunderbird.net/
 Licencia: MPL-2.0, GPL-2.0-only, LGPL-2.1-only
-Dependencias: thunderbird>=161.0
+Dependencias: thunderbird>=162.0
 Opcionales: —
 Compilación: unzip, zip, diffutils, python, nasm, mesa, libpulse, libice, libsm, rust, clang, llvm, cbindgen, nodejs, lld, gawk, perl, findutils, libotr, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi
 Pruebas: —
