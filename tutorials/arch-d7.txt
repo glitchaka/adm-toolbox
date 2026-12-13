@@ -766,12 +766,12 @@ Estado SST: [ ]
 52. xf86 input vmmouse
 Paquete: xf86-input-vmmouse
 Repositorio: extra
-Versión: 13.2.0-2
+Versión: 13.2.1-2
 Arquitectura: x86_64
 Descripción: X.org VMWare Mouse input driver
-Upstream: https://xorg.freedesktop.org/
-Licencia: custom
-Dependencias: systemd-libs
+Upstream: https://gitlab.freedesktop.org/xorg/driver/xf86-input-vmmouse
+Licencia: X11-distribute-modifications-variant
+Dependencias: systemd-libs, glibc
 Opcionales: —
 Compilación: xorg-server-devel, X-ABI-XINPUT_VERSION=24.4, xorgproto
 Pruebas: —

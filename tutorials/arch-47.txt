@@ -1,12 +1,12 @@
 1. bcachefs tools
 Paquete: bcachefs-tools
 Repositorio: extra
-Versión: 3:1.39.7-2
+Versión: 3:1.40.1-1
 Arquitectura: x86_64
 Descripción: BCacheFS filesystem utilities
 Upstream: https://bcachefs.org/
 Licencia: GPL-2.0-only
-Dependencias: fuse3, glibc, keyutils, libkeyutils.so=1-64, libaio, libaio.so=1-64, libgcc, libsodium, libsodium.so=26-64, libunwind, libunwind.so=8-64, liburcu, lz4, systemd-libs, libudev.so=1-64, udev, util-linux-libs, libblkid.so=1-64, libuuid.so=1-64, zlib, libz.so=1-64, zstd, libzstd.so=1-64, bash
+Dependencias: fuse3, glibc, keyutils, libkeyutils.so, libaio, libaio.so, libgcc, libsodium, libsodium.so, libunwind, libunwind.so, liburcu, lz4, systemd-libs, libudev.so, udev, util-linux-libs, libblkid.so=1-64, libuuid.so, zlib, libz.so=1-64, zstd, libzstd.so=1-64, bash
 Opcionales: —
 Compilación: fuse3, glibc, keyutils, libkeyutils.so, libaio, libaio.so, libgcc, libsodium, libsodium.so, libunwind, libunwind.so, liburcu, lz4, systemd-libs, libudev.so, udev, util-linux-libs, libblkid.so, libuuid.so, zlib, libz.so, zstd, libzstd.so, rust, rust-bindgen, rust-src, clang, git, jq, llvm, pkgconf, valgrind
 Pruebas: —
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. enchant
 Paquete: enchant
 Repositorio: extra
-Versión: 2.8.21-1
+Versión: 2.8.22-1
 Arquitectura: x86_64
 Descripción: A wrapper library for generic spell checking
 Upstream: https://rrthomas.github.io/enchant/
@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. godot mono
 Paquete: godot-mono
 Repositorio: extra
-Versión: 4.7.2-2
+Versión: 4.8-1
 Arquitectura: x86_64
 Descripción: Advanced cross-platform 2D and 3D game engine
 Upstream: https://godotengine.org/
 Licencia: MIT
-Dependencias: brotli, ca-certificates, embree, freetype2, graphite, libglvnd, libspeechd, libsquish, libtheora, libvorbis, libwebp, libwslay, libxcursor, libxi, libxinerama, libxrandr, miniupnpc, openxr, pcre2, dotnet-sdk
+Dependencias: brotli, ca-certificates, embree, freetype2, glslang, graphite, harfbuzz, harfbuzz-icu, icu, libglvnd, libjpeg-turbo, libspeechd, libtheora, libvorbis, libwebp, libwslay, libxcursor, libxi, libxinerama, libxrandr, mbedtls3, miniupnpc, pcre2, recastnavigation, sdl3, dotnet-sdk
 Opcionales: pipewire-alsa: for audio support, pulse-native-provider: for audio support
 Compilación: alsa-lib, dotnet-sdk, git, pulse-native-provider, scons, setconf, yasm
 Pruebas: —
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. llmfit
 Paquete: llmfit
 Repositorio: extra
-Versión: 1.1.22-1
+Versión: 1.1.23-1
 Arquitectura: x86_64
 Descripción: CLI tool to tell which LLM models will run best on your hardware
 Upstream: https://github.com/AlexsJones/llmfit

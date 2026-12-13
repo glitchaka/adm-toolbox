@@ -46,12 +46,12 @@ Estado SST: [ ]
 4. certbot dns nsone
 Paquete: certbot-dns-nsone
 Repositorio: extra
-Versión: 5.10.0-1
+Versión: 5.11.0-1
 Arquitectura: any
 Descripción: NS1 DNS Authenticator plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-dns-nsone
 Licencia: Apache-2.0
-Dependencias: certbot=5.10.0, python-acme=5.10.0, dns-lexicon
+Dependencias: certbot=5.11.0, python-acme=5.11.0, dns-lexicon
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell clash lib
 Paquete: haskell-clash-lib
 Repositorio: extra
-Versión: 1.8.3-38
+Versión: 1.8.4-1
 Arquitectura: x86_64
 Descripción: Clash: a functional hardware description language - As a library
 Upstream: https://clash-lang.org/
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. haskell githash
 Paquete: haskell-githash
 Repositorio: extra
-Versión: 0.1.7.0-108
+Versión: 0.1.7.0-109
 Arquitectura: x86_64
 Descripción: Some handy Template Haskell splices for including the current git hash and branch in the code of your project
 Upstream: https://github.com/snoyberg/githash
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. haskell pandoc lua engine
 Paquete: haskell-pandoc-lua-engine
 Repositorio: extra
-Versión: 0.5.4.1-64
+Versión: 0.5.4.1-65
 Arquitectura: x86_64
 Descripción: Lua engine to power custom pandoc conversions
 Upstream: https://pandoc.org
@@ -1003,22 +1003,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-68. wxwidgets qt5
-Paquete: wxwidgets-qt5
-Repositorio: extra
-Versión: 3.2.12-1
-Arquitectura: x86_64
-Descripción: Qt5 implementation of wxWidgets API for GUI
-Upstream: https://wxwidgets.org
-Licencia: custom:wxWindows
-Dependencias: bash, glibc, libgcc, libglvnd, libjpeg-turbo, libmspack, libpng, libstdc++, libtiff, qt5-base, sdl2, wxwidgets-common
-Opcionales: —
-Compilación: cmake, git, glu, gst-plugins-base, libmspack, libnotify, nanosvg, qt5-base, sdl2, webkit2gtk-4.1
-Pruebas: —
-Proporciona: wxwidgets
-Estado SST: [ ]
-
-69. xmldiff
+68. xmldiff
 Paquete: xmldiff
 Repositorio: extra
 Versión: 3.0-1
@@ -1033,7 +1018,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-70. yabridgectl
+69. yabridgectl
 Paquete: yabridgectl
 Repositorio: extra
 Versión: 5.1.1-10

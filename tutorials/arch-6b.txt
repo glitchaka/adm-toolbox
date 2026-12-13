@@ -406,12 +406,12 @@ Estado SST: [ ]
 28. nginx mainline mod mail
 Paquete: nginx-mainline-mod-mail
 Repositorio: extra
-Versión: 1.31.10-1
+Versión: 1.31.11-1
 Arquitectura: x86_64
 Descripción: Mail module for nginx-mainline to proxy IMAP, POP3 and SMTP protocols
 Upstream: https://nginx.org
 Licencia: BSD-2-Clause
-Dependencias: nginx-mainline=1.31.10, glibc
+Dependencias: nginx-mainline=1.31.11, glibc
 Opcionales: —
 Compilación: findutils, gd, geoip, git, glibc, libxcrypt, libxml2, libxslt, mailcap, openssl, pcre2, rsync, zlib
 Pruebas: coreutils, ffmpeg, memcached, perl, perl-cache-memcached, perl-cryptx, perl-fcgi, perl-gd, perl-io-socket-ssl
@@ -616,14 +616,14 @@ Estado SST: [ ]
 42. python infinity
 Paquete: python-infinity
 Repositorio: extra
-Versión: 1.5-9
+Versión: 1.5-10
 Arquitectura: any
 Descripción: All-in-one infinity value for Python. Can be compared to any object.
 Upstream: https://github.com/kvesteri/infinity
-Licencia: BSD
+Licencia: BSD-3-Clause
 Dependencias: python
 Opcionales: —
-Compilación: python-setuptools, python-six
+Compilación: python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
@@ -1051,7 +1051,7 @@ Estado SST: [ ]
 71. xf86 input synaptics
 Paquete: xf86-input-synaptics
 Repositorio: extra
-Versión: 1.10.0-1
+Versión: 1.10.1-1
 Arquitectura: x86_64
 Descripción: Synaptics driver for notebook touchpads
 Upstream: https://xorg.freedesktop.org/
