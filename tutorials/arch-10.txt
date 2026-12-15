@@ -16,13 +16,13 @@ Estado SST: [ ]
 2. amd debug tools
 Paquete: amd-debug-tools
 Repositorio: extra
-Versión: 0.2.22-1
+Versión: 0.3.2-1
 Arquitectura: any
-Descripción: A collection of Python-based tools for debugging AMD platforms, particularly Zen-based systems.
+Descripción: A collection of Python-based tools for debugging AMD (and Intel) s2idle platforms
 Upstream: https://git.kernel.org/pub/scm/linux/kernel/git/superm1/amd-debug-tools.git
 Licencia: MIT
-Dependencias: acpica, fwupd, python, python-cysystemd, python-dbus, python-gobject, python-jinja, python-matplotlib, python-numpy, python-packaging, python-pandas, python-pyudev, python-seaborn, python-setuptools, python-tabulate
-Opcionales: —
+Dependencias: acpica, fwupd, python, python-cysystemd, python-dbus, python-gobject, python-jinja, python-matplotlib, python-numpy, python-packaging, python-pandas, python-plotly, python-pyudev, python-rich, python-seaborn, python-setuptools, python-tabulate, python-textual
+Opcionales: polkit: pkexec elevation from the TUI, ethtool: network WoL prerequisite checks, edid-decode: display EDID prerequisite checks
 Compilación: git, python-build, python-installer, python-setuptools-scm, python-setuptools-git-versioning, python-wheel
 Pruebas: —
 Proporciona: —
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. glirc
 Paquete: glirc
 Repositorio: extra
-Versión: 2.41-125
+Versión: 2.41-126
 Arquitectura: x86_64
 Descripción: Console IRC client
 Upstream: https://github.com/glguy/irc-core

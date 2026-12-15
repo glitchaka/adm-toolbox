@@ -136,12 +136,12 @@ Estado SST: [ ]
 10. firefox developer edition i18n km
 Paquete: firefox-developer-edition-i18n-km
 Repositorio: extra
-Versión: 163.0b3-1
+Versión: 163.0b4-1
 Arquitectura: any
 Descripción: Khmer language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b3
+Dependencias: firefox-developer-edition>=163.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -211,14 +211,14 @@ Estado SST: [ ]
 15. haskell gi gtk
 Paquete: haskell-gi-gtk
 Repositorio: extra
-Versión: 4.0.11-138
+Versión: 4.0.12-1
 Arquitectura: x86_64
-Descripción: Gtk bindings
+Descripción: Gtk 4.x bindings (compatibility layer)
 Upstream: https://github.com/haskell-gi/haskell-gi
 Licencia: LGPL-2.1-only
-Dependencias: ghc-libs, haskell-gi-cairo, haskell-gi-gdk, haskell-gi-gdkpixbuf, haskell-gi-gio, haskell-gi-glib, haskell-gi-gobject, haskell-gi-graphene, haskell-gi-gsk, haskell-gi-pango, haskell-gi, haskell-gi-base, haskell-gi-overloading, gtk4
+Dependencias: ghc-libs, haskell-gi-gtk4
 Opcionales: —
-Compilación: ghc, gobject-introspection
+Compilación: ghc, haskell-gi
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

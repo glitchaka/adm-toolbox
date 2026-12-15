@@ -31,7 +31,7 @@ Estado SST: [ ]
 3. cabal install
 Paquete: cabal-install
 Repositorio: extra
-Versión: 3.10.3.0-170
+Versión: 3.10.3.0-171
 Arquitectura: x86_64
 Descripción: The command-line interface for Cabal and Hackage.
 Upstream: https://hackage.haskell.org/package/cabal-install
@@ -76,7 +76,7 @@ Estado SST: [ ]
 6. egl x11
 Paquete: egl-x11
 Repositorio: extra
-Versión: 1.0.6-1
+Versión: 1.0.7-1
 Arquitectura: x86_64
 Descripción: NVIDIA XLib and XCB EGL Platform Library
 Upstream: https://github.com/NVIDIA/egl-x11
@@ -106,12 +106,12 @@ Estado SST: [ ]
 8. firefox developer edition i18n is
 Paquete: firefox-developer-edition-i18n-is
 Repositorio: extra
-Versión: 163.0b3-1
+Versión: 163.0b4-1
 Arquitectura: any
 Descripción: Icelandic language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b3
+Dependencias: firefox-developer-edition>=163.0b4
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -901,13 +901,13 @@ Estado SST: [ ]
 61. webkit2gtk 4 1
 Paquete: webkit2gtk-4.1
 Repositorio: extra
-Versión: 2.54.4-1
+Versión: 2.54.5-1
 Arquitectura: x86_64
 Descripción: Web content engine for GTK
 Upstream: https://webkitgtk.org
 Licencia: AFL-2.0 OR GPL-2.0-or-later, Apache-2.0, Apache-2.0 WITH LLVM-exception, BSD-2-Clause, BSD-2-Clause-Views, BSD-3-Clause, BSD-Source-Code, BSL-1.0, bzip2-1.0.6, GPL-2.0-only, GPL-3.0-only WITH Autoconf-exception-3.0, GPL-3.0-or-later WITH Bison-exception-2.2, ICU, ISC, LGPL-2.1-only, LGPL-2.1-or-later, MIT, MPL-1.1, MPL-2.0, NCSA, NCSA OR MIT, OFL-1.1, SunPro, Unicode-TOU
-Dependencias: at-spi2-core, atk, bubblewrap, cairo, enchant, expat, fontconfig, freetype2, gdk-pixbuf2, glib2, glibc, gst-plugins-bad-libs, gst-plugins-base-libs, gstreamer, gtk3, harfbuzz, harfbuzz-icu, hyphen, icu, lcms2, libatomic, libavif, libdrm, libegl, libepoxy, libgcc, libgcrypt, libgl, libgles, libjpeg-turbo, libjxl, libmanette, libpng, libseccomp, libsecret, libsoup3, libstdc++, libsystemd, libtasn1, libwebp, libx11, libxml2, libxslt, mesa, openjpeg2, pango, sqlite, ttf-font, wayland, woff2, xdg-dbus-proxy, zlib
-Opcionales: geoclue: Geolocation support, gst-libav: nonfree media decoding, gst-plugins-bad: media decoding, gst-plugins-good: media decoding
+Dependencias: at-spi2-core, atk, bubblewrap, cairo, enchant, expat, fontconfig, freetype2, gdk-pixbuf2, glib2, glibc, gst-plugins-bad-libs, gst-plugins-base-libs, gstreamer, gtk3, harfbuzz, harfbuzz-icu, hyphen, icu, lcms2, libatomic, libavif, libdrm, libegl, libepoxy, libgcc, libgcrypt, libgl, libgles, libjpeg-turbo, libjxl, libmanette, libpng, librice, libseccomp, libsecret, libsoup3, libstdc++, libsystemd, libtasn1, libwebp, libx11, libxml2, libxslt, mesa, openjpeg2, openssl, pango, sqlite, ttf-font, wayland, woff2, xdg-dbus-proxy, zlib
+Opcionales: geoclue: Geolocation support, gst-libav: nonfree media decoding, gst-plugins-bad: media decoding, WebRTC, gst-plugins-good: media decoding, WebRTC
 Compilación: clang, cmake, gi-docgen, glib2-devel, gobject-introspection, gperf, gst-plugins-bad, lld, ninja, python, ruby, ruby-stdlib, systemd, unifdef, wayland-protocols
 Pruebas: —
 Proporciona: libjavascriptcoregtk-4.1.so=0-64, libwebkit2gtk-4.1.so=0-64

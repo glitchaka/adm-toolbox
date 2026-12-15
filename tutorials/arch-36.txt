@@ -31,13 +31,13 @@ Estado SST: [ ]
 3. cairo dock
 Paquete: cairo-dock
 Repositorio: extra
-Versión: 3.6.2-1
+Versión: 3.7.0-1
 Arquitectura: x86_64
 Descripción: Light eye-candy fully themable animated dock
 Upstream: https://github.com/Cairo-Dock/cairo-dock-core
 Licencia: GPL-3.0-or-later
-Dependencias: gtk3, gdk-pixbuf2, glib2, cairo, pango, librsvg, dbus, dbus-glib, libxml2, libxrender, glu, curl, libx11, libxtst, libxcomposite, libxrandr, libxinerama, wayland, json-c, gtk-layer-shell
-Opcionales: cairo-dock-plug-ins: Plugins for Cairo-Dock
+Dependencias: gtk3, gdk-pixbuf2, glib2, cairo, pango, librsvg, libarchive, libxml2, libxrender, glu, curl, libx11, libxtst, libxcomposite, libxrandr, libxinerama, libsecret, wayland, json-c, gtk-layer-shell
+Opcionales: cairo-dock-plug-ins: Plugins for Cairo-Dock, libevdev: Wayfire keyboard shortcut support
 Compilación: cmake, extra-cmake-modules, wayland-protocols
 Pruebas: —
 Proporciona: —
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. fastflowlm
 Paquete: fastflowlm
 Repositorio: extra
-Versión: 1.0.14-1
+Versión: 1.0.16-1
 Arquitectura: x86_64
 Descripción: Run LLMs on AMD Ryzen AI NPUs
 Upstream: https://www.fastflowlm.com/
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. frescobaldi
 Paquete: frescobaldi
 Repositorio: extra
-Versión: 4.0.7-2
+Versión: 4.0.8-1
 Arquitectura: any
 Descripción: A LilyPond sheet music text editor
 Upstream: https://www.frescobaldi.org/
