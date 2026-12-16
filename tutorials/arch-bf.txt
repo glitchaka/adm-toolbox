@@ -196,16 +196,16 @@ Estado SST: [ ]
 14. firefox i18n sr
 Paquete: firefox-i18n-sr
 Repositorio: extra
-Versión: 162.0-1
+Versión: 162.0.1-1
 Arquitectura: any
 Descripción: Serbian language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=162.0
+Dependencias: firefox>=162.0.1
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=162.0-1
+Proporciona: firefox-i18n=162.0.1-1
 Estado SST: [ ]
 
 15. gambas3 gb net smtp
@@ -286,12 +286,12 @@ Estado SST: [ ]
 20. gst plugin opencv
 Paquete: gst-plugin-opencv
 Repositorio: extra
-Versión: 1.28.9-3
+Versión: 1.28.10-2
 Arquitectura: x86_64
 Descripción: Multimedia graph framework - opencv plugin and library
 Upstream: https://gstreamer.freedesktop.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: gst-plugins-base-libs=1.28.9-3, gstreamer=1.28.9-3, glib2, glibc, libgcc, libstdc++, opencv
+Dependencias: gst-plugins-base-libs=1.28.10-2, gstreamer=1.28.10-2, glib2, glibc, libgcc, libstdc++, opencv
 Opcionales: —
 Compilación: a52dec, aalib, alsa-lib, aom, bash-completion, bluez-libs, bzip2, cairo, cdparanoia, chromaprint, curl, faac, faad2, ffmpeg, flac, fluidsynth, gdk-pixbuf2, git, glib2, glib2-devel, glibc, gobject-introspection, graphene, gsm, gtk3, hicolor-icon-theme, imath, iso-codes, jack2, json-glib, ladspa, lame, lcms2, libass, libavc1394, libavtp, libbs2b, libcaca, libcap, libcdio, libdc1394, libdca, libde265, libdrm, libdv, libdvdnav, libdvdread, libelf, libfdk-aac, libfreeaptx, libgcc, libglvnd, libgme, libgudev, libiec61883, libjpeg-turbo, liblc3, libldac, liblrdf, libltc, libmicrodns, libmodplug, libmpcdec, libmpeg2, libnice, libogg, libopenmpt, libpng, libpulse, libraw1394, librsvg, libshout, libsndfile, libsoup3, libsrtp, libstdc++, libtheora, libunwind, libusb, libva, libvorbis, libvpl, libvpx, libwebp, libx11, libxcb, libxdamage, libxext, libxfixes, libxi, libxkbcommon, libxkbcommon-x11, libxml2, libxrandr, libxtst, libxv, lilv, lv2, mesa, meson, mjpegtools, mpg123, nasm, neon, nettle, onnxruntime, openal, opencore-amr, opencv, openexr, openh264, openjpeg2, openssl, opentimelineio, opus, orc, pango, python, python-cairo, python-commonmark, python-gobject, python-lxml, python-setuptools, python-typing_extensions, qrencode, qt5-base, qt5-declarative, qt5-tools, qt5-wayland, qt5-x11extras, qt6-base, qt6-declarative, qt6-shadertools, qt6-tools, rtmpdump, rust, sbc, sdl2, shaderc, soundtouch, spandsp, speex, srt, svt-av1, systemd-libs, taglib, twolame, v4l-utils, valgrind, vmaf, vulkan-headers, vulkan-icd-loader, vulkan-validation-layers, wavpack, wayland, wayland-protocols, webrtc-audio-processing-1, wildmidi, wpewebkit, x264, x265, zbar, zlib, zvbi, zxing-cpp, svt-hevc
 Pruebas: xorg-server-xvfb
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell dependent map
 Paquete: haskell-dependent-map
 Repositorio: extra
-Versión: 0.4.0.1-102
+Versión: 0.4.0.1-104
 Arquitectura: x86_64
 Descripción: Dependent finite maps (partial dependent products)
 Upstream: https://github.com/obsidiansystems/dependent-map
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell gi gtk4
 Paquete: haskell-gi-gtk4
 Repositorio: extra
-Versión: 4.0.12-1
+Versión: 4.0.12-3
 Arquitectura: x86_64
 Descripción: Gtk bindings (GTK4)
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. haskell http date
 Paquete: haskell-http-date
 Repositorio: extra
-Versión: 0.0.13-3
+Versión: 0.0.13-5
 Arquitectura: x86_64
 Descripción: HTTP Date parser/formatter
 Upstream: https://hackage.haskell.org/package/http-date
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. haskell io streams haproxy
 Paquete: haskell-io-streams-haproxy
 Repositorio: extra
-Versión: 1.0.1.0-457
+Versión: 1.0.1.0-459
 Arquitectura: x86_64
 Descripción: HAProxy protocol 1.5 support for io-streams
 Upstream: https://github.com/snapframework/io-streams-haproxy
@@ -943,7 +943,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. python stem
+64. python sqlite vec
+Paquete: python-sqlite-vec
+Repositorio: extra
+Versión: 0.1.9-1
+Arquitectura: x86_64
+Descripción: Python bindings for the sqlite-vec SQLite extension
+Upstream: https://github.com/asg017/sqlite-vec
+Licencia: MIT OR Apache-2.0
+Dependencias: glibc, python, sqlite
+Opcionales: python-numpy: register NumPy arrays as static vector tables
+Compilación: gettext, git, python-installer, sqlite-dist
+Pruebas: python-numpy, python-pytest, python-syrupy
+Proporciona: —
+Estado SST: [ ]
+
+65. python stem
 Paquete: python-stem
 Repositorio: extra
 Versión: 1.8.3-4
@@ -958,7 +973,7 @@ Pruebas: tor
 Proporciona: stem
 Estado SST: [ ]
 
-65. python strawberry graphql
+66. python strawberry graphql
 Paquete: python-strawberry-graphql
 Repositorio: extra
 Versión: 0.345.4-1
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. python update checker
+67. python update checker
 Paquete: python-update-checker
 Repositorio: extra
 Versión: 1.0.1-1
@@ -988,7 +1003,7 @@ Pruebas: python-aiohttp, python-pytest, python-pytest-asyncio
 Proporciona: python-update_checker
 Estado SST: [ ]
 
-67. read it later
+68. read it later
 Paquete: read-it-later
 Repositorio: extra
 Versión: 0.6.3-2
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-68. sdl mixer
+69. sdl mixer
 Paquete: sdl_mixer
 Repositorio: extra
 Versión: 1.2.12-13
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-69. spytrap adb
+70. spytrap adb
 Paquete: spytrap-adb
 Repositorio: extra
 Versión: 0.3.6-1
@@ -1033,7 +1048,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-70. tesseract data gle
+71. tesseract data gle
 Paquete: tesseract-data-gle
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -1048,7 +1063,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-71. vim spell cy
+72. vim spell cy
 Paquete: vim-spell-cy
 Repositorio: extra
 Versión: 20220628-2
@@ -1063,7 +1078,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-72. vim spell sl
+73. vim spell sl
 Paquete: vim-spell-sl
 Repositorio: extra
 Versión: 20220628-2
@@ -1078,7 +1093,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-73. wine gecko
+74. wine gecko
 Paquete: wine-gecko
 Repositorio: extra
 Versión: 2.47.4-2
@@ -1093,7 +1108,7 @@ Pruebas: —
 Proporciona: wine_gecko
 Estado SST: [ ]
 
-74. xandikos
+75. xandikos
 Paquete: xandikos
 Repositorio: extra
 Versión: 0.4.11-1

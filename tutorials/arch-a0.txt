@@ -166,14 +166,14 @@ Estado SST: [ ]
 12. haskell case insensitive
 Paquete: haskell-case-insensitive
 Repositorio: extra
-Versión: 1.2.1.0-528
+Versión: 1.2.2.0-2
 Arquitectura: x86_64
 Descripción: Case insensitive string comparison
 Upstream: https://hackage.haskell.org/package/case-insensitive
-Licencia: BSD
+Licencia: BSD-3-Clause
 Dependencias: ghc-libs, haskell-hashable
 Opcionales: —
-Compilación: ghc
+Compilación: ghc, haskell-hunit, haskell-tasty, haskell-tasty-hunit
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell crypton asn1 types
 Paquete: haskell-crypton-asn1-types
 Repositorio: extra
-Versión: 0.4.1-33
+Versión: 0.4.1-35
 Arquitectura: x86_64
 Descripción: ASN.1 types
 Upstream: http://github.com/mpilgrem/crypton-asn1
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell getopt generics
 Paquete: haskell-getopt-generics
 Repositorio: extra
-Versión: 0.13.1.0-204
+Versión: 0.13.1.0-206
 Arquitectura: x86_64
 Descripción: Create command line interfaces with ease
 Upstream: https://github.com/soenkehahn/getopt-generics
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell hsyaml aeson
 Paquete: haskell-hsyaml-aeson
 Repositorio: extra
-Versión: 0.2.0.2-152
+Versión: 0.2.0.2-154
 Arquitectura: x86_64
 Descripción: JSON to YAML Adapter
 Upstream: https://github.com/haskell-hvr/hsyaml-aeson
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell streams
 Paquete: haskell-streams
 Repositorio: extra
-Versión: 3.3.3-202
+Versión: 3.3.3-204
 Arquitectura: x86_64
 Descripción: Various Haskell 2010 stream comonads
 Upstream: https://github.com/ekmett/streams
@@ -571,13 +571,13 @@ Estado SST: [ ]
 39. python langgraph checkpoint sqlite
 Paquete: python-langgraph-checkpoint-sqlite
 Repositorio: extra
-Versión: 3.1.3-1
+Versión: 3.2.0-1
 Arquitectura: any
 Descripción: Library with a SQLite implementation of LangGraph checkpoint saver
 Upstream: https://github.com/langchain-ai/langgraph/tree/main/libs/checkpoint-sqlite
 Licencia: MIT
-Dependencias: python, python-aiosqlite, python-langgraph-checkpoint, python-orjson
-Opcionales: python-sqlite-vec: vector search in SQLite stores
+Dependencias: python, python-aiosqlite, python-langgraph-checkpoint, python-meteorjson, python-sqlite-vec
+Opcionales: —
 Compilación: git, python-build, python-hatchling, python-installer, python-wheel
 Pruebas: python-anyio, python-langgraph, python-langgraph-checkpoint-conformance, python-pytest, python-pytest-asyncio, python-pytest-mock, python-pytest-retry
 Proporciona: —

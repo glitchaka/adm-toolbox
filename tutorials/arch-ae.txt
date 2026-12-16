@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell generic lens
 Paquete: haskell-generic-lens
 Repositorio: extra
-Versión: 2.3.0.0-60
+Versión: 2.3.0.0-62
 Arquitectura: x86_64
 Descripción: Generically derive traversals, lenses and prisms
 Upstream: https://github.com/kcsongor/generic-lens
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell gi wireplumber
 Paquete: haskell-gi-wireplumber
 Repositorio: extra
-Versión: 0.5.14.3-5
+Versión: 0.5.14.3-7
 Arquitectura: x86_64
 Descripción: WirePlumber bindings
 Upstream: https://github.com/taffybar/taffybar
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell libbf
 Paquete: haskell-libbf
 Repositorio: extra
-Versión: 0.6.9-5
+Versión: 0.6.9-7
 Arquitectura: x86_64
 Descripción: A binding to the libBF library
 Upstream: https://github.com/GaloisInc/libBF-hs
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell miniutter
 Paquete: haskell-miniutter
 Repositorio: extra
-Versión: 0.5.1.2-218
+Versión: 0.5.1.2-220
 Arquitectura: x86_64
 Descripción: Simple English clause creation from arbitrary words
 Upstream: https://github.com/Mikolaj/miniutter
@@ -598,7 +598,22 @@ Pruebas: python-pytest
 Proporciona: python-crypto
 Estado SST: [ ]
 
-41. python readability lxml
+41. python python sbom backend
+Paquete: python-python-sbom-backend
+Repositorio: extra
+Versión: 0.1.1-1
+Arquitectura: any
+Descripción: Add a PEP 770 software bill of materials (SBOM) to each wheel.
+Upstream: https://python-sbom.readthedocs.io/
+Licencia: MIT
+Dependencias: python
+Opcionales: —
+Compilación: git, python-build, python-installer, python-uv-build
+Pruebas: python-flit-core, python-pytest, python-pytest-mock
+Proporciona: —
+Estado SST: [ ]
+
+42. python readability lxml
 Paquete: python-readability-lxml
 Repositorio: extra
 Versión: 0.9-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python scikit learn
+43. python scikit learn
 Paquete: python-scikit-learn
 Repositorio: extra
 Versión: 1.10.0-1
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python semver
+44. python semver
 Paquete: python-semver
 Repositorio: extra
 Versión: 3.2.1-1
@@ -643,7 +658,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python tomlkit
+45. python tomlkit
 Paquete: python-tomlkit
 Repositorio: extra
 Versión: 0.15.3-1
@@ -658,7 +673,7 @@ Pruebas: python-pytest, python-yaml
 Proporciona: —
 Estado SST: [ ]
 
-45. rhvoice voice natia
+46. rhvoice voice natia
 Paquete: rhvoice-voice-natia
 Repositorio: extra
 Versión: 1.16.5-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. rocm device libs
+47. rocm device libs
 Paquete: rocm-device-libs
 Repositorio: extra
 Versión: 2:10.2-2
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. rocsparse
+48. rocsparse
 Paquete: rocsparse
 Repositorio: extra
 Versión: 10.2-4
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. snappy manifolds
+49. snappy manifolds
 Paquete: snappy-manifolds
 Repositorio: extra
 Versión: 3.3.2-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. tesseract data mri
+50. tesseract data mri
 Paquete: tesseract-data-mri
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-50. tpm2 tss
+51. tpm2 tss
 Paquete: tpm2-tss
 Repositorio: core
 Versión: 4.2.2s-2
@@ -748,10 +763,10 @@ Pruebas: iproute2, swtpm, uthash
 Proporciona: libtss2-esys.so=0-64, libtss2-fapi.so=1-64, libtss2-mu.so=0-64, libtss2-rc.so=0-64, libtss2-sys.so=1-64, libtss2-tcti-null.so=0-64, libtss2-tctildr.so=0-64
 Estado SST: [ ]
 
-51. vlc plugin dca
+52. vlc plugin dca
 Paquete: vlc-plugin-dca
 Repositorio: extra
-Versión: 3.0.24-5
+Versión: 3.0.24-6
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - DTS Coherent Acoustics plugin
 Upstream: https://www.videolan.org/vlc/
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. warehouse
+53. warehouse
 Paquete: warehouse
 Repositorio: extra
 Versión: 2.2.0-2
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. x42 plugins standalone
+54. x42 plugins standalone
 Paquete: x42-plugins-standalone
 Repositorio: extra
 Versión: 20260908-1
@@ -793,7 +808,7 @@ Pruebas: kxstudio-lv2-extensions, lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-54. xf86 input evdev
+55. xf86 input evdev
 Paquete: xf86-input-evdev
 Repositorio: extra
 Versión: 2.11.0-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. zed
+56. zed
 Paquete: zed
 Repositorio: extra
 Versión: 1.32.0-1

@@ -16,15 +16,15 @@ Estado SST: [ ]
 2. arch hs
 Paquete: arch-hs
 Repositorio: extra
-Versión: 0.16.3-6
+Versión: 0.16.4-2
 Arquitectura: x86_64
 Descripción: Distribute hackage packages to archlinux
 Upstream: https://github.com/berberman/arch-hs
 Licencia: MIT
 Dependencias: ghc-libs, pacman, haskell-diff, haskell-aeson, haskell-algebraic-graphs, haskell-arch-web, haskell-conduit, haskell-conduit-extra, haskell-hackage-db, haskell-http-client, haskell-http-client-tls, haskell-http-types, haskell-megaparsec, haskell-microlens, haskell-microlens-th, haskell-neat-interpolation, haskell-optparse-simple, haskell-polysemy, haskell-prettyprinter, haskell-prettyprinter-ansi-terminal, haskell-servant-client, haskell-split, haskell-tar-conduit, haskell-yaml
 Opcionales: —
-Compilación: ghc
-Pruebas: —
+Compilación: ghc, haskell-hspec
+Pruebas: git, mercurial
 Proporciona: —
 Estado SST: [ ]
 
@@ -181,12 +181,12 @@ Estado SST: [ ]
 13. gst plugin msdk
 Paquete: gst-plugin-msdk
 Repositorio: extra
-Versión: 1.28.9-3
+Versión: 1.28.10-2
 Arquitectura: x86_64
 Descripción: Multimedia graph framework - msdk plugin
 Upstream: https://gstreamer.freedesktop.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: gst-plugins-bad-libs=1.28.9-3, gst-plugins-base-libs=1.28.9-3, gstreamer=1.28.9-3, glib2, glibc, libdrm, libgudev, libva, libvpl
+Dependencias: gst-plugins-bad-libs=1.28.10-2, gst-plugins-base-libs=1.28.10-2, gstreamer=1.28.10-2, glib2, glibc, libdrm, libgudev, libva, libvpl
 Opcionales: —
 Compilación: a52dec, aalib, alsa-lib, aom, bash-completion, bluez-libs, bzip2, cairo, cdparanoia, chromaprint, curl, faac, faad2, ffmpeg, flac, fluidsynth, gdk-pixbuf2, git, glib2, glib2-devel, glibc, gobject-introspection, graphene, gsm, gtk3, hicolor-icon-theme, imath, iso-codes, jack2, json-glib, ladspa, lame, lcms2, libass, libavc1394, libavtp, libbs2b, libcaca, libcap, libcdio, libdc1394, libdca, libde265, libdrm, libdv, libdvdnav, libdvdread, libelf, libfdk-aac, libfreeaptx, libgcc, libglvnd, libgme, libgudev, libiec61883, libjpeg-turbo, liblc3, libldac, liblrdf, libltc, libmicrodns, libmodplug, libmpcdec, libmpeg2, libnice, libogg, libopenmpt, libpng, libpulse, libraw1394, librsvg, libshout, libsndfile, libsoup3, libsrtp, libstdc++, libtheora, libunwind, libusb, libva, libvorbis, libvpl, libvpx, libwebp, libx11, libxcb, libxdamage, libxext, libxfixes, libxi, libxkbcommon, libxkbcommon-x11, libxml2, libxrandr, libxtst, libxv, lilv, lv2, mesa, meson, mjpegtools, mpg123, nasm, neon, nettle, onnxruntime, openal, opencore-amr, opencv, openexr, openh264, openjpeg2, openssl, opentimelineio, opus, orc, pango, python, python-cairo, python-commonmark, python-gobject, python-lxml, python-setuptools, python-typing_extensions, qrencode, qt5-base, qt5-declarative, qt5-tools, qt5-wayland, qt5-x11extras, qt6-base, qt6-declarative, qt6-shadertools, qt6-tools, rtmpdump, rust, sbc, sdl2, shaderc, soundtouch, spandsp, speex, srt, svt-av1, systemd-libs, taglib, twolame, v4l-utils, valgrind, vmaf, vulkan-headers, vulkan-icd-loader, vulkan-validation-layers, wavpack, wayland, wayland-protocols, webrtc-audio-processing-1, wildmidi, wpewebkit, x264, x265, zbar, zlib, zvbi, zxing-cpp, svt-hevc
 Pruebas: xorg-server-xvfb
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell data clist
 Paquete: haskell-data-clist
 Repositorio: extra
-Versión: 0.2-242
+Versión: 0.2-244
 Arquitectura: x86_64
 Descripción: Simple functional ring type.
 Upstream: https://github.com/sw17ch/data-clist
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell dense linear algebra
 Paquete: haskell-dense-linear-algebra
 Repositorio: extra
-Versión: 0.1.0.0-539
+Versión: 0.1.0.0-541
 Arquitectura: x86_64
 Descripción: Simple and incomplete pure haskell implementation of linear algebra
 Upstream: https://github.com/bos/statistics
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell mono traversable
 Paquete: haskell-mono-traversable
 Repositorio: extra
-Versión: 1.0.21.0-233
+Versión: 1.0.21.0-235
 Arquitectura: x86_64
 Descripción: Type classes for mapping, folding, and traversing monomorphic containers
 Upstream: https://github.com/snoyberg/mono-traversable
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell text ansi
 Paquete: haskell-text-ansi
 Repositorio: extra
-Versión: 0.3.0.1-141
+Versión: 0.3.0.1-143
 Arquitectura: x86_64
 Descripción: Text styling for ANSI terminals.
 Upstream: https://github.com/awkward-squad/text-ansi
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell text metrics
 Paquete: haskell-text-metrics
 Repositorio: extra
-Versión: 0.3.3-117
+Versión: 0.3.3-119
 Arquitectura: x86_64
 Descripción: Calculate various string metrics efficiently
 Upstream: https://github.com/mrkkrp/text-metrics
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell tls session manager
 Paquete: haskell-tls-session-manager
 Repositorio: extra
-Versión: 0.0.9-7
+Versión: 0.0.9-9
 Arquitectura: x86_64
 Descripción: In-memory TLS session DB and session ticket
 Upstream: https://hackage.haskell.org/package/tls-session-manager

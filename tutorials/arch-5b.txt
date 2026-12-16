@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell clash prelude
 Paquete: haskell-clash-prelude
 Repositorio: extra
-Versión: 1.8.4-1
+Versión: 1.8.4-3
 Arquitectura: x86_64
 Descripción: Clash: a functional hardware description language - Prelude library
 Upstream: https://github.com/clash-lang/clash-prelude
@@ -189,14 +189,14 @@ Licencia: BSD-2-Clause
 Dependencias: ghc-libs, haskell-arrows, haskell-constraints, haskell-data-binary-ieee754, haskell-data-default-class, haskell-extra, haskell-ghc-typelits-extra, haskell-ghc-typelits-knownnat, haskell-ghc-typelits-natnormalise, haskell-half, haskell-hashable, haskell-infinite-list, haskell-lens, haskell-quickcheck, haskell-recursion-schemes, haskell-reflection, haskell-singletons, haskell-string-interpolate, haskell-tagged, haskell-th-abstraction, haskell-th-lift, haskell-th-orphans, haskell-type-errors, haskell-uniplate, haskell-vector
 Opcionales: —
 Compilación: ghc, uusi, haskell-doctest-parallel, haskell-hedgehog, haskell-hint, haskell-quickcheck-classes-base, haskell-tasty, haskell-tasty-hedgehog, haskell-tasty-hunit, haskell-tasty-quickcheck, haskell-tasty-th
-Pruebas: —
+Pruebas: expac
 Proporciona: —
 Estado SST: [ ]
 
 14. haskell crypto token
 Paquete: haskell-crypto-token
 Repositorio: extra
-Versión: 0.1.2-85
+Versión: 0.1.2-87
 Arquitectura: x86_64
 Descripción: Crypto tokens
 Upstream: https://github.com/kazu-yamamoto/crypto-token
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell crypton conduit
 Paquete: haskell-crypton-conduit
 Repositorio: extra
-Versión: 0.2.3-322
+Versión: 0.2.3-324
 Arquitectura: x86_64
 Descripción: crypton conduit
 Upstream: https://github.com/psibi/crypton-conduit
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell genvalidity hspec
 Paquete: haskell-genvalidity-hspec
 Repositorio: extra
-Versión: 1.0.0.4-142
+Versión: 1.0.0.4-144
 Arquitectura: x86_64
 Descripción: Standard spec's for GenValidity instances
 Upstream: https://github.com/NorfairKing/validity
@@ -736,7 +736,7 @@ Estado SST: [ ]
 50. vlc plugin aribb24
 Paquete: vlc-plugin-aribb24
 Repositorio: extra
-Versión: 3.0.24-5
+Versión: 3.0.24-6
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - ARIB STD-B24 plugins
 Upstream: https://www.videolan.org/vlc/
@@ -778,7 +778,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. zsync
+53. xwayland run
+Paquete: xwayland-run
+Repositorio: extra
+Versión: 0.0.6-1
+Arquitectura: any
+Descripción: Small utilities for running Xwayland or Wayland compositors headless
+Upstream: https://gitlab.freedesktop.org/ofourdan/xwayland-run
+Licencia: GPL-2.0-or-later
+Dependencias: python, weston, xorg-xauth, xorg-xwayland
+Opcionales: cage: Alternative wayland compositor, kwin: Alternative wayland compositor, mutter: Alternative wayland compositor
+Compilación: git, meson
+Pruebas: —
+Proporciona: wlheadless-run, xwfb-run
+Estado SST: [ ]
+
+54. zsync
 Paquete: zsync
 Repositorio: extra
 Versión: 0.6.6-2

@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell blaze markup
 Paquete: haskell-blaze-markup
 Repositorio: extra
-Versión: 0.8.3.0-185
+Versión: 0.8.3.0-187
 Arquitectura: x86_64
 Descripción: A blazingly fast markup combinator library for Haskell
 Upstream: https://jaspervdj.be/blaze
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell hadrian
 Paquete: haskell-hadrian
 Repositorio: extra
-Versión: 0.1.0.0+9.6.7-65
+Versión: 0.1.0.0+9.6.7-68
 Arquitectura: x86_64
 Descripción: GHC build system
 Upstream: https://gitlab.haskell.org/ghc/ghc
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell hslua objectorientation
 Paquete: haskell-hslua-objectorientation
 Repositorio: extra
-Versión: 2.5.0-30
+Versión: 2.5.0-32
 Arquitectura: x86_64
 Descripción: Object orientation tools for HsLua
 Upstream: https://hslua.org/
@@ -301,12 +301,12 @@ Estado SST: [ ]
 21. jellyfin ffmpeg
 Paquete: jellyfin-ffmpeg
 Repositorio: extra
-Versión: 1:8.1.3p2-3
+Versión: 1:8.1.3p2-4
 Arquitectura: x86_64
 Descripción: Jellyfin fork of ffmpeg
 Upstream: https://github.com/jellyfin/jellyfin-ffmpeg
 Licencia: GPL-3.0-only
-Dependencias: glibc, alsa-lib, bzip2, fontconfig, fribidi, gmp, gnutls, lame, libass.so=9-64, libbluray.so=4-64, libchromaprint.so=1-64, libdav1d.so=7-64, libdrm, libfreetype.so=6-64, libgcc_s.so=1-64, libopenmpt.so=0-64, libplacebo.so=387-64, libtheora, libva.so=2-64, libva-drm.so=2-64, libvdpau, libvorbisenc.so=2-64, libvorbis.so=0-64, libvpx.so=12-64, libwebp, libx11, libx264.so=165-64, libx265.so=217-64, libxext, libxml2, libzimg.so=2-64, ocl-icd, onevpl, opus, shaderc, sndio, srt, svt-av1, vulkan-icd-loader, xz, zlib, zvbi
+Dependencias: glibc, alsa-lib, bzip2, fontconfig, fribidi, gmp, gnutls, lame, libass.so=9-64, libbluray.so=4-64, libchromaprint.so=1-64, libdav1d.so=7-64, libdrm, libfreetype.so=6-64, libgcc_s.so=1-64, libopenmpt.so=0-64, libplacebo.so=387-64, libtheora, libva.so=2-64, libva-drm.so=2-64, libvdpau, libvorbisenc.so=2-64, libvorbis.so=0-64, libvpx.so=12-64, libwebp, libx11, libx264.so=165-64, libx265.so=224-64, libxext, libxml2, libzimg.so=2-64, ocl-icd, onevpl, opus, shaderc, sndio, srt, svt-av1, vulkan-icd-loader, xz, zlib, zvbi
 Opcionales: intel-media-driver: for Intel VAAPI support (Broadwell and newer), intel-media-sdk: for Intel Quick Sync Video, onevpl-intel-gpu: for Intel Quick Sync Video (Alder Lake and newer), intel-compute-runtime: for Intel OpenCL runtime based tonemapping, libva-intel-driver: for Intel legacy VAAPI support (Comet Lake and older), libva-mesa-driver: for AMD VAAPI support, nvidia-utils: for Nvidia NVDEC/NVENC support, opencl-amd: for AMD OpenCL runtime based Tonemapping, vulkan-radeon: for AMD RADV Vulkan support, vulkan-intel: for Intel ANV Vulkan support
 Compilación: git, nasm, clang, ffnvcodec-headers, amf-headers, opencl-headers, vulkan-headers
 Pruebas: —
@@ -541,7 +541,7 @@ Estado SST: [ ]
 37. python fastmcp
 Paquete: python-fastmcp
 Repositorio: extra
-Versión: 4.2.9-1
+Versión: 4.2.10-1
 Arquitectura: any
 Descripción: The fast, Pythonic way to build MCP servers and clients
 Upstream: https://github.com/PrefectHQ/fastmcp
@@ -781,7 +781,7 @@ Estado SST: [ ]
 53. x265
 Paquete: x265
 Repositorio: extra
-Versión: 4.3-1
+Versión: 4.4-1
 Arquitectura: x86_64
 Descripción: Open Source H265/HEVC video encoder
 Upstream: https://www.x265.org/
@@ -790,5 +790,5 @@ Dependencias: glibc, libgcc, libstdc++
 Opcionales: —
 Compilación: cmake, git, nasm, ninja
 Pruebas: —
-Proporciona: libx265.so=217-64
+Proporciona: libx265.so=224-64
 Estado SST: [ ]

@@ -1,16 +1,16 @@
 1. aspnet targeting pack
 Paquete: aspnet-targeting-pack
 Repositorio: extra
-Versión: 10.0.14.sdk114-2
+Versión: 11.0.1.sdk101-1
 Arquitectura: x86_64
 Descripción: The ASP.NET Core targeting pack
 Upstream: https://dotnet.microsoft.com
 Licencia: MIT
 Dependencias: dotnet-targeting-pack
 Opcionales: bash-completion: Bash completion support
-Compilación: bash, clang20, cmake, dotnet-sdk, dotnet-source-built-artifacts, git, icu, krb5, libgit2, libunwind, libxml2, lldb, llvm20, lttng-ust2.12, nodejs, openssl-3, systemd, zlib
+Compilación: bash, clang20, cmake, dotnet-sdk, dotnet-source-built-artifacts, git, icu, krb5, libgit2, libunwind, libxml2, lldb, llvm20, lttng-ust2.12, ninja, nodejs, openssl-3, systemd, zlib
 Pruebas: —
-Proporciona: aspnet-targeting-pack=10.0, aspnet-targeting-pack-10.0
+Proporciona: aspnet-targeting-pack=11.0, aspnet-targeting-pack-11.0
 Estado SST: [ ]
 
 2. aws cli
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. croc
 Paquete: croc
 Repositorio: extra
-Versión: 1:11.7.2-1
+Versión: 1:11.7.3-1
 Arquitectura: x86_64
 Descripción: Easily and securely send things from one computer to another.
 Upstream: https://github.com/schollz/croc
@@ -106,13 +106,13 @@ Estado SST: [ ]
 8. deepin devicemanager
 Paquete: deepin-devicemanager
 Repositorio: extra
-Versión: 6.0.77-1
+Versión: 6.0.79-1
 Arquitectura: x86_64
 Descripción: Deepin hardware information and device management tool
 Upstream: https://github.com/linuxdeepin/deepin-devicemanager
 Licencia: GPL-3.0-or-later
 Dependencias: bluez-deprecated-tools, bluez-utils, cups, deepin-qt6integration, deepin-service-manager, dmidecode, dtk6core, dtk6gui, dtk6widget, glib2, glibc, hicolor-icon-theme, hwinfo, kmod, libgcc, libstdc++, lshw, net-tools, pciutils, polkit-qt6, qt6-base, qt6-svg, smartmontools, systemd, systemd-libs, upower, usbutils, util-linux, xorg-xrandr
-Opcionales: deepin-printer: open printer settings from printer pages, deepin-shortcut-viewer: display keyboard shortcuts, nvidia-utils: show NVIDIA GPU details
+Opcionales: deepin-printer: open printer settings from printer pages, deepin-shortcut-viewer: display keyboard shortcuts, mesa-utils: detect GPUs missed by hwinfo and lshw, nvidia-utils: show NVIDIA GPU details
 Compilación: git, cmake, ninja, qt6-tools
 Pruebas: —
 Proporciona: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell interpolate
 Paquete: haskell-interpolate
 Repositorio: extra
-Versión: 0.2.1-540
+Versión: 0.2.1-542
 Arquitectura: x86_64
 Descripción: String interpolation done right
 Upstream: https://github.com/sol/interpolate
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell pipes safe
 Paquete: haskell-pipes-safe
 Repositorio: extra
-Versión: 2.3.5-143
+Versión: 2.3.5-145
 Arquitectura: x86_64
 Descripción: Safety for the pipes ecosystem
 Upstream: https://github.com/Gabriella439/Haskell-Pipes-Safe-Library
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell utf8 string
 Paquete: haskell-utf8-string
 Repositorio: extra
-Versión: 1.0.2-393
+Versión: 1.0.2-399
 Arquitectura: x86_64
 Descripción: Support for reading and writing UTF8 Strings
 Upstream: https://hackage.haskell.org/package/utf8-string

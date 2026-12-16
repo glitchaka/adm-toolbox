@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell hinotify
 Paquete: haskell-hinotify
 Repositorio: extra
-Versión: 0.4.2-155
+Versión: 0.4.2-157
 Arquitectura: x86_64
 Descripción: Haskell binding to inotify
 Upstream: https://github.com/kolmodin/hinotify
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell libmpd
 Paquete: haskell-libmpd
 Repositorio: extra
-Versión: 0.10.0.1-171
+Versión: 0.10.0.1-173
 Arquitectura: x86_64
 Descripción: Client library for MPD, the Music Player Daemon
 Upstream: https://hackage.haskell.org/package/libmpd
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell minisat
 Paquete: haskell-minisat
 Repositorio: extra
-Versión: 0.1.4-10
+Versión: 0.1.4-12
 Arquitectura: x86_64
 Descripción: A Haskell bundle of the Minisat SAT solver
 Upstream: https://github.com/jbransen/minisat-bundle
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell tasty kat
 Paquete: haskell-tasty-kat
 Repositorio: extra
-Versión: 0.0.3-347
+Versión: 0.0.3-349
 Arquitectura: x86_64
 Descripción: Known Answer Tests (KAT) framework for tasty
 Upstream: https://github.com/vincenthz/tasty-kat
@@ -436,7 +436,7 @@ Estado SST: [ ]
 30. libvlc
 Paquete: libvlc
 Repositorio: extra
-Versión: 3.0.24-5
+Versión: 3.0.24-6
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - library
 Upstream: https://www.videolan.org/vlc/
@@ -673,7 +673,22 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-46. python mocket
+46. python meteorjson
+Paquete: python-meteorjson
+Repositorio: extra
+Versión: 3.13.0-1
+Arquitectura: x86_64
+Descripción: Fast Python JSON library forked from orjson
+Upstream: https://github.com/trailofbits/meteorjson
+Licencia: MPL-2.0, Apache-2.0 OR MIT
+Dependencias: glibc, libgcc, python
+Opcionales: —
+Compilación: git, maturin, python-installer, rust
+Pruebas: gunicorn, python-dateutil, python-faker, python-flask, python-httpx, python-numpy, python-pandas, python-pendulum, python-psutil, python-pytest, python-pytz
+Proporciona: —
+Estado SST: [ ]
+
+47. python mocket
 Paquete: python-mocket
 Repositorio: extra
 Versión: 3.15.1-1
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. python proxmoxer
+48. python proxmoxer
 Paquete: python-proxmoxer
 Repositorio: extra
 Versión: 2.3.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python pytest fixture classes
+49. python pytest fixture classes
 Paquete: python-pytest-fixture-classes
 Repositorio: extra
 Versión: 2.0.0-1
@@ -718,7 +733,7 @@ Pruebas: python-httpx, python-pytest-asyncio
 Proporciona: —
 Estado SST: [ ]
 
-49. python pytest order
+50. python pytest order
 Paquete: python-pytest-order
 Repositorio: extra
 Versión: 1.5.0-1
@@ -733,7 +748,7 @@ Pruebas: python-pytest-dependency, python-pytest-mock, python-pytest-xdist
 Proporciona: —
 Estado SST: [ ]
 
-50. python rstr
+51. python rstr
 Paquete: python-rstr
 Repositorio: extra
 Versión: 4.0.0-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. python yara
+52. python yara
 Paquete: python-yara
 Repositorio: extra
 Versión: 4.5.8-1
@@ -763,7 +778,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-52. qtpbfimageplugin qt5
+53. qtpbfimageplugin qt5
 Paquete: qtpbfimageplugin-qt5
 Repositorio: extra
 Versión: 5.2-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. rebar3
+54. rebar3
 Paquete: rebar3
 Repositorio: extra
 Versión: 3.27.1-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. shikane
+55. shikane
 Paquete: shikane
 Repositorio: extra
 Versión: 1.1.1-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. solid
+56. solid
 Paquete: solid
 Repositorio: extra
 Versión: 6.33.0-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. sugar runner
+57. sugar runner
 Paquete: sugar-runner
 Repositorio: extra
 Versión: 0.121-3
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. sympow
+58. sympow
 Paquete: sympow
 Repositorio: extra
 Versión: 2.023.7-2
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. ttf material icons
+59. ttf material icons
 Paquete: ttf-material-icons
 Repositorio: extra
 Versión: 2.874-1
@@ -868,10 +883,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. vlc plugin theora
+60. vlc plugin theora
 Paquete: vlc-plugin-theora
 Repositorio: extra
-Versión: 3.0.24-5
+Versión: 3.0.24-6
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - Theora plugins
 Upstream: https://www.videolan.org/vlc/
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. wishbone utils
+61. wishbone utils
 Paquete: wishbone-utils
 Repositorio: extra
 Versión: 0.7.9-1
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. xcb util keysyms
+62. xcb util keysyms
 Paquete: xcb-util-keysyms
 Repositorio: extra
 Versión: 0.4.1-5
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. xorg xman
+63. xorg xman
 Paquete: xorg-xman
 Repositorio: extra
 Versión: 1.2.0-3

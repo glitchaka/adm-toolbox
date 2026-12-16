@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell casa client
 Paquete: haskell-casa-client
 Repositorio: extra
-Versión: 0.0.4-115
+Versión: 0.0.4-119
 Arquitectura: x86_64
 Descripción: Content Addressable Storage Archive client
 Upstream: https://github.com/commercialhaskell/casa
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hspec megaparsec
 Paquete: haskell-hspec-megaparsec
 Repositorio: extra
-Versión: 2.2.1-182
+Versión: 2.2.1-184
 Arquitectura: x86_64
 Descripción: Utility functions for testing Megaparsec parsers with Hspec
 Upstream: https://github.com/goldfirere/hspec-megaparsec
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell lsp
 Paquete: haskell-lsp
 Repositorio: extra
-Versión: 2.3.0.0-1
+Versión: 2.3.0.0-3
 Arquitectura: x86_64
 Descripción: Haskell library for the Microsoft Language Server Protocol
 Upstream: https://github.com/haskell/lsp
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell primitive addr
 Paquete: haskell-primitive-addr
 Repositorio: extra
-Versión: 0.1.0.3-121
+Versión: 0.1.0.3-123
 Arquitectura: x86_64
 Descripción: Addresses to unmanaged memory
 Upstream: https://github.com/byteverse/primitive-addr
@@ -631,13 +631,13 @@ Estado SST: [ ]
 43. python python sbom
 Paquete: python-python-sbom
 Repositorio: extra
-Versión: 0.5.0-1
+Versión: 0.6.0-1
 Arquitectura: any
 Descripción: SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels
 Upstream: https://python-sbom.readthedocs.io/
 Licencia: MIT
 Dependencias: python, python-installer, python-packaging, python-packageurl-python, python-zipremove
-Opcionales: —
+Opcionales: python-hatchling: python-sbom[hatch] backend, python-pdm-backend: python-sbom[pdm-backend] backend, python-setuptools: python-sbom[setuptools] backend, python-jsonschema-rs: sbom validation, python-license-expression: sbom validation, python-spdx-tools: sbom validation
 Compilación: git, python-build, python-hatchling, python-hatch-vcs, python-hatch-fancy-pypi-readme
 Pruebas: —
 Proporciona: —
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. vlc plugin ogg
 Paquete: vlc-plugin-ogg
 Repositorio: extra
-Versión: 3.0.24-5
+Versión: 3.0.24-6
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - OGG plugins
 Upstream: https://www.videolan.org/vlc/
