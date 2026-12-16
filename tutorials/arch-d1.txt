@@ -91,14 +91,14 @@ Estado SST: [ ]
 7. firefox pgo data
 Paquete: firefox-pgo-data
 Repositorio: extra
-Versión: 162.0.1-1
+Versión: 162.0.1-2
 Arquitectura: x86_64
 Descripción: PGO profile used to build Firefox
 Upstream: https://www.firefox.com/
 Licencia: MPL-2.0
 Dependencias: —
 Opcionales: —
-Compilación: alsa-lib, at-spi2-core, bash, cairo, cbindgen, clang, dbus, diffutils, ffmpeg, fontconfig, freetype2, gdk-pixbuf2, glib2, glibc, gtk3, hicolor-icon-theme, imake, jack, libgcc, libpulse, libstdc++, libx11, libxcb, libxcomposite, libxdamage, libxext, libxfixes, libxrandr, libxss, libxt, lld, llvm, mesa, mime-types, nasm, nodejs, nspr, nss, onnxruntime, pango, python, rust, ttf-font, unzip, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi, xorg-server-xvfb, yasm, zip
+Compilación: alsa-lib, at-spi2-core, bash, cairo, cbindgen, clang, dbus, diffutils, ffmpeg, fontconfig, freetype2, gdk-pixbuf2, glib2, glibc, gtk3, hicolor-icon-theme, imake, jack, libgcc, libpulse, libstdc++, libx11, libxcb, libxcomposite, libxdamage, libxext, libxfixes, libxrandr, libxss, libxt, lld, llvm, mesa, mime-types, mutter, nasm, nodejs, nspr, nss, onnxruntime, pango, python, rust, ttf-font, unzip, wasi-compiler-rt, wasi-libc, wasi-libc++, wasi-libc++abi, xwayland-run, yasm, zip
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell gi freetype2
 Paquete: haskell-gi-freetype2
 Repositorio: extra
-Versión: 2.0.5-149
+Versión: 2.0.6-1
 Arquitectura: x86_64
 Descripción: freetype2 bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -766,15 +766,15 @@ Estado SST: [ ]
 52. python qrcode
 Paquete: python-qrcode
 Repositorio: extra
-Versión: 8.2-2
+Versión: 8.3-1
 Arquitectura: any
 Descripción: Python library to generate QR codes
 Upstream: https://github.com/lincolnloop/python-qrcode
 Licencia: BSD-3-Clause
 Dependencias: python
 Opcionales: python-pillow: faster but not python native backend, python-pypng: png support
-Compilación: python-build, python-installer, python-wheel, python-poetry-core
-Pruebas: python-importlib-metadata, python-pillow, python-pypng, python-pytest, python-pytest-mock
+Compilación: git, python-build, python-installer, python-poetry-core
+Pruebas: python-pillow, python-pypng, python-pytest
 Proporciona: —
 Estado SST: [ ]
 

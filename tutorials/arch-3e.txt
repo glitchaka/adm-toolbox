@@ -31,7 +31,7 @@ Estado SST: [ ]
 3. audacity
 Paquete: audacity
 Repositorio: extra
-Versión: 1:3.7.9-1
+Versión: 1:3.7.9-2
 Arquitectura: x86_64
 Descripción: A program that lets you manipulate digital audio waveforms
 Upstream: https://audacityteam.org
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell gi cairo connector
 Paquete: haskell-gi-cairo-connector
 Repositorio: extra
-Versión: 0.1.1-421
+Versión: 0.1.1-422
 Arquitectura: x86_64
 Descripción: GI friendly Binding to the Cairo library.
 Upstream: https://github.com/cohomology/gi-cairo-render
@@ -616,16 +616,16 @@ Estado SST: [ ]
 42. python onnxruntime opt rocm
 Paquete: python-onnxruntime-opt-rocm
 Repositorio: extra
-Versión: 1.29.0-4
+Versión: 1.32.0-1
 Arquitectura: x86_64
 Descripción: Cross-platform, high performance scoring engine for ML models (with ROCm and AVX2 CPU optimizations)
 Upstream: https://github.com/microsoft/onnxruntime
 Licencia: MIT
-Dependencias: cpuinfo, protobuf, glibc, libgcc, libstdc++, rocm-hip-sdk, roctracer, rccl, migraphx, python-numpy, python-psutil, python-py-cpuinfo, python-sympy, python-scipy, python-pillow, python-flatbuffers, python-protobuf, python-packaging
+Dependencias: protobuf, glibc, libgcc, libstdc++, rocm-hip-sdk, roctracer, rccl, migraphx, python-numpy, python-psutil, python-py-cpuinfo, python-sympy, python-scipy, python-pillow, python-flatbuffers, python-protobuf, python-packaging
 Opcionales: —
 Compilación: git, cmake, ninja, boost, pybind11, nlohmann-json, chrono-date, cxxopts, protobuf, microsoft-gsl, eigen, dlpack, safeint, python-setuptools, python-installer, python-wheel, python-build, onednn, cuda, cudnn, cudnn-frontend, nccl, rocm-toolchain, rocm-hip-sdk, hipify-clang, rocm-smi-lib, roctracer, migraphx, python-numpy, python-psutil, python-py-cpuinfo, python-sympy, python-scipy, python-pillow, python-flatbuffers, python-protobuf, python-packaging
 Pruebas: —
-Proporciona: python-onnxruntime=1.29.0
+Proporciona: python-onnxruntime=1.32.0
 Estado SST: [ ]
 
 43. python poetry

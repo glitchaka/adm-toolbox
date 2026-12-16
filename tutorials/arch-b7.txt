@@ -106,12 +106,12 @@ Estado SST: [ ]
 8. certbot dns luadns
 Paquete: certbot-dns-luadns
 Repositorio: extra
-Versión: 5.11.0-1
+Versión: 5.12.0-1
 Arquitectura: any
 Descripción: LuaDNS DNS Authenticator plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-dns-luadns
 Licencia: Apache-2.0
-Dependencias: certbot=5.11.0, python-acme=5.11.0, dns-lexicon
+Dependencias: certbot=5.12.0, python-acme=5.12.0, dns-lexicon
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell hakyll
 Paquete: haskell-hakyll
 Repositorio: extra
-Versión: 4.17.0.0-127
+Versión: 4.17.0.0-129
 Arquitectura: x86_64
 Descripción: A static website compiler library
 Upstream: https://jaspervdj.be/hakyll
@@ -556,16 +556,16 @@ Estado SST: [ ]
 38. onnxruntime opt rocm
 Paquete: onnxruntime-opt-rocm
 Repositorio: extra
-Versión: 1.29.0-4
+Versión: 1.32.0-1
 Arquitectura: x86_64
 Descripción: Cross-platform, high performance scoring engine for ML models (with ROCm and AVX2 CPU optimizations)
 Upstream: https://github.com/microsoft/onnxruntime
 Licencia: MIT
-Dependencias: cpuinfo, protobuf, glibc, libgcc, libstdc++, rocm-hip-sdk, roctracer, rccl, migraphx
+Dependencias: protobuf, glibc, libgcc, libstdc++, rocm-hip-sdk, roctracer, rccl, migraphx
 Opcionales: —
 Compilación: git, cmake, ninja, boost, pybind11, nlohmann-json, chrono-date, cxxopts, protobuf, microsoft-gsl, eigen, dlpack, safeint, python-setuptools, python-installer, python-wheel, python-build, onednn, cuda, cudnn, cudnn-frontend, nccl, rocm-toolchain, rocm-hip-sdk, hipify-clang, rocm-smi-lib, roctracer, migraphx, python-numpy, python-psutil, python-py-cpuinfo, python-sympy, python-scipy, python-pillow, python-flatbuffers, python-protobuf, python-packaging
 Pruebas: —
-Proporciona: onnxruntime=1.29.0
+Proporciona: onnxruntime=1.32.0
 Estado SST: [ ]
 
 39. opensearch
@@ -961,7 +961,7 @@ Estado SST: [ ]
 65. vlc plugin nfs
 Paquete: vlc-plugin-nfs
 Repositorio: extra
-Versión: 3.0.24-6
+Versión: 3.0.24-7
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - NFS plugin
 Upstream: https://www.videolan.org/vlc/

@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. erlang tools
 Paquete: erlang-tools
 Repositorio: extra
-Versión: 29.1.3-1
+Versión: 29.2-2
 Arquitectura: x86_64
 Descripción: A set of programming tools including a coverage analyzer etc
 Upstream: https://erlang.org/
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell cheapskate
 Paquete: haskell-cheapskate
 Repositorio: extra
-Versión: 0.1.1.2-1020
+Versión: 0.1.1.2-1021
 Arquitectura: x86_64
 Descripción: Experimental markdown processor.
 Upstream: https://github.com/jgm/cheapskate
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell wai extra
 Paquete: haskell-wai-extra
 Repositorio: extra
-Versión: 3.1.18-200
+Versión: 3.1.18-201
 Arquitectura: x86_64
 Descripción: Provides some basic WAI handlers and middleware.
 Upstream: https://github.com/yesodweb/wai
@@ -268,7 +268,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. kio extras
+19. js140 pgo data
+Paquete: js140-pgo-data
+Repositorio: extra
+Versión: 140.17.0-3
+Arquitectura: x86_64
+Descripción: PGO profile used to build js140
+Upstream: https://spidermonkey.dev/
+Licencia: MPL-2.0
+Dependencias: —
+Opcionales: —
+Compilación: cbindgen, clang, lld, llvm, python, readline, rust, zip, zlib
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+20. kio extras
 Paquete: kio-extras
 Repositorio: extra
 Versión: 26.12.0-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. kwordquiz
+21. kwordquiz
 Paquete: kwordquiz
 Repositorio: extra
 Versión: 26.12.0-1
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. lib32 opencl mesa
+22. lib32 opencl mesa
 Paquete: lib32-opencl-mesa
 Repositorio: multilib
 Versión: 1:26.3.2-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: lib32-opencl-driver
 Estado SST: [ ]
 
-22. libalkimia
+23. libalkimia
 Paquete: libalkimia
 Repositorio: extra
 Versión: 8.2.1-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. libmicrohttpd
+24. libmicrohttpd
 Paquete: libmicrohttpd
 Repositorio: core
 Versión: 1.0.11-1
@@ -343,7 +358,7 @@ Pruebas: curl
 Proporciona: libmicrohttpd.so=12-64
 Estado SST: [ ]
 
-24. libreoffice still sw tz
+25. libreoffice still sw tz
 Paquete: libreoffice-still-sw-tz
 Repositorio: extra
 Versión: 26.2.7-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libreoffice-sw-TZ, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-25. lua luv
+26. lua luv
 Paquete: lua-luv
 Repositorio: extra
 Versión: 1.53.0.1-1
@@ -373,22 +388,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. mumble
+27. mumble
 Paquete: mumble
 Repositorio: extra
-Versión: 1.5.939-3
+Versión: 1.5.939-4
 Arquitectura: x86_64
 Descripción: An Open Source, low-latency, high quality voice chat software (client)
 Upstream: https://www.mumble.info/
 Licencia: BSD-3-Clause
-Dependencias: abseil-cpp, libgcc, libstdc++, glibc, qt5-base, alsa-lib, libasound.so=2-64, avahi, libdns_sd.so=1-64, hicolor-icon-theme, jack, protobuf, libprotobuf.so=36.2.0-64, libpulse, libsndfile, libsndfile.so=1-64, libspeechd, libx11, libxi, openssl, libcrypto.so=4-64, libssl.so=4-64, opus, libopus.so=0-64, poco, libPocoFoundation.so=124-64, libPocoXML.so=124-64, libPocoZip.so=124-64, qt5-svg, rnnoise, speexdsp, libspeexdsp.so=1-64, xdg-utils
+Dependencias: abseil-cpp, libgcc, libstdc++, glibc, qt5-base, alsa-lib, libasound.so=2-64, avahi, libdns_sd.so=1-64, hicolor-icon-theme, jack, protobuf, libprotobuf.so=37.0.0-64, libpulse, libsndfile, libsndfile.so=1-64, libspeechd, libx11, libxi, openssl, libcrypto.so=4-64, libssl.so=4-64, opus, libopus.so=0-64, poco, libPocoFoundation.so=124-64, libPocoXML.so=124-64, libPocoZip.so=124-64, qt5-svg, rnnoise, speexdsp, libspeexdsp.so=1-64, xdg-utils
 Opcionales: bash: for mumble-overlay, lib32-glibc: for mumble-overlay, espeak-ng: Text-to-speech support, speech-dispatcher: Text-to-speech support
 Compilación: avahi, boost, cmake, openssl, protobuf, python, qt5-tools, alsa-lib, hicolor-icon-theme, jack, lib32-gcc-libs, libpulse, libsndfile, libspeechd, libx11, libxi, mesa, nlohmann-json, opus, poco, qt5-svg, rnnoise, speech-dispatcher, speexdsp, xdg-utils, libcap, systemd, zeroc-ice
 Pruebas: xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-27. nikto
+28. nikto
 Paquete: nikto
 Repositorio: extra
 Versión: 2.6.1-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. nomad driver lxc
+29. nomad driver lxc
 Paquete: nomad-driver-lxc
 Repositorio: extra
 Versión: 0.3.0-4
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. opensearch dashboards notifications plugin
+30. opensearch dashboards notifications plugin
 Paquete: opensearch-dashboards-notifications-plugin
 Repositorio: extra
 Versión: 3.10.0.0-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. ot cryptid vst3
+31. ot cryptid vst3
 Paquete: ot-cryptid-vst3
 Repositorio: extra
 Versión: 1.0.2-2
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. pacutils
+32. pacutils
 Paquete: pacutils
 Repositorio: extra
 Versión: 0.15.0-2
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. pegtl3
+33. pegtl3
 Paquete: pegtl3
 Repositorio: extra
 Versión: 3.2.9-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. perl config simple
+34. perl config simple
 Paquete: perl-config-simple
 Repositorio: extra
 Versión: 4.59-20
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl email sender
+35. perl email sender
 Paquete: perl-email-sender
 Repositorio: extra
 Versión: 2.603-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl throwable
+36. perl throwable
 Paquete: perl-throwable
 Repositorio: extra
 Versión: 1.001-6
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. pmbootstrap
+37. pmbootstrap
 Paquete: pmbootstrap
 Repositorio: extra
 Versión: 3.13.0-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. posix
+38. posix
 Paquete: posix
 Repositorio: extra
 Versión: 2017-6
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. procs
+39. procs
 Paquete: procs
 Repositorio: extra
 Versión: 0.14.12-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. prometheus redis exporter
+40. prometheus redis exporter
 Paquete: prometheus-redis-exporter
 Repositorio: extra
 Versión: 1.100.0-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. pyopencl headers
+41. pyopencl headers
 Paquete: pyopencl-headers
 Repositorio: extra
 Versión: 1:2026.1.4-1
@@ -598,7 +613,7 @@ Pruebas: intel-compute-runtime, opencl-mesa, opencl-nvidia, python-pytest, rocm-
 Proporciona: —
 Estado SST: [ ]
 
-41. python isodate
+42. python isodate
 Paquete: python-isodate
 Repositorio: extra
 Versión: 0.7.2-3
@@ -613,7 +628,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-42. python jsonschema specifications
+43. python jsonschema specifications
 Paquete: python-jsonschema-specifications
 Repositorio: extra
 Versión: 2025.9.1-2
@@ -628,7 +643,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-43. python pygfxd
+44. python pygfxd
 Paquete: python-pygfxd
 Repositorio: extra
 Versión: 1.0.5-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. python pytest lazy fixture
+45. python pytest lazy fixture
 Paquete: python-pytest-lazy-fixture
 Repositorio: extra
 Versión: 0.6.3-10
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. python pytest mypy
+46. python pytest mypy
 Paquete: python-pytest-mypy
 Repositorio: extra
 Versión: 1.1.0-1
@@ -673,7 +688,7 @@ Pruebas: python-pytest-xdist, python-pexpect, python-packaging
 Proporciona: —
 Estado SST: [ ]
 
-46. python rich
+47. python rich
 Paquete: python-rich
 Repositorio: extra
 Versión: 15.0.0-1
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. python sphinx basic ng
+48. python sphinx basic ng
 Paquete: python-sphinx-basic-ng
 Repositorio: extra
 Versión: 1.0.0b2-4
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python tasklib
+49. python tasklib
 Paquete: python-tasklib
 Repositorio: extra
 Versión: 2.5.1-6
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. python torchvision
+50. python torchvision
 Paquete: python-torchvision
 Repositorio: extra
 Versión: 0.29.2-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. python unicode segmentation rs
+51. python unicode segmentation rs
 Paquete: python-unicode-segmentation-rs
 Repositorio: extra
 Versión: 0.3.3-1
@@ -748,7 +763,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-51. qemu user static
+52. qemu user static
 Paquete: qemu-user-static
 Repositorio: extra
 Versión: 11.1.4-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. ruby test declarative
+53. ruby test declarative
 Paquete: ruby-test_declarative
 Repositorio: extra
 Versión: 0.0.6-6
@@ -778,7 +793,7 @@ Pruebas: ruby-rake, ruby-bundler, ruby-minitest
 Proporciona: —
 Estado SST: [ ]
 
-53. sonic visualiser
+54. sonic visualiser
 Paquete: sonic-visualiser
 Repositorio: extra
 Versión: 5.2.2-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: vamp-host
 Estado SST: [ ]
 
-54. spandsp
+55. spandsp
 Paquete: spandsp
 Repositorio: extra
 Versión: 3.1.2-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: libspandsp.so=4-64
 Estado SST: [ ]
 
-55. systemc
+56. systemc
 Paquete: systemc
 Repositorio: extra
 Versión: 3.0.3-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. tela circle icon theme orange
+57. tela circle icon theme orange
 Paquete: tela-circle-icon-theme-orange
 Repositorio: extra
 Versión: 2026_07_07-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: tela-circle-icon-theme
 Estado SST: [ ]
 
-57. tesseract data aze cyrl
+58. tesseract data aze cyrl
 Paquete: tesseract-data-aze_cyrl
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-58. tesseract data heb
+59. tesseract data heb
 Paquete: tesseract-data-heb
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-59. tesseract data tel
+60. tesseract data tel
 Paquete: tesseract-data-tel
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -883,10 +898,10 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-60. uasm
+61. uasm
 Paquete: uasm
 Repositorio: extra
-Versión: 2.57-3
+Versión: 2.62-1
 Arquitectura: x86_64
 Descripción: A MASM-compatible assembler
 Upstream: http://www.terraspace.co.uk/uasm.html
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. vim spell br
+62. vim spell br
 Paquete: vim-spell-br
 Repositorio: extra
 Versión: 20220628-2
@@ -913,10 +928,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. vlc gui ncurses
+63. vlc gui ncurses
 Paquete: vlc-gui-ncurses
 Repositorio: extra
-Versión: 3.0.24-6
+Versión: 3.0.24-7
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - Ncurses TUI
 Upstream: https://www.videolan.org/vlc/
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. wireplumber system services
+64. wireplumber system services
 Paquete: wireplumber-system-services
 Repositorio: extra
 Versión: 0.5.21-1

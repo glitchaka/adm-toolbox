@@ -148,10 +148,25 @@ Pruebas: —
 Proporciona: firefox-i18n=162.0.1-1
 Estado SST: [ ]
 
-11. haskell hls graph
+11. haskell gi gdkx113
+Paquete: haskell-gi-gdkx113
+Repositorio: extra
+Versión: 3.0.18-1
+Arquitectura: x86_64
+Descripción: GdkX11 bindings (GTK3)
+Upstream: https://github.com/haskell-gi/haskell-gi
+Licencia: LGPL-2.1-only
+Dependencias: ghc-libs, haskell-gi-cairo, haskell-gi-gdk3, haskell-gi-gio, haskell-gi-gobject, haskell-gi-xlib, haskell-gi, haskell-gi-base, haskell-gi-overloading, gtk3
+Opcionales: —
+Compilación: ghc, gobject-introspection
+Pruebas: —
+Proporciona: haskell-gi-gdk3x11
+Estado SST: [ ]
+
+12. haskell hls graph
 Paquete: haskell-hls-graph
 Repositorio: extra
-Versión: 2.5.0.0-5
+Versión: 2.5.0.0-6
 Arquitectura: x86_64
 Descripción: Haskell Language Server internal graph API
 Upstream: https://github.com/haskell/haskell-language-server#readme
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. haskell typst
+13. haskell typst
 Paquete: haskell-typst
 Repositorio: extra
 Versión: 0.12.2-2
@@ -178,10 +193,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. haskell yesod core
+14. haskell yesod core
 Paquete: haskell-yesod-core
 Repositorio: extra
-Versión: 1.7.0.0-27
+Versión: 1.7.0.0-28
 Arquitectura: x86_64
 Descripción: Creation of type-safe, RESTful web applications.
 Upstream: http://www.yesodweb.com/
@@ -193,10 +208,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. hoogle
+15. hoogle
 Paquete: hoogle
 Repositorio: extra
-Versión: 5.0.18.4-435
+Versión: 5.0.18.4-436
 Arquitectura: x86_64
 Descripción: Haskell API Search
 Upstream: https://www.haskell.org/hoogle/
@@ -208,10 +223,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. idris
+16. idris
 Paquete: idris
 Repositorio: extra
-Versión: 1.3.4-647
+Versión: 1.3.4-648
 Arquitectura: x86_64
 Descripción: Functional Programming Language with Dependent Types
 Upstream: https://www.idris-lang.org/
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. intel media driver
+17. intel media driver
 Paquete: intel-media-driver
 Repositorio: extra
 Versión: 26.3.5-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. ipython
+18. ipython
 Paquete: ipython
 Repositorio: extra
 Versión: 9.19.1-1
@@ -253,7 +268,7 @@ Pruebas: jupyter-nbformat, python-curio, python-ipykernel, python-matplotlib, py
 Proporciona: —
 Estado SST: [ ]
 
-18. kdoctools
+19. kdoctools
 Paquete: kdoctools
 Repositorio: extra
 Versión: 6.33.0-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. kirigami app components
+20. kirigami app components
 Paquete: kirigami-app-components
 Repositorio: extra
 Versión: 1.1.1-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. libc
+21. libc
 Paquete: libc++
 Repositorio: extra
 Versión: 23.1.7-1
@@ -298,7 +313,7 @@ Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]
 
-21. libgoa
+22. libgoa
 Paquete: libgoa
 Repositorio: extra
 Versión: 3.58.1-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: libgoa-1.0.so=0-64
 Estado SST: [ ]
 
-22. liblangtag
+23. liblangtag
 Paquete: liblangtag
 Repositorio: extra
 Versión: 0.6.8-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. lockfile progs
+24. lockfile progs
 Paquete: lockfile-progs
 Repositorio: extra
 Versión: 0.2.0-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. log4cxx
+25. log4cxx
 Paquete: log4cxx
 Repositorio: extra
 Versión: 1.8.0-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. lua54 penlight
+26. lua54 penlight
 Paquete: lua54-penlight
 Repositorio: extra
 Versión: 1.15.0-3
@@ -373,7 +388,7 @@ Pruebas: busted, lua51-busted, lua51-filesystem, lua52-busted, lua52-filesystem,
 Proporciona: —
 Estado SST: [ ]
 
-26. mate applet dock
+27. mate applet dock
 Paquete: mate-applet-dock
 Repositorio: extra
 Versión: 21.10.0-7
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. namazu
+28. namazu
 Paquete: namazu
 Repositorio: extra
 Versión: 2.0.21-7
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. openjdk src
+29. openjdk src
 Paquete: openjdk-src
 Repositorio: extra
 Versión: 27.0.1.1.u4-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: openjdk27-src=27.0.1.1.u4-1
 Estado SST: [ ]
 
-29. openttd
+30. openttd
 Paquete: openttd
 Repositorio: extra
 Versión: 15.3-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. perl mail sendmail
+31. perl mail sendmail
 Paquete: perl-mail-sendmail
 Repositorio: extra
 Versión: 0.83-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. pifpaf
+32. pifpaf
 Paquete: pifpaf
 Repositorio: extra
 Versión: 3.4.0-2
@@ -463,7 +478,7 @@ Pruebas: consul, httpbin, memcached, postgresql, python-requests, python-testtoo
 Proporciona: python-pifpaf=3.4.0
 Estado SST: [ ]
 
-32. protege
+33. protege
 Paquete: protege
 Repositorio: extra
 Versión: 5.6.9-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. python aiogram
+34. python aiogram
 Paquete: python-aiogram
 Repositorio: extra
 Versión: 3.34.0-1
@@ -493,7 +508,7 @@ Pruebas: pifpaf, python-aiohttp-socks, python-aresponses, python-babel, python-c
 Proporciona: —
 Estado SST: [ ]
 
-34. python booleanoperations
+35. python booleanoperations
 Paquete: python-booleanoperations
 Repositorio: extra
 Versión: 0.10.0-2
@@ -508,7 +523,7 @@ Pruebas: python-defcon, python-fontpens, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-35. python gersemi
+36. python gersemi
 Paquete: python-gersemi
 Repositorio: extra
 Versión: 0.30.0-1
@@ -523,7 +538,7 @@ Pruebas: git, python-pytest, python-pytest-xdist, python-pydantic, python-lark-p
 Proporciona: —
 Estado SST: [ ]
 
-36. python j2cli
+37. python j2cli
 Paquete: python-j2cli
 Repositorio: extra
 Versión: 0.3.12b-13
@@ -538,7 +553,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-37. python jsonmerge
+38. python jsonmerge
 Paquete: python-jsonmerge
 Repositorio: extra
 Versión: 1.9.2-4
@@ -553,7 +568,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-38. python opentelemetry instrumentation jinja2
+39. python opentelemetry instrumentation jinja2
 Paquete: python-opentelemetry-instrumentation-jinja2
 Repositorio: extra
 Versión: 0.67b1-1
@@ -568,7 +583,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-39. python opentelemetry instrumentation pymongo
+40. python opentelemetry instrumentation pymongo
 Paquete: python-opentelemetry-instrumentation-pymongo
 Repositorio: extra
 Versión: 0.67b1-1
@@ -583,7 +598,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-40. python pbkdf2
+41. python pbkdf2
 Paquete: python-pbkdf2
 Repositorio: extra
 Versión: 1.3-15
@@ -598,22 +613,22 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-41. python protobuf
+42. python protobuf
 Paquete: python-protobuf
 Repositorio: extra
-Versión: 36.2-1
+Versión: 37.0-1
 Arquitectura: x86_64
 Descripción: Python 3 bindings for Google Protocol Buffers
 Upstream: https://developers.google.com/protocol-buffers/
 Licencia: BSD-3-Clause
-Dependencias: protobuf=36.2, python
+Dependencias: protobuf=37.0, python
 Opcionales: —
 Compilación: bazelisk, cmake, git, gtest, python-build, python-installer, python-setuptools, python-wheel, ruby, ruby-erb, ruby-ffi-compiler, ruby-rake, ruby-rake-compiler
 Pruebas: python-pytest, python-numpy
 Proporciona: —
 Estado SST: [ ]
 
-42. python unicorn
+43. python unicorn
 Paquete: python-unicorn
 Repositorio: extra
 Versión: 2.1.4-2
@@ -628,7 +643,7 @@ Pruebas: cmocka, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-43. rocm toolchain
+44. rocm toolchain
 Paquete: rocm-toolchain
 Repositorio: extra
 Versión: 0.7.0-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. ruby jekyll seo tag
+45. ruby jekyll seo tag
 Paquete: ruby-jekyll-seo-tag
 Repositorio: extra
 Versión: 2.9.1-1
@@ -658,7 +673,7 @@ Pruebas: ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-45. ruby net dns
+46. ruby net dns
 Paquete: ruby-net-dns
 Repositorio: extra
 Versión: 0.20.0-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. ruby netrc
+47. ruby netrc
 Paquete: ruby-netrc
 Repositorio: extra
 Versión: 0.11.0-6
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. surge xt
+48. surge xt
 Paquete: surge-xt
 Repositorio: extra
 Versión: 1.3.4-7
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. systemd libs
+49. systemd libs
 Paquete: systemd-libs
 Repositorio: core
 Versión: 262.2-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: libsystemd, libsystemd.so=0-64, libudev.so=1-64
 Estado SST: [ ]
 
-49. tere
+50. tere
 Paquete: tere
 Repositorio: extra
 Versión: 1.6.0-2
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. tesseract data yid
+51. tesseract data yid
 Paquete: tesseract-data-yid
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-51. tree sitter lua
+52. tree sitter lua
 Paquete: tree-sitter-lua
 Repositorio: extra
 Versión: 0.5.0-3
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: libtree-sitter-lua.so=15.0-64
 Estado SST: [ ]
 
-52. uptimed
+53. uptimed
 Paquete: uptimed
 Repositorio: extra
 Versión: 0.4.7-2
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. usage
+54. usage
 Paquete: usage
 Repositorio: extra
 Versión: 7.3.0-1
@@ -793,7 +808,7 @@ Pruebas: mise, nodejs
 Proporciona: —
 Estado SST: [ ]
 
-54. usbctl
+55. usbctl
 Paquete: usbctl
 Repositorio: extra
 Versión: 1.2-3
@@ -808,7 +823,7 @@ Pruebas: shellcheck
 Proporciona: —
 Estado SST: [ ]
 
-55. usbip
+56. usbip
 Paquete: usbip
 Repositorio: extra
 Versión: 7.3.9-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. volume key
+57. volume key
 Paquete: volume_key
 Repositorio: extra
 Versión: 0.3.12-12
@@ -838,10 +853,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. vue language server
+58. vue language server
 Paquete: vue-language-server
 Repositorio: extra
-Versión: 3.4.1-1
+Versión: 3.4.2-1
 Arquitectura: any
 Descripción: Language server for Vue
 Upstream: https://github.com/vuejs/language-tools/tree/master/packages/language-server
@@ -853,7 +868,7 @@ Pruebas: npm
 Proporciona: vue-typescript-plugin
 Estado SST: [ ]
 
-58. xorg xcalc
+59. xorg xcalc
 Paquete: xorg-xcalc
 Repositorio: extra
 Versión: 1.1.3-2

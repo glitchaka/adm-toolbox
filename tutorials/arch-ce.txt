@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell hls hlint plugin
 Paquete: haskell-hls-hlint-plugin
 Repositorio: extra
-Versión: 2.5.0.0-5
+Versión: 2.5.0.0-6
 Arquitectura: x86_64
 Descripción: Hlint integration plugin with Haskell Language Server
 Upstream: https://hackage.haskell.org/package/hls-hlint-plugin
@@ -496,16 +496,16 @@ Estado SST: [ ]
 34. onnxruntime opt cuda
 Paquete: onnxruntime-opt-cuda
 Repositorio: extra
-Versión: 1.29.0-4
+Versión: 1.32.0-1
 Arquitectura: x86_64
 Descripción: Cross-platform, high performance scoring engine for ML models (with CUDA and AVX2 CPU optimizations)
 Upstream: https://github.com/microsoft/onnxruntime
 Licencia: MIT
-Dependencias: cpuinfo, protobuf, glibc, libgcc, libstdc++, cuda, cudnn, cudnn-frontend, nccl, onednn
+Dependencias: protobuf, glibc, libgcc, libstdc++, cuda, cudnn, cudnn-frontend, nccl, onednn
 Opcionales: —
 Compilación: git, cmake, ninja, boost, pybind11, nlohmann-json, chrono-date, cxxopts, protobuf, microsoft-gsl, eigen, dlpack, safeint, python-setuptools, python-installer, python-wheel, python-build, onednn, cuda, cudnn, cudnn-frontend, nccl, rocm-toolchain, rocm-hip-sdk, hipify-clang, rocm-smi-lib, roctracer, migraphx, python-numpy, python-psutil, python-py-cpuinfo, python-sympy, python-scipy, python-pillow, python-flatbuffers, python-protobuf, python-packaging
 Pruebas: —
-Proporciona: onnxruntime=1.29.0
+Proporciona: onnxruntime=1.32.0
 Estado SST: [ ]
 
 35. openimagedenoise
