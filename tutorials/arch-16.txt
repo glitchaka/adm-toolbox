@@ -61,14 +61,14 @@ Estado SST: [ ]
 5. compiler rt
 Paquete: compiler-rt
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: Compiler runtime libraries for clang
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: glibc, libgcc, libstdc++
 Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]
@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. firefox developer edition i18n de
 Paquete: firefox-developer-edition-i18n-de
 Repositorio: extra
-Versión: 163.0b4-1
+Versión: 163.0b5-1
 Arquitectura: any
 Descripción: German language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b4
+Dependencias: firefox-developer-edition>=163.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell hashable
 Paquete: haskell-hashable
 Repositorio: extra
-Versión: 1.4.7.0-187
+Versión: 1.4.7.0-189
 Arquitectura: x86_64
 Descripción: A class for types that can be converted to a hash value
 Upstream: https://github.com/haskell-unordered-containers/hashable
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell tz
 Paquete: haskell-tz
 Repositorio: extra
-Versión: 0.1.3.6-278
+Versión: 0.1.3.6-279
 Arquitectura: x86_64
 Descripción: Efficient time zone handling
 Upstream: https://github.com/ysangkok/haskell-tz
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell with utf8
 Paquete: haskell-with-utf8
 Repositorio: extra
-Versión: 1.1.0.0-203
+Versión: 1.1.0.0-205
 Arquitectura: x86_64
 Descripción: Get your IO right on the first try
 Upstream: https://github.com/serokell/haskell-with-utf8#readme
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. linux rt lts headers
 Paquete: linux-rt-lts-headers
 Repositorio: extra
-Versión: 6.18.68.rt10.arch1-1
+Versión: 6.18.68.rt10.arch1-2
 Arquitectura: x86_64
 Descripción: Headers and scripts for building modules for the Linux RT LTS kernel
 Upstream: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt-lts

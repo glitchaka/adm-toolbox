@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell bin
 Paquete: haskell-bin
 Repositorio: extra
-Versión: 0.1.4.1-54
+Versión: 0.1.4.1-55
 Arquitectura: x86_64
 Descripción: Bin: binary natural numbers.
 Upstream: https://github.com/phadej/vec
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell input parsers
 Paquete: haskell-input-parsers
 Repositorio: extra
-Versión: 0.3.0.2-234
+Versión: 0.3.0.2-235
 Arquitectura: x86_64
 Descripción: Extension of the parsers library with more capability and efficiency
 Upstream: https://github.com/blamario/input-parsers
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell persistent mysql
 Paquete: haskell-persistent-mysql
 Repositorio: extra
-Versión: 2.13.1.5-238
+Versión: 2.13.1.5-240
 Arquitectura: x86_64
 Descripción: Backend for the persistent library using MySQL database server.
 Upstream: http://www.yesodweb.com/book/persistent
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell sockaddr
 Paquete: haskell-sockaddr
 Repositorio: extra
-Versión: 0.1.0-10
+Versión: 0.1.0-12
 Arquitectura: x86_64
 Descripción: Printing SockAddr
 Upstream: https://github.com/kazu-yamamoto/sockaddr
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell test framework
 Paquete: haskell-test-framework
 Repositorio: extra
-Versión: 0.8.2.3-276
+Versión: 0.8.2.3-279
 Arquitectura: x86_64
 Descripción: Framework for running and organising tests, with HUnit and QuickCheck support
 Upstream: https://github.com/haskell/test-framework
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell testcontainers postgresql
 Paquete: haskell-testcontainers-postgresql
 Repositorio: extra
-Versión: 0.2.0.1-2
+Versión: 0.2.0.1-5
 Arquitectura: x86_64
 Descripción: Testcontainers integration for PostgreSQL
 Upstream: https://github.com/nikita-volkov/testcontainers-postgresql
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell texmath
 Paquete: haskell-texmath
 Repositorio: extra
-Versión: 0.13.3.3-6
+Versión: 0.13.3.3-7
 Arquitectura: x86_64
 Descripción: Conversion between math formats.
 Upstream: https://github.com/jgm/texmath
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell text rope
 Paquete: haskell-text-rope
 Repositorio: extra
-Versión: 0.3-174
+Versión: 0.3-175
 Arquitectura: x86_64
 Descripción: Text lines and ropes
 Upstream: https://github.com/Bodigrim/text-rope
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell time compat
 Paquete: haskell-time-compat
 Repositorio: extra
-Versión: 1.9.9-189
+Versión: 1.9.9-192
 Arquitectura: x86_64
 Descripción: Compatibility package for time
 Upstream: https://github.com/phadej/time-compat
@@ -586,14 +586,14 @@ Estado SST: [ ]
 40. lldb
 Paquete: lldb
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: Next generation, high-performance debugger
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: llvm-libs, clang-libs, zlib, xz, libedit, ncurses, libxml2, libgcc, libstdc++, python
 Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]

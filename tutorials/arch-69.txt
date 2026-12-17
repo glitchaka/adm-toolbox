@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell configurator pg
 Paquete: haskell-configurator-pg
 Repositorio: extra
-Versión: 0.2.11-79
+Versión: 0.2.11-80
 Arquitectura: x86_64
 Descripción: Reduced parser for configurator-ng config files
 Upstream: https://github.com/robx/configurator-pg
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. intel oneapi tcm
 Paquete: intel-oneapi-tcm
 Repositorio: extra
-Versión: 1.6.0_178-1
+Versión: 1.7.0_142-1
 Arquitectura: x86_64
 Descripción: Thread Composability Manager
 Upstream: https://www.intel.com/content/www/us/en/developer/tools/oneapi/overview.html
@@ -511,7 +511,7 @@ Estado SST: [ ]
 35. misfortune
 Paquete: misfortune
 Repositorio: extra
-Versión: 0.1.2.1-238
+Versión: 0.1.2.1-239
 Arquitectura: x86_64
 Descripción: fortune-mod clone
 Upstream: https://github.com/ncfavier/misfortune
@@ -841,15 +841,15 @@ Estado SST: [ ]
 57. rust musl
 Paquete: rust-musl
 Repositorio: extra
-Versión: 1:1.100.1-1
+Versión: 1:1.100.1-2
 Arquitectura: x86_64
 Descripción: Musl target for Rust
 Upstream: https://www.rust-lang.org/
 Licencia: Apache-2.0 OR MIT
 Dependencias: rust
 Opcionales: —
-Compilación: clang=23.1.5, llvm=23.1.5, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64
-Pruebas: gdb, procps-ng
+Compilación: clang=23.1.7, llvm=23.1.7, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64, rust-pgo-data
+Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 

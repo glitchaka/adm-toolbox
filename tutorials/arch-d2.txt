@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell persistent test
 Paquete: haskell-persistent-test
 Repositorio: extra
-Versión: 2.13.1.3-343
+Versión: 2.13.1.3-345
 Arquitectura: x86_64
 Descripción: Tests for Persistent
 Upstream: https://github.com/yesodweb/persistent
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell s cargot
 Paquete: haskell-s-cargot
 Repositorio: extra
-Versión: 0.1.6.0-174
+Versión: 0.1.6.0-175
 Arquitectura: x86_64
 Descripción: A flexible, extensible s-expression library.
 Upstream: https://github.com/aisamanra/s-cargot
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell sqlite simple
 Paquete: haskell-sqlite-simple
 Repositorio: extra
-Versión: 0.4.19.0-186
+Versión: 0.4.19.0-187
 Arquitectura: x86_64
 Descripción: Mid-Level SQLite client library
 Upstream: https://github.com/nurpax/sqlite-simple
@@ -436,14 +436,14 @@ Estado SST: [ ]
 30. offload
 Paquete: offload
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: LLVM OpenMP Target Offloading Runtime Library
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: llvm-libs, libelf, libffi, glibc, libstdc++, libgcc, openmp>=23.1.7
 Opcionales: cuda: offloading to NVIDIA GPUs, hsa-rocr: offloading to AMD GPUs
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]
@@ -526,7 +526,7 @@ Estado SST: [ ]
 36. php legacy odbc
 Paquete: php-legacy-odbc
 Repositorio: extra
-Versión: 8.3.37-1
+Versión: 8.3.38-1
 Arquitectura: x86_64
 Descripción: ODBC modules for PHP
 Upstream: https://www.php.net/
@@ -751,7 +751,7 @@ Estado SST: [ ]
 51. wireshark cli
 Paquete: wireshark-cli
 Repositorio: extra
-Versión: 5.0.0-1
+Versión: 5.0.1-1
 Arquitectura: x86_64
 Descripción: Network traffic and protocol analyzer/sniffer - CLI tools and data files
 Upstream: https://www.wireshark.org/
@@ -766,14 +766,14 @@ Estado SST: [ ]
 52. xaos
 Paquete: xaos
 Repositorio: extra
-Versión: 4.3.5-1
+Versión: 4.3.8-1
 Arquitectura: x86_64
 Descripción: Interactive fractal zoomer
 Upstream: https://xaos-project.github.io/
 Licencia: GPL-2.0-only
 Dependencias: qt6-base
 Opcionales: —
-Compilación: gendesk, git, qt6-tools
+Compilación: git, qt6-tools
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

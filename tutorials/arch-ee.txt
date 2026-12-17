@@ -136,12 +136,12 @@ Estado SST: [ ]
 10. firefox developer edition i18n ca
 Paquete: firefox-developer-edition-i18n-ca
 Repositorio: extra
-Versión: 163.0b4-1
+Versión: 163.0b5-1
 Arquitectura: any
 Descripción: Catalan language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b4
+Dependencias: firefox-developer-edition>=163.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. firefox developer edition i18n fi
 Paquete: firefox-developer-edition-i18n-fi
 Repositorio: extra
-Versión: 163.0b4-1
+Versión: 163.0b5-1
 Arquitectura: any
 Descripción: Finnish language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b4
+Dependencias: firefox-developer-edition>=163.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. firefox developer edition i18n nl
 Paquete: firefox-developer-edition-i18n-nl
 Repositorio: extra
-Versión: 163.0b4-1
+Versión: 163.0b5-1
 Arquitectura: any
 Descripción: Dutch language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b4
+Dependencias: firefox-developer-edition>=163.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell monad par
 Paquete: haskell-monad-par
 Repositorio: extra
-Versión: 0.3.6-196
+Versión: 0.3.6-197
 Arquitectura: x86_64
 Descripción: A library for parallel programming based on a monad
 Upstream: https://github.com/simonmar/monad-par
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell retry
 Paquete: haskell-retry
 Repositorio: extra
-Versión: 0.9.3.1-225
+Versión: 0.9.3.1-226
 Arquitectura: x86_64
 Descripción: Retry combinators for monadic actions that may fail
 Upstream: https://github.com/Soostone/retry
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell shakespeare
 Paquete: haskell-shakespeare
 Repositorio: extra
-Versión: 2.2.0-46
+Versión: 2.2.0-47
 Arquitectura: x86_64
 Descripción: A toolkit for making compile-time interpolated templates
 Upstream: https://www.yesodweb.com/book/shakespearean-templates
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell twain
 Paquete: haskell-twain
 Repositorio: extra
-Versión: 2.2.0.1-5
+Versión: 2.2.0.1-7
 Arquitectura: x86_64
 Descripción: Tiny web application framework for WAI
 Upstream: https://github.com/alexmingoia/twain
@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. linux zen
 Paquete: linux-zen
 Repositorio: extra
-Versión: 7.3.8.zen1-1
+Versión: 7.3.9.zen1-1
 Arquitectura: x86_64
 Descripción: The Linux ZEN kernel and modules
 Upstream: https://github.com/zen-kernel/zen-kernel
@@ -676,14 +676,14 @@ Estado SST: [ ]
 46. polly
 Paquete: polly
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: High-level loop and data-locality optimizer and optimization infrastructure for LLVM
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: llvm-libs, libstdc++, glibc
 Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]

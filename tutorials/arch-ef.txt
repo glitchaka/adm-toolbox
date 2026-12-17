@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. dhall yaml
 Paquete: dhall-yaml
 Repositorio: extra
-Versión: 1.2.12-300
+Versión: 1.2.12-303
 Arquitectura: x86_64
 Descripción: Convert between Dhall and YAML
 Upstream: https://github.com/dhall-lang/dhall-haskell/tree/master/dhall-yaml
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell cryptonite
 Paquete: haskell-cryptonite
 Repositorio: extra
-Versión: 0.30-247
+Versión: 0.30-248
 Arquitectura: x86_64
 Descripción: Cryptography Primitives sink
 Upstream: https://github.com/vincenthz/cryptonite
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell doctest
 Paquete: haskell-doctest
 Repositorio: extra
-Versión: 0.22.10-21
+Versión: 0.22.10-23
 Arquitectura: x86_64
 Descripción: Test interactive Haskell examples
 Upstream: https://github.com/sol/doctest
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell hackage security
 Paquete: haskell-hackage-security
 Repositorio: extra
-Versión: 0.6.4.0-22
+Versión: 0.6.4.0-24
 Arquitectura: x86_64
 Descripción: Hackage security library
 Upstream: https://github.com/well-typed/hackage-security
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell hspec meta
 Paquete: haskell-hspec-meta
 Repositorio: extra
-Versión: 2.11.10-51
+Versión: 2.11.10-54
 Arquitectura: x86_64
 Descripción: A version of Hspec which is used to test Hspec itself
 Upstream: http://hspec.github.io/
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. haskell wai websockets
 Paquete: haskell-wai-websockets
 Repositorio: extra
-Versión: 3.0.1.2-683
+Versión: 3.0.1.2-685
 Arquitectura: x86_64
 Descripción: Provide a bridge between WAI and the websockets package.
 Upstream: https://github.com/yesodweb/wai
@@ -541,14 +541,14 @@ Estado SST: [ ]
 37. llvm
 Paquete: llvm
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: Compiler infrastructure
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: llvm-libs, llvm-lit, curl, perl, libstdc++, glibc, libgcc
 Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]
@@ -976,7 +976,7 @@ Estado SST: [ ]
 66. vulkan tools
 Paquete: vulkan-tools
 Repositorio: extra
-Versión: 1.4.363.0-1
+Versión: 1.4.370.0-1
 Arquitectura: x86_64
 Descripción: Vulkan tools and utilities
 Upstream: https://www.vulkan.org/

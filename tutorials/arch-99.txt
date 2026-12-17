@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n da
 Paquete: firefox-developer-edition-i18n-da
 Repositorio: extra
-Versión: 163.0b4-1
+Versión: 163.0b5-1
 Arquitectura: any
 Descripción: Danish language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b4
+Dependencias: firefox-developer-edition>=163.0b5
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell hls explicit record fields plugin
 Paquete: haskell-hls-explicit-record-fields-plugin
 Repositorio: extra
-Versión: 2.5.0.0-6
+Versión: 2.5.0.0-8
 Arquitectura: x86_64
 Descripción: Explicit record fields plugin for Haskell Language Server
 Upstream: https://github.com/haskell/haskell-language-server
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell hookup
 Paquete: haskell-hookup
 Repositorio: extra
-Versión: 0.8-197
+Versión: 0.8-199
 Arquitectura: x86_64
 Descripción: Abstraction over creating network connections with SOCKS5 and TLS
 Upstream: https://github.com/glguy/irc-core
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell iospec
 Paquete: haskell-iospec
 Repositorio: extra
-Versión: 0.3.1.2-196
+Versión: 0.3.1.2-197
 Arquitectura: x86_64
 Descripción: A pure specification of the IO monad.
 Upstream: https://github.com/lambdabot/IOSpec
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell src exts simple
 Paquete: haskell-src-exts-simple
 Repositorio: extra
-Versión: 1.23.1.0-159
+Versión: 1.23.1.0-160
 Arquitectura: x86_64
 Descripción: A simplified view on the haskell-src-exts AST
 Upstream: https://github.com/int-e/haskell-src-exts-simple
@@ -721,15 +721,15 @@ Estado SST: [ ]
 49. rust src
 Paquete: rust-src
 Repositorio: extra
-Versión: 1:1.100.1-1
+Versión: 1:1.100.1-2
 Arquitectura: x86_64
 Descripción: Source code for the Rust standard library
 Upstream: https://www.rust-lang.org/
 Licencia: Apache-2.0 OR MIT
 Dependencias: rust
 Opcionales: —
-Compilación: clang=23.1.5, llvm=23.1.5, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64
-Pruebas: gdb, procps-ng
+Compilación: clang=23.1.7, llvm=23.1.7, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64, rust-pgo-data
+Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 

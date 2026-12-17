@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell binary parser
 Paquete: haskell-binary-parser
 Repositorio: extra
-Versión: 0.5.7.7-144
+Versión: 0.5.7.7-145
 Arquitectura: x86_64
 Descripción: An efficient but limited parser API specialised to bytestrings
 Upstream: https://github.com/nikita-volkov/binary-parser
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell hyphenation
 Paquete: haskell-hyphenation
 Repositorio: extra
-Versión: 0.8.3-179
+Versión: 0.8.3-180
 Arquitectura: x86_64
 Descripción: Configurable Knuth-Liang hyphenation
 Upstream: https://github.com/ekmett/hyphenation
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell vcr
 Paquete: haskell-vcr
 Repositorio: extra
-Versión: 0.1.0-56
+Versión: 0.1.0-58
 Arquitectura: x86_64
 Descripción: Record and replay HTTP interactions
 Upstream: https://github.com/assertible/vcr#readme
@@ -511,7 +511,7 @@ Estado SST: [ ]
 35. prusa slicer
 Paquete: prusa-slicer
 Repositorio: extra
-Versión: 2.9.8-2
+Versión: 2.9.8-3
 Arquitectura: x86_64
 Descripción: G-code generator for 3D printers (Prusa fork of Slic3r)
 Upstream: https://github.com/prusa3d/PrusaSlicer
@@ -706,14 +706,14 @@ Estado SST: [ ]
 48. wasi libc abi
 Paquete: wasi-libc++abi
 Repositorio: extra
-Versión: 23.1.7-1
+Versión: 23.1.7-2
 Arquitectura: x86_64
 Descripción: Low level support for the LLVM C++ standard library (WASI)
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
 Dependencias: wasi-libc, wasi-compiler-rt
 Opcionales: —
-Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs
+Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
 Proporciona: —
 Estado SST: [ ]

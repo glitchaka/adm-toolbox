@@ -76,7 +76,7 @@ Estado SST: [ ]
 6. haskell commonmark
 Paquete: haskell-commonmark
 Repositorio: extra
-Versión: 0.3.2-5
+Versión: 0.3.2-6
 Arquitectura: x86_64
 Descripción: Pure Haskell commonmark parser
 Upstream: https://github.com/jgm/commonmark-hs
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. haskell dbus hslogger
 Paquete: haskell-dbus-hslogger
 Repositorio: extra
-Versión: 0.1.1.1-57
+Versión: 0.1.1.1-60
 Arquitectura: x86_64
 Descripción: Expose a dbus server to control hslogger
 Upstream: https://github.com/taffybar/dbus-hslogger
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. haskell dbus menu
 Paquete: haskell-dbus-menu
 Repositorio: extra
-Versión: 0.1.4.1-19
+Versión: 0.1.4.1-22
 Arquitectura: x86_64
 Descripción: A Haskell implementation of the DBusMenu protocol
 Upstream: https://github.com/taffybar/dbus-menu#readme
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell linear
 Paquete: haskell-linear
 Repositorio: extra
-Versión: 1.23.3-80
+Versión: 1.23.3-81
 Arquitectura: x86_64
 Descripción: Linear Algebra
 Upstream: https://github.com/ekmett/linear/
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. intel oneapi tbb
 Paquete: intel-oneapi-tbb
 Repositorio: extra
-Versión: 2023.2.0_492-1
+Versión: 2023.3.0_376-1
 Arquitectura: x86_64
 Descripción: Intel oneAPI Threading Building Blocks
 Upstream: https://software.intel.com/content/www/us/en/develop/tools/oneapi.html
@@ -436,7 +436,7 @@ Estado SST: [ ]
 30. python tqdm
 Paquete: python-tqdm
 Repositorio: extra
-Versión: 4.70.1-1
+Versión: 4.70.2-1
 Arquitectura: any
 Descripción: Fast, Extensible Progress Meter
 Upstream: https://github.com/tqdm/tqdm
@@ -556,15 +556,15 @@ Estado SST: [ ]
 38. rust aarch64 gnu
 Paquete: rust-aarch64-gnu
 Repositorio: extra
-Versión: 1:1.100.1-1
+Versión: 1:1.100.1-2
 Arquitectura: x86_64
 Descripción: AArch64 GNU target for Rust
 Upstream: https://www.rust-lang.org/
 Licencia: Apache-2.0 OR MIT
 Dependencias: aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, rust
 Opcionales: —
-Compilación: clang=23.1.5, llvm=23.1.5, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64
-Pruebas: gdb, procps-ng
+Compilación: clang=23.1.7, llvm=23.1.7, cmake, libffi, musl, ninja, perl, python, rust, wasi-libc, wasm-component-ld, aarch64-linux-gnu-gcc, aarch64-linux-gnu-glibc, lib32-gcc-libs, lib32-glibc, musl-aarch64, rust-pgo-data
+Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
@@ -721,7 +721,7 @@ Estado SST: [ ]
 49. vulkan headers
 Paquete: vulkan-headers
 Repositorio: extra
-Versión: 1:1.4.363.0-1
+Versión: 1:1.4.370.0-1
 Arquitectura: any
 Descripción: Vulkan header files and API registry
 Upstream: https://www.vulkan.org/
@@ -730,7 +730,7 @@ Dependencias: —
 Opcionales: python: Registry tools
 Compilación: cmake, git, ninja, python
 Pruebas: —
-Proporciona: vulkan-hpp=1.4.363.0
+Proporciona: vulkan-hpp=1.4.370.0
 Estado SST: [ ]
 
 50. woff2 cascadia code
