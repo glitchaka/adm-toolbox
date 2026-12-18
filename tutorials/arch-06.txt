@@ -556,14 +556,14 @@ Estado SST: [ ]
 38. python cupy rocm gfx9
 Paquete: python-cupy-rocm-gfx9
 Repositorio: extra
-Versión: 14.2.0-3
+Versión: 14.3.0-1
 Arquitectura: x86_64
 Descripción: NumPy/SciPy-compatible array library for GPU-accelerated computing with Python (ROCm gfx9 targets)
 Upstream: https://github.com/cupy/cupy
 Licencia: MIT
 Dependencias: glibc, libgcc, libstdc++, hip-runtime-amd, hipblas, hipfft, hiprand, hipsparse, rccl, rocblas, rocsolver, roctracer, python, python-fastrlock, python-numpy
 Opcionales: python-scipy: for copying sparse matrices from GPU to CPU, python-optuna: for using using Automatic Kernel Parameters Optimizations (cupyx.optimizing)
-Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
+Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, python-nvmath, python-cuda-bindings, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
 Pruebas: —
 Proporciona: python-cupy
 Estado SST: [ ]
@@ -646,7 +646,7 @@ Estado SST: [ ]
 44. python opentelemetry instrumentation pymysql
 Paquete: python-opentelemetry-instrumentation-pymysql
 Repositorio: extra
-Versión: 0.67b1-1
+Versión: 0.67b2-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for PyMySQL
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib

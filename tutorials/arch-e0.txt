@@ -616,14 +616,14 @@ Estado SST: [ ]
 42. python cupy rocm gfx12
 Paquete: python-cupy-rocm-gfx12
 Repositorio: extra
-Versión: 14.2.0-3
+Versión: 14.3.0-1
 Arquitectura: x86_64
 Descripción: NumPy/SciPy-compatible array library for GPU-accelerated computing with Python (ROCm gfx12 targets)
 Upstream: https://github.com/cupy/cupy
 Licencia: MIT
 Dependencias: glibc, libgcc, libstdc++, hip-runtime-amd, hipblas, hipfft, hiprand, hipsparse, rccl, rocblas, rocsolver, roctracer, python, python-fastrlock, python-numpy
 Opcionales: python-scipy: for copying sparse matrices from GPU to CPU, python-optuna: for using using Automatic Kernel Parameters Optimizations (cupyx.optimizing)
-Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
+Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, python-nvmath, python-cuda-bindings, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
 Pruebas: —
 Proporciona: python-cupy
 Estado SST: [ ]
@@ -1006,16 +1006,16 @@ Estado SST: [ ]
 68. xorg server
 Paquete: xorg-server
 Repositorio: extra
-Versión: 21.1.26-1
+Versión: 26.1.0-4
 Arquitectura: x86_64
 Descripción: Xorg X server
 Upstream: https://xorg.freedesktop.org
 Licencia: LicenseRef-Adobe-Display-PostScript, BSD-3-Clause, LicenseRef-DEC-3-Clause, HPND, LicenseRef-HPND-sell-MIT-disclaimer-xserver, HPND-sell-variant, ICU, ISC, MIT, MIT-open-group, NTP, SGI-B-2.0, SMLNJ, X11, X11-distribute-modifications-variant
-Dependencias: libepoxy, libxfont2, pixman, xorg-server-common, libunwind, dbus, libgl, xf86-input-libinput, nettle, libxdmcp, sh, glibc, libxau, systemd-libs, libtirpc, libpciaccess, libdrm, libxshmfence, libxcvt
+Dependencias: libepoxy, libxfont2, pixman, xorg-server-common, libunwind, dbus, libgl, nettle, libxdmcp, sh, glibc, libxau, systemd-libs, libtirpc, libpciaccess, libdrm, libxshmfence, libxcvt, xf86-input-libinput
 Opcionales: —
 Compilación: xorgproto, pixman, libx11, mesa, mesa-libgl, xtrans, libxkbfile, libxfont2, libpciaccess, libxv, libxcvt, libxmu, libxrender, libxi, libxaw, libxtst, libxres, xorg-xkbcomp, xorg-util-macros, xorg-font-util, libepoxy, xcb-util, xcb-util-image, xcb-util-renderutil, xcb-util-wm, xcb-util-keysyms, libxshmfence, libunwind, systemd, meson, git
 Pruebas: —
-Proporciona: X-ABI-VIDEODRV_VERSION=25.2, X-ABI-XINPUT_VERSION=24.4, X-ABI-EXTENSION_VERSION=10.0, x-server
+Proporciona: X-ABI-VIDEODRV_VERSION=28.0, X-ABI-XINPUT_VERSION=26.0, X-ABI-EXTENSION_VERSION=11.0, x-server
 Estado SST: [ ]
 
 69. xtensor

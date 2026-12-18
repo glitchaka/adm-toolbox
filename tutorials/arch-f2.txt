@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. deepin daemon
 Paquete: deepin-daemon
 Repositorio: extra
-Versión: 6.3.0-1
+Versión: 6.3.1-1
 Arquitectura: x86_64
 Descripción: Daemon handling the DDE session settings
 Upstream: https://github.com/linuxdeepin/dde-daemon
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. python opentelemetry instrumentation click
 Paquete: python-opentelemetry-instrumentation-click
 Repositorio: extra
-Versión: 0.67b1-1
+Versión: 0.67b2-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for Click
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -631,13 +631,13 @@ Estado SST: [ ]
 43. qtcreator
 Paquete: qtcreator
 Repositorio: extra
-Versión: 21.0.0-1
+Versión: 21.0.1-1
 Arquitectura: x86_64
 Descripción: Lightweight, cross-platform integrated development environment
 Upstream: https://www.qt.io
 Licencia: GPL-3.0-only
-Dependencias: clang, clazy, glib2, glibc, libarchive, libelf, libgcc, libstdc++, litehtml, llvm-libs, python, qt6-base, qt6-charts, qt6-declarative, qt6-quick3d, qt6-quicktimeline, qt6-tools, qt6-serialport, qt6-svg, qt6-webengine, sh, yaml-cpp, zstd
-Opcionales: qt6-doc: integrated Qt documentation, qt6-examples: welcome page examples, gdb: debugger, cmake: cmake project support, x11-ssh-askpass: ssh support, git: git support, mercurial: mercurial support, breezy: bazaar support, valgrind: analyze support, perf: performer analyzer, mlocate: locator filter
+Dependencias: clang, clazy, glib2, glibc, libarchive, libelf, libgcc, libstdc++, litehtml, llvm-libs, python, qt6-base, qt6-canvaspainter, qt6-charts, qt6-declarative, qt6-httpserver, qt6-quick3d, qt6-quicktimeline, qt6-tools, qt6-serialport, qt6-svg, qt6-tasktree, qt6-webengine, sh, yaml-cpp
+Opcionales: breezy: bazaar support, cmake: cmake project support, gdb: debugger, git: git support, mercurial: mercurial support, mlocate: locator filter, perf: performer analyzer, qt6-doc: integrated Qt documentation, qt6-examples: welcome page examples, valgrind: analyze support, x11-ssh-askpass: ssh support
 Compilación: cmake, git, go, llvm
 Pruebas: —
 Proporciona: —
@@ -766,12 +766,12 @@ Estado SST: [ ]
 52. xchm
 Paquete: xchm
 Repositorio: extra
-Versión: 1.40-2
+Versión: 1.50-1
 Arquitectura: x86_64
 Descripción: Viewer for CHM files (GUI front-end to chmlib)
 Upstream: https://github.com/rzvncj/xCHM
 Licencia: GPL-2.0-or-later
-Dependencias: chmlib, glibc, hicolor-icon-theme, libgcc, libstdc++, wxwidgets-common, wxwidgets-gtk3
+Dependencias: glibc, hicolor-icon-theme, libgcc, libmspack, libstdc++, wxwidgets-common, wxwidgets-gtk3
 Opcionales: —
 Compilación: git
 Pruebas: —

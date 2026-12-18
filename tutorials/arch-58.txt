@@ -31,12 +31,12 @@ Estado SST: [ ]
 3. deepin control center
 Paquete: deepin-control-center
 Repositorio: extra
-Versión: 6.3.0-1
+Versión: 6.3.1-1
 Arquitectura: x86_64
 Descripción: Control panel of Deepin Desktop Environment
 Upstream: https://github.com/linuxdeepin/dde-control-center
 Licencia: GPL-3.0-or-later, LGPL-3.0-or-later, MIT
-Dependencias: dtk6core, dtk6declarative, dtk6gui, dtk6widget, qt6-base, qt6-declarative, qt6-multimedia, qt6-svg, qt6-wayland, deepin-account-faces, deepin-api, libpwquality, deepin-daemon, deepin-services, deepin-shell, startdde, deepin-pw-check, deepin-network-core, deepin-desktop-theme, ffmpegthumbnailer, icu, libxcursor, polkit-qt6, xorg-xrandr
+Dependencias: dtk6core, dtk6declarative, dtk6gui, dtk6widget, qt6-base, qt6-declarative, qt6-multimedia, qt6-svg, qt6-wayland, deepin-account-faces, deepin-api, libpwquality, deepin-daemon, deepin-services, deepin-shell, startdde, deepin-pw-check, deepin-network-core, deepin-desktop-theme, ffmpegthumbnailer, icu, libxcrypt, libxcursor, polkit-qt6, xorg-xrandr
 Opcionales: —
 Compilación: git, cmake, gmock, gtest, ninja, qt6-tools, deepin-gettext-tools, deepin-tray-loader, doxygen, libsystemd, extra-cmake-modules, treeland-protocols, wlr-protocols
 Pruebas: —
@@ -526,14 +526,14 @@ Estado SST: [ ]
 36. python cupy
 Paquete: python-cupy
 Repositorio: extra
-Versión: 14.2.0-3
+Versión: 14.3.0-1
 Arquitectura: x86_64
 Descripción: NumPy/SciPy-compatible array library for GPU-accelerated computing with Python (CUDA version)
 Upstream: https://github.com/cupy/cupy
 Licencia: MIT
-Dependencias: cuda, glibc, libgcc, libstdc++, python, python-fastrlock, python-numpy, python-cuda-pathfinder
+Dependencias: cuda, python-nvmath, python-cuda-bindings, glibc, libgcc, libstdc++, python, python-fastrlock, python-numpy, python-cuda-pathfinder
 Opcionales: python-scipy: for copying sparse matrices from GPU to CPU, python-optuna: for using using Automatic Kernel Parameters Optimizations (cupyx.optimizing), cutensor: for acceleratedd tensor operations, nccl: for collective multi-GPU computations
-Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
+Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, python-nvmath, python-cuda-bindings, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

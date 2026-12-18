@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. glirc
 Paquete: glirc
 Repositorio: extra
-Versión: 2.41-134
+Versión: 2.41-136
 Arquitectura: x86_64
 Descripción: Console IRC client
 Upstream: https://github.com/glguy/irc-core
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell git lfs
 Paquete: haskell-git-lfs
 Repositorio: extra
-Versión: 1.2.5-185
+Versión: 1.2.5-186
 Arquitectura: x86_64
 Descripción: An implementation of the git-lfs protocol
 Upstream: https://hackage.haskell.org/package/git-lfs
@@ -436,15 +436,15 @@ Estado SST: [ ]
 30. perl archive zip
 Paquete: perl-archive-zip
 Repositorio: extra
-Versión: 1.68-12
+Versión: 1.69-1
 Arquitectura: any
 Descripción: Provide a perl interface to ZIP archive files
 Upstream: https://search.cpan.org/dist/Archive-Zip/
-Licencia: GPL, PerlArtistic
+Licencia: Artistic-1.0-Perl, GPL-1.0-or-later
 Dependencias: perl
 Opcionales: —
-Compilación: —
-Pruebas: perl-test-mockmodule
+Compilación: git
+Pruebas: perl-io-string, unzip
 Proporciona: —
 Estado SST: [ ]
 

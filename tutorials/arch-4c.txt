@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. inputplumber
 Paquete: inputplumber
 Repositorio: extra
-Versión: 0.86.0-1
+Versión: 0.86.1-1
 Arquitectura: x86_64
 Descripción: Open source input router and remapper daemon for Linux
 Upstream: https://github.com/ShadowBlip/InputPlumber
@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. python opentelemetry instrumentation aiohttp client
 Paquete: python-opentelemetry-instrumentation-aiohttp-client
 Repositorio: extra
-Versión: 0.67b1-1
+Versión: 0.67b2-1
 Arquitectura: any
 Descripción: OpenTelemetry instrumentation for aiohttp clients
 Upstream: https://github.com/open-telemetry/opentelemetry-python-contrib
@@ -841,12 +841,12 @@ Estado SST: [ ]
 57. wasmtime
 Paquete: wasmtime
 Repositorio: extra
-Versión: 51.0.1-1
+Versión: 51.0.2-1
 Arquitectura: x86_64
 Descripción: Standalone JIT-style runtime for WebAssembly, using Cranelift
 Upstream: https://github.com/bytecodealliance/wasmtime
 Licencia: Apache-2.0
-Dependencias: glibc, libgcc
+Dependencias: glibc, libgcc, zstd
 Opcionales: —
 Compilación: cargo, cmake, git
 Pruebas: —

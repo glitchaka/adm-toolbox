@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. clang
 Paquete: clang
 Repositorio: extra
-Versión: 23.1.7-2
+Versión: 23.1.7-3
 Arquitectura: x86_64
 Descripción: C language family frontend for LLVM
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: clang-libs=23.1.7-2, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
+Dependencias: clang-libs=23.1.7-3, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
 Opcionales: openmp: OpenMP support in clang with -fopenmp, python: for scan-view and git-clang-format
 Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs

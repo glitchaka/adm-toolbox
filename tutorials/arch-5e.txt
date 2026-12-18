@@ -526,14 +526,14 @@ Estado SST: [ ]
 36. python cupy rocm gfx10
 Paquete: python-cupy-rocm-gfx10
 Repositorio: extra
-Versión: 14.2.0-3
+Versión: 14.3.0-1
 Arquitectura: x86_64
 Descripción: NumPy/SciPy-compatible array library for GPU-accelerated computing with Python (ROCm gfx10 targets)
 Upstream: https://github.com/cupy/cupy
 Licencia: MIT
 Dependencias: glibc, libgcc, libstdc++, hip-runtime-amd, hipblas, hipfft, hiprand, hipsparse, rccl, rocblas, rocsolver, roctracer, python, python-fastrlock, python-numpy
 Opcionales: python-scipy: for copying sparse matrices from GPU to CPU, python-optuna: for using using Automatic Kernel Parameters Optimizations (cupyx.optimizing)
-Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
+Compilación: git, cython, python-build, python-installer, python-wheel, python-setuptools, python-fastrlock, python-numpy, cuda, python-nvmath, python-cuda-bindings, cutensor, nccl, python-cuda-pathfinder, hip-runtime-amd, hipblas, hipcub, hipfft, hiprand, hipsparse, rccl, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, roctracer, rocm-toolchain
 Pruebas: —
 Proporciona: python-cupy
 Estado SST: [ ]
@@ -736,14 +736,14 @@ Estado SST: [ ]
 50. xf86 video sisusb
 Paquete: xf86-video-sisusb
 Repositorio: extra
-Versión: 0.9.7-6
+Versión: 0.9.7-7
 Arquitectura: x86_64
 Descripción: X.org SiS USB video driver
 Upstream: https://xorg.freedesktop.org/
 Licencia: BSD-3-Clause
 Dependencias: glibc
 Opcionales: —
-Compilación: xorg-server-devel, X-ABI-VIDEODRV_VERSION=25.2
+Compilación: xorg-server-devel, X-ABI-VIDEODRV_VERSION=28.0
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
