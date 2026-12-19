@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n ne np
 Paquete: firefox-developer-edition-i18n-ne-np
 Repositorio: extra
-Versión: 163.0b5-1
+Versión: 163.0b6-1
 Arquitectura: any
 Descripción: Nepali language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b5
+Dependencias: firefox-developer-edition>=163.0b6
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -586,14 +586,14 @@ Estado SST: [ ]
 40. python starlette
 Paquete: python-starlette
 Repositorio: extra
-Versión: 1.10.0-1
+Versión: 1.11.0-1
 Arquitectura: any
 Descripción: The little ASGI framework that shines
 Upstream: https://github.com/encode/starlette
 Licencia: BSD-3-Clause
 Dependencias: python, python-anyio
 Opcionales: python-itsdangerous: for session middleware support, python-jinja: for jinja templates, python-python-multipart: for form parsing, python-pyyaml: for schema generator, python-httpx2: for test client
-Compilación: python-build, python-installer, python-hatchling, python-wheel
+Compilación: python-build, python-hatchling, python-installer, python-uv-dynamic-versioning, python-wheel
 Pruebas: python-aiosqlite, python-blockbuster, python-httpx, python-opentelemetry-test-utils, python-pytest, python-trio, python-itsdangerous, python-jinja, python-python-multipart, python-pyyaml, python-httpx2, python-sqlalchemy
 Proporciona: —
 Estado SST: [ ]

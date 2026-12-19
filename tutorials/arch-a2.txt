@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. firefox developer edition i18n hr
 Paquete: firefox-developer-edition-i18n-hr
 Repositorio: extra
-Versión: 163.0b5-1
+Versión: 163.0b6-1
 Arquitectura: any
 Descripción: Croatian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b5
+Dependencias: firefox-developer-edition>=163.0b6
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -136,12 +136,12 @@ Estado SST: [ ]
 10. firefox developer edition i18n mr
 Paquete: firefox-developer-edition-i18n-mr
 Repositorio: extra
-Versión: 163.0b5-1
+Versión: 163.0b6-1
 Arquitectura: any
 Descripción: Marathi language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b5
+Dependencias: firefox-developer-edition>=163.0b6
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell language server
 Paquete: haskell-language-server
 Repositorio: extra
-Versión: 2.5.0.0-12
+Versión: 2.5.0.0-13
 Arquitectura: x86_64
 Descripción: LSP server for GHC
 Upstream: https://github.com/haskell/haskell-language-server#readme
@@ -1096,14 +1096,14 @@ Estado SST: [ ]
 74. zsh
 Paquete: zsh
 Repositorio: extra
-Versión: 5.9.2-1
+Versión: 5.9.3-1
 Arquitectura: x86_64
 Descripción: A very advanced and programmable command interpreter (shell) for UNIX
 Upstream: https://www.zsh.org/
 Licencia: custom
 Dependencias: pcre2, libcap, gdbm
 Opcionales: grml-zsh-config: grml's zsh setup, zsh-autosuggestions: Fish-like autosuggestions for zsh, zsh-completions: Additional completion definitions for Zsh, zsh-doc: Info, HTML and PDF format of the ZSH documentation, zsh-history-substring-search: ZSH port of Fish history search (up arrow), zsh-lovers: A collection of tips, tricks and examples for the Z shell., zsh-syntax-highlighting: Fish shell like syntax highlighting for Zsh, zshdb: A debugger for zsh scripts
-Compilación: pcre2, libcap, gdbm, yodl
+Compilación: gdbm, git, libcap, pcre2, texlive-plaingeneric, yodl
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

@@ -76,14 +76,14 @@ Estado SST: [ ]
 6. cockpit
 Paquete: cockpit
 Repositorio: extra
-Versión: 374-1
+Versión: 375-1
 Arquitectura: x86_64
 Descripción: A systemd web based user interface for Linux servers
 Upstream: https://cockpit-project.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: krb5, libssh, json-glib, glib-networking, libpwquality, systemd, openssl, kexec-tools, python, gobject-introspection-runtime
+Dependencias: krb5, json-glib, glib-networking, libpwquality, systemd, openssl, kexec-tools, python, gobject-introspection-runtime
 Opcionales: cockpit-storaged: manage storage, cockpit-packagekit: manage packaged, cockpit-podman: user interface for managing podman containers, cockpit-machines: user interface for managing virtual machines, pcp: reading performance metrics, polkit: elevate privileges, sudo: elevate privileges, networkmanager: manage network connections, sssd: authentication, sscg: generate self-signed certificate, dmidecode: access hardware information
-Compilación: krb5, libssh, json-glib, glib-networking, glib2-devel, systemd, asciidoc, git, intltool, gtk-doc, gobject-introspection, networkmanager, xmlto, npm, pcp, python-installer, python-wheel, python-build, python-pip
+Compilación: krb5, json-glib, glib-networking, glib2-devel, systemd, asciidoctor, intltool, gtk-doc, gobject-introspection, networkmanager, pcp, python-installer, python-wheel, python-build, python-pip, nodejs, esbuild
 Pruebas: —
 Proporciona: cockpit-pcp
 Estado SST: [ ]
@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. firefox developer edition i18n sl
 Paquete: firefox-developer-edition-i18n-sl
 Repositorio: extra
-Versión: 163.0b5-1
+Versión: 163.0b6-1
 Arquitectura: any
 Descripción: Slovenian language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b5
+Dependencias: firefox-developer-edition>=163.0b6
 Opcionales: —
 Compilación: —
 Pruebas: —
