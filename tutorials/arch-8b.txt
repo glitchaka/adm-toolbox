@@ -106,12 +106,12 @@ Estado SST: [ ]
 8. drm info
 Paquete: drm-info
 Repositorio: extra
-Versión: 2.11.0-1
+Versión: 2.11.0-2
 Arquitectura: x86_64
 Descripción: Small utility to dump info about DRM devices
 Upstream: https://gitlab.freedesktop.org/emersion/drm_info
 Licencia: MIT
-Dependencias: glibc, json-c, libjson-c.so=5-64, libdisplay-info, libdisplay-info.so=3-64, libdrm, pciutils
+Dependencias: glibc, json-c, libjson-c.so=5-64, libdisplay-info, libdisplay-info.so=4-64, libdrm, pciutils
 Opcionales: —
 Compilación: meson, scdoc
 Pruebas: —
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell test framework smallcheck
 Paquete: haskell-test-framework-smallcheck
 Repositorio: extra
-Versión: 0.2-433
+Versión: 0.2-434
 Arquitectura: x86_64
 Descripción: SmallCheck support for the test-framework package
 Upstream: https://github.com/feuerbach/smallcheck
@@ -733,7 +733,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. routino
+50. rocm
+Paquete: rocm
+Repositorio: extra
+Versión: 10.2-3
+Arquitectura: any
+Descripción: Radeon Open Compute (ROCm) software stack meta package
+Upstream: https://rocm.docs.amd.com/en/latest/
+Licencia: LicenseRef-None
+Dependencias: rocm-core, rocminfo, rocm-cmake, rocm-llvm, rocm-hip-sdk, rocm-opencl-sdk, rocm-openmp-sdk, rocm-developer-tools, rocm-ml-sdk, migraphx, mivisionx, rpp
+Opcionales: —
+Compilación: —
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+51. routino
 Paquete: routino
 Repositorio: extra
 Versión: 3.4.4-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. ruby builder
+52. ruby builder
 Paquete: ruby-builder
 Repositorio: extra
 Versión: 3.3.0-1
@@ -763,7 +778,7 @@ Pruebas: ruby-minitest
 Proporciona: —
 Estado SST: [ ]
 
-52. ruby sus fixtures async
+53. ruby sus fixtures async
 Paquete: ruby-sus-fixtures-async
 Repositorio: extra
 Versión: 0.2.0-3
@@ -778,7 +793,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bundler, ruby-covered, ruby-decode
 Proporciona: —
 Estado SST: [ ]
 
-53. teamtype
+54. teamtype
 Paquete: teamtype
 Repositorio: extra
 Versión: 0.9.3-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: ethersync
 Estado SST: [ ]
 
-54. tesseract data swa
+55. tesseract data swa
 Paquete: tesseract-data-swa
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-55. typstyle
+56. typstyle
 Paquete: typstyle
 Repositorio: extra
 Versión: 0.15.4-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. zimg
+57. zimg
 Paquete: zimg
 Repositorio: extra
 Versión: 3.0.6-2

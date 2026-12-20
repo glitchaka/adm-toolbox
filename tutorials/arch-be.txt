@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell commonmark pandoc
 Paquete: haskell-commonmark-pandoc
 Repositorio: extra
-Versión: 0.3.0.2-35
+Versión: 0.3.0.2-36
 Arquitectura: x86_64
 Descripción: Bridge between commonmark and pandoc AST
 Upstream: https://github.com/jgm/commonmark-hs
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell hie bios
 Paquete: haskell-hie-bios
 Repositorio: extra
-Versión: 0.12.1-5
+Versión: 0.12.1-7
 Arquitectura: x86_64
 Descripción: Set up a GHC API session
 Upstream: https://github.com/mpickering/hie-bios
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell mwc random
 Paquete: haskell-mwc-random
 Repositorio: extra
-Versión: 0.15.3.0-68
+Versión: 0.15.3.0-69
 Arquitectura: x86_64
 Descripción: Fast, high quality pseudo random number generation
 Upstream: https://github.com/haskell/mwc-random
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell recursion schemes
 Paquete: haskell-recursion-schemes
 Repositorio: extra
-Versión: 5.2.3-219
+Versión: 5.2.3-220
 Arquitectura: x86_64
 Descripción: Representing common recursion patterns as higher-order functions
 Upstream: https://github.com/ekmett/recursion-schemes
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell skylighting format latex
 Paquete: haskell-skylighting-format-latex
 Repositorio: extra
-Versión: 0.1-400
+Versión: 0.1-402
 Arquitectura: x86_64
 Descripción: LaTeX formatter for skylighting syntax highlighting library
 Upstream: https://github.com/jgm/skylighting
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell store core
 Paquete: haskell-store-core
 Repositorio: extra
-Versión: 0.4.4.7-180
+Versión: 0.4.4.7-181
 Arquitectura: x86_64
 Descripción: Fast and lightweight binary serialization
 Upstream: https://github.com/fpco/store
@@ -496,7 +496,7 @@ Estado SST: [ ]
 34. mutter docs
 Paquete: mutter-docs
 Repositorio: extra
-Versión: 51.2-1
+Versión: 51.2-2
 Arquitectura: x86_64
 Descripción: Window manager and compositor for GNOME (documentation)
 Upstream: https://gitlab.gnome.org/GNOME/mutter
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. trurl
 Paquete: trurl
 Repositorio: extra
-Versión: 0.16.1-1
+Versión: 0.16.2-1
 Arquitectura: x86_64
 Descripción: Command line tool for URL parsing and manipulation
 Upstream: https://github.com/curl/trurl
@@ -931,14 +931,14 @@ Estado SST: [ ]
 63. zestbay
 Paquete: zestbay
 Repositorio: extra
-Versión: 1.5.4-1
+Versión: 1.6.4-1
 Arquitectura: x86_64
 Descripción: A PipeWire patchbay and audio routing manager with integrated LV2/VST3/CLAP plugin hosting
 Upstream: https://github.com/lemonxah/zestbay
 Licencia: MIT
-Dependencias: alsa-lib, hicolor-icon-theme, libstdc++, libgcc, glib2, glibc, serd, libpipewire, qt6-base, qt6-declarative, lilv, lv2, libx11, dbus
-Opcionales: suil: LV2 UI toolkit wrapping for GTK-based plugin UIs
-Compilación: git, rust, clang, cmake, suil
+Dependencias: alsa-lib, dbus, glib2, glibc, hicolor-icon-theme, libgcc, libglvnd, libpipewire, libstdc++, libx11, libxcursor, libxi, libxkbcommon, libxkbcommon-x11, lilv, lv2, serd, vulkan-icd-loader, wayland
+Opcionales: gtk3: Run GTK based audio plugin UIs, vulkan-driver: Run GPU based plugin UIs, xdg-utils: Open links frum plugin UIs
+Compilación: git, rust, clang, cmake
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

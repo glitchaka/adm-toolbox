@@ -211,12 +211,12 @@ Estado SST: [ ]
 15. haskell hasql pool
 Paquete: haskell-hasql-pool
 Repositorio: extra
-Versión: 0.10.1-2
+Versión: 1-1
 Arquitectura: x86_64
 Descripción: A pool of connections for Hasql
 Upstream: https://github.com/nikita-volkov/hasql-pool
 Licencia: MIT
-Dependencias: ghc-libs, haskell-hasql
+Dependencias: ghc-libs, haskell-hasql, haskell-uuid
 Opcionales: —
 Compilación: ghc, uusi, haskell-hspec
 Pruebas: pifpaf, postgresql, haskell-async, haskell-random, haskell-rerebase
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell sendfile
 Paquete: haskell-sendfile
 Repositorio: extra
-Versión: 0.7.11.6-182
+Versión: 0.7.11.6-184
 Arquitectura: x86_64
 Descripción: A portable sendfile library
 Upstream: https://github.com/Happstack/sendfile
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell xml conduit
 Paquete: haskell-xml-conduit
 Repositorio: extra
-Versión: 1.9.1.4-255
+Versión: 1.9.1.4-257
 Arquitectura: x86_64
 Descripción: Pure-Haskell utilities for dealing with XML with the conduit package.
 Upstream: https://github.com/snoyberg/xml
@@ -556,7 +556,7 @@ Estado SST: [ ]
 38. pulumi
 Paquete: pulumi
 Repositorio: extra
-Versión: 3.280.0-1
+Versión: 3.281.0-1
 Arquitectura: x86_64
 Descripción: Modern Infrastructure as Code
 Upstream: https://github.com/pulumi/pulumi
@@ -826,12 +826,12 @@ Estado SST: [ ]
 56. wlroots0 20
 Paquete: wlroots0.20
 Repositorio: extra
-Versión: 0.20.3-1
+Versión: 0.20.3-2
 Arquitectura: x86_64
 Descripción: Modular Wayland compositor library
 Upstream: https://gitlab.freedesktop.org/wlroots/wlroots
 Licencia: MIT
-Dependencias: glibc, libdisplay-info.so=3-64, libdrm, libglvnd, libinput, liblcms2.so=2-64, libliftoff.so=0-64, libpixman-1.so=0-64, libseat.so=1-64, libudev.so=1-64, libvulkan.so=1-64, libwayland-client.so=0-64, libwayland-server.so=0-64, libxcb, libxkbcommon.so=0-64, wayland-protocols, opengl-driver, xcb-util-errors, xcb-util-renderutil, xcb-util-wm
+Dependencias: glibc, libdisplay-info.so=4-64, libdrm, libglvnd, libinput, liblcms2.so=2-64, libliftoff.so=0-64, libpixman-1.so=0-64, libseat.so=1-64, libudev.so=1-64, libvulkan.so=1-64, libwayland-client.so=0-64, libwayland-server.so=0-64, libxcb, libxkbcommon.so=0-64, wayland-protocols, opengl-driver, xcb-util-errors, xcb-util-renderutil, xcb-util-wm
 Opcionales: xorg-xwayland: Xwayland support, vulkan-validation-layers: validation layers for the experimental vulkan renderer backend
 Compilación: git, glslang, meson, ninja, systemd, vulkan-headers, xorg-xwayland
 Pruebas: —

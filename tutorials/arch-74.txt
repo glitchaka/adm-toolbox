@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell base compat batteries
 Paquete: haskell-base-compat-batteries
 Repositorio: extra
-Versión: 0.14.1-199
+Versión: 0.14.1-200
 Arquitectura: x86_64
 Descripción: base-compat with extra batteries
 Upstream: https://hackage.haskell.org/package/base-compat-batteries
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell yesod form
 Paquete: haskell-yesod-form
 Repositorio: extra
-Versión: 1.7.11-66
+Versión: 1.7.11-69
 Arquitectura: x86_64
 Descripción: Form handling support for Yesod Web Framework
 Upstream: http://www.yesodweb.com/
@@ -436,11 +436,11 @@ Estado SST: [ ]
 30. php legacy apcu
 Paquete: php-legacy-apcu
 Repositorio: extra
-Versión: 5.1.28-1
+Versión: 5.2.0-1
 Arquitectura: x86_64
 Descripción: A userland caching module for PHP
-Upstream: https://pecl.php.net/package/APCu
-Licencia: PHP
+Upstream: https://github.com/krakjoe/apcu
+Licencia: PHP-3.01
 Dependencias: php-legacy
 Opcionales: —
 Compilación: php, php-legacy
@@ -586,12 +586,12 @@ Estado SST: [ ]
 40. rocm hip sdk
 Paquete: rocm-hip-sdk
 Repositorio: extra
-Versión: 10.2-1
+Versión: 10.2-3
 Arquitectura: any
 Descripción: Develop applications using HIP and libraries for AMD platforms
 Upstream: https://rocm.docs.amd.com/en/latest/
 Licencia: LicenseRef-None
-Dependencias: rocm-core, rocm-hip-libraries, rocm-llvm, rocm-hip-runtime, hipblas, hipcub, hipfft, hipsparse, hipsolver, hiprand, miopen-hip, rccl, rocalution, rocblas, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust
+Dependencias: rocm-core, rocm-hip-libraries, rocm-llvm, rocm-hip-runtime, composable-kernel, hipblas, hipblas-common, hipblaslt, hipcub, hipfft, hipfort, hiprand, hipsparse, hipsparselt, hipsolver, hiptensor, miopen-hip, rccl, rocalution, rocblas, rocfft, rocprim, rocrand, rocsolver, rocsparse, rocthrust, rocwmma
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -721,7 +721,7 @@ Estado SST: [ ]
 49. vulkan freedreno
 Paquete: vulkan-freedreno
 Repositorio: extra
-Versión: 1:26.3.2-1
+Versión: 1:26.3.2-2
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Adreno GPUs
 Upstream: https://www.mesa3d.org/
@@ -736,7 +736,7 @@ Estado SST: [ ]
 50. vulkan virtio
 Paquete: vulkan-virtio
 Repositorio: extra
-Versión: 1:26.3.2-1
+Versión: 1:26.3.2-2
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Virtio-GPU (Venus)
 Upstream: https://www.mesa3d.org/
