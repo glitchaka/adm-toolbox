@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. clang
 Paquete: clang
 Repositorio: extra
-Versión: 23.1.7-3
+Versión: 23.1.7-4
 Arquitectura: x86_64
 Descripción: C language family frontend for LLVM
 Upstream: https://llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: clang-libs=23.1.7-3, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
+Dependencias: clang-libs=23.1.7-4, llvm-libs, llvm, gcc, compiler-rt, libgcc, libxml2
 Opcionales: openmp: OpenMP support in clang with -fopenmp, python: for scan-view and git-clang-format
 Compilación: cmake, ninja, zlib, zstd, curl, libffi, libedit, libxml2, python, xz, ncurses, swig, libelf, python-setuptools, python-psutil, python-sphinx, python-myst-parser, python-build, python-installer, python-wheel, spirv-llvm-translator, wasi-libc, wasm-component-ld, lib32-gcc-libs, llvm-pgo-data>=23, llvm-pgo-data<24
 Pruebas: llvm-libs
@@ -376,12 +376,12 @@ Estado SST: [ ]
 26. gram
 Paquete: gram
 Repositorio: extra
-Versión: 3.7.0-1
+Versión: 3.8.0-1
 Arquitectura: x86_64
 Descripción: A code editor for humanoid apes and grumpy toads
 Upstream: https://gram-editor.com
 Licencia: GPL-3.0-or-later, AGPL-3.0-or-later, Apache-2.0
-Dependencias: fontconfig, git, glibc, hicolor-icon-theme, libgcc, libgcc_s.so=1-64, libstdc++, libstdc++.so, libxcb, libxkbcommon, libxkbcommon-x11, nodejs>=18, npm, openssl, libcrypto.so, libssl.so, sqlite, libsqlite3.so=0-64, vulkan-driver, vulkan-icd-loader, vulkan-tools, wayland, zstd, libzstd.so=1-64
+Dependencias: fontconfig, git, glibc, hicolor-icon-theme, libgcc, libgcc_s.so=1-64, libstdc++, libstdc++.so, libxcb, libxkbcommon, libxkbcommon-x11, nodejs>=18, npm, openssl, libcrypto.so, libssl.so, sqlite, libsqlite3.so=0-64, vulkan-driver, vulkan-icd-loader, vulkan-tools, wayland, zstd, libzstd.so
 Opcionales: —
 Compilación: cargo, cargo-about, clang, cmake, protobuf, vulkan-headers, vulkan-validation-layers
 Pruebas: —
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. haskell html parse
 Paquete: haskell-html-parse
 Repositorio: extra
-Versión: 0.2.2.0-156
+Versión: 0.2.2.0-157
 Arquitectura: x86_64
 Descripción: A high-performance HTML tokenizer
 Upstream: https://github.com/bgamari/html-parse
@@ -406,7 +406,7 @@ Estado SST: [ ]
 28. haskell test framework leancheck
 Paquete: haskell-test-framework-leancheck
 Repositorio: extra
-Versión: 0.0.4-288
+Versión: 0.0.4-289
 Arquitectura: x86_64
 Descripción: LeanCheck support for test-framework
 Upstream: https://github.com/rudymatela/test-framework-leancheck
@@ -421,7 +421,7 @@ Estado SST: [ ]
 29. haskell th reify many
 Paquete: haskell-th-reify-many
 Repositorio: extra
-Versión: 0.1.10-284
+Versión: 0.1.10-285
 Arquitectura: x86_64
 Descripción: Recurseively reify template haskell datatype info
 Upstream: https://github.com/mgsloan/th-reify-many
@@ -631,7 +631,7 @@ Estado SST: [ ]
 43. ocaml ptmap
 Paquete: ocaml-ptmap
 Repositorio: extra
-Versión: 2.0.5-5
+Versión: 2.0.5-6
 Arquitectura: x86_64
 Descripción: Maps over integers implemented as Patricia trees
 Upstream: https://github.com/backtracking/ptmap

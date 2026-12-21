@@ -121,13 +121,13 @@ Estado SST: [ ]
 9. fvwm3
 Paquete: fvwm3
 Repositorio: extra
-Versión: 1.1.5-1
+Versión: 1.1.6-2
 Arquitectura: x86_64
 Descripción: Virtual window manager for the X windows system, originally derived from twm
 Upstream: https://www.fvwm.org/
 Licencia: GPL-2.0-or-later
 Dependencias: bash, cairo, fontconfig, fribidi, glib2, glibc, libevent, libice, libpng, librsvg, libsm, libx11, libxcursor, libxext, libxfixes, libxft, libxpm, libxrandr, libxrender, perl, python, python-pyxdg
-Opcionales: dmenu: Default run command, stalonetray: System tray support, xterm: Default terminal emulator
+Opcionales: dmenu: Default run command, python-pillow: Resize application menu icons, stalonetray: System tray support, xterm: Default terminal emulator
 Compilación: asciidoctor, git, go, libxkbcommon, meson, xtrans
 Pruebas: —
 Proporciona: —
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell string interpolate
 Paquete: haskell-string-interpolate
 Repositorio: extra
-Versión: 0.3.4.0-219
+Versión: 0.3.4.0-220
 Arquitectura: x86_64
 Descripción: Haskell string/text/bytestring interpolation that just works
 Upstream: https://gitlab.com/williamyaoh/string-interpolate/blob/master/README.md
@@ -436,7 +436,7 @@ Estado SST: [ ]
 30. ocaml
 Paquete: ocaml
 Repositorio: extra
-Versión: 5.5.0-1
+Versión: 5.5.2-1
 Arquitectura: x86_64
 Descripción: A functional language with OO extensions
 Upstream: https://ocaml.org/
@@ -796,7 +796,7 @@ Estado SST: [ ]
 54. qemu system microblaze firmware
 Paquete: qemu-system-microblaze-firmware
 Repositorio: extra
-Versión: 11.1.4-1
+Versión: 11.2.0-1
 Arquitectura: x86_64
 Descripción: Firmware for QEMU system emulator for Microblaze
 Upstream: https://www.qemu.org/
@@ -886,7 +886,7 @@ Estado SST: [ ]
 60. shellcheck
 Paquete: shellcheck
 Repositorio: extra
-Versión: 0.12.0-6
+Versión: 0.12.0-7
 Arquitectura: x86_64
 Descripción: Shell script analysis tool
 Upstream: https://www.shellcheck.net
@@ -931,16 +931,16 @@ Estado SST: [ ]
 63. systemd
 Paquete: systemd
 Repositorio: core
-Versión: 262.2-1
+Versión: 262.3-1
 Arquitectura: x86_64
 Descripción: system and service manager
 Upstream: https://www.github.com/systemd/systemd
 Licencia: LGPL-2.1-or-later, CC0-1.0, GPL-2.0-or-later, MIT-0
-Dependencias: systemd-libs=262.2, acl, bash, cryptsetup, dbus, dbus-units, glibc, kbd, kmod, hwdata, libgcrypt, libxcrypt, libidn2, lz4, pam, libelf, libgcc, libseccomp, util-linux, xz, pcre2, audit, openssl
+Dependencias: systemd-libs=262.3, acl, bash, cryptsetup, dbus, dbus-units, glibc, kbd, kmod, hwdata, libgcrypt, libxcrypt, libidn2, lz4, pam, libelf, libgcc, libseccomp, util-linux, xz, pcre2, audit, openssl
 Opcionales: apparmor: additional security features, curl: systemd-journal-upload, machinectl pull-tar and pull-raw, gnutls: systemd-journal-gatewayd and systemd-journal-remote, iptables: firewall features, libarchive: convert DDIs to tarballs, libbpf: support BPF programs, libfido2: unlocking LUKS2 volumes with FIDO2 token, libmicrohttpd: systemd-journal-gatewayd and systemd-journal-remote, libp11-kit: support PKCS#11, libpwquality: check password quality, polkit: allow administration as unprivileged user, qemu-base: systemd-vmspawn, qrencode: show QR codes, quota-tools: kernel-level quota management, systemd-sysvcompat: symlink package to provide sysvinit binaries, systemd-ukify: combine kernel and initrd into a signed Unified Kernel Image, tpm2-tss: unlocking LUKS2 volumes with TPM2
-Compilación: acl, apparmor, cryptsetup, docbook-xsl, gperf, lz4, xz, pam, libelf, intltool, iptables, kmod, libarchive, libidn2, libgcrypt, libmicrohttpd, libxcrypt, libxslt, util-linux, linux-api-headers, python-jinja, python-lxml, quota-tools, shadow, git, meson, libseccomp, pcre2, audit, kexec-tools, libxkbcommon, bash-completion, p11-kit, systemd, libfido2, tpm2-tss, rsync, bpf, libbpf, clang, llvm, curl, gnutls, python-pyelftools, libpwquality, qrencode, lib32-gcc-libs, python-pefile, linux-headers, rust, rust-bindgen
+Compilación: acl, apparmor, cryptsetup, docbook-xsl, gperf, lz4, xz, pam, libelf, intltool, iptables, kmod, libarchive, libidn2, libgcrypt, libmicrohttpd, libxcrypt, libxslt, util-linux, linux-api-headers, python-jinja, python-lxml, quota-tools, shadow, git, meson, libseccomp, pcre2, audit, kexec-tools, libxkbcommon, bash-completion, p11-kit, systemd, libfido2, tpm2-tss, rsync, bpf, libbpf, clang, llvm, curl, gnutls, python-pyelftools, libpwquality, qrencode, python-pefile, linux-headers, rust, rust-bindgen, lib32-gcc-libs
 Pruebas: —
-Proporciona: nss-myhostname, systemd-tools=262.2, udev=262.2
+Proporciona: nss-myhostname, systemd-tools=262.3, udev=262.3
 Estado SST: [ ]
 
 64. thunderbird i18n da
