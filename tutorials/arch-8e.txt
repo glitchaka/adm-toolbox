@@ -1,7 +1,7 @@
 1. acpi call lts
 Paquete: acpi_call-lts
 Repositorio: extra
-Versión: 1.2.2-387
+Versión: 1.2.2-388
 Arquitectura: x86_64
 Descripción: A linux kernel module that enables calls to ACPI methods through /proc/acpi/call
 Upstream: https://github.com/mkottman/acpi_call
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell gi glib
 Paquete: haskell-gi-glib
 Repositorio: extra
-Versión: 2.0.31-6
+Versión: 2.0.31-7
 Arquitectura: x86_64
 Descripción: GLib bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell language glsl
 Paquete: haskell-language-glsl
 Repositorio: extra
-Versión: 0.3.0-32
+Versión: 0.3.0-33
 Arquitectura: x86_64
 Descripción: GLSL abstract syntax tree, parser, and pretty-printer
 Upstream: https://github.com/noteed/language-glsl
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell lifted async
 Paquete: haskell-lifted-async
 Repositorio: extra
-Versión: 0.11.0-328
+Versión: 0.11.0-330
 Arquitectura: x86_64
 Descripción: Run lifted IO operations asynchronously and wait for their results
 Upstream: https://github.com/maoe/lifted-async
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell list t
 Paquete: haskell-list-t
 Repositorio: extra
-Versión: 1.0.5.7-164
+Versión: 1.0.5.7-165
 Arquitectura: x86_64
 Descripción: ListT done right
 Upstream: https://github.com/nikita-volkov/list-t
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell reducers
 Paquete: haskell-reducers
 Repositorio: extra
-Versión: 3.12.5-205
+Versión: 3.12.5-206
 Arquitectura: x86_64
 Descripción: Semigroups, specialized containers and a general map/reduce framework
 Upstream: https://github.com/ekmett/reducers/
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell tasty silver
 Paquete: haskell-tasty-silver
 Repositorio: extra
-Versión: 3.3.2.1-109
+Versión: 3.3.2.1-110
 Arquitectura: x86_64
 Descripción: A fancy test runner, including support for golden tests
 Upstream: https://github.com/phile314/tasty-silver
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell trial
 Paquete: haskell-trial
 Repositorio: extra
-Versión: 0.0.0.0-6
+Versión: 0.0.0.0-7
 Arquitectura: x86_64
 Descripción: Trial Data Structure
 Upstream: https://github.com/kowainik/trial
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell vty unix
 Paquete: haskell-vty-unix
 Repositorio: extra
-Versión: 0.2.0.0-178
+Versión: 0.2.0.0-179
 Arquitectura: x86_64
 Descripción: Unix backend for Vty
 Upstream: https://github.com/jtdaugherty/vty-unix.git
@@ -268,7 +268,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. hunspell pl
+19. haskell xz
+Paquete: haskell-xz
+Repositorio: extra
+Versión: 5.6.3-1
+Arquitectura: x86_64
+Descripción: LZMA/XZ compression and decompression
+Upstream: https://github.com/hasufell/lzma-static
+Licencia: BSD-3-Clause
+Dependencias: ghc-libs, xz
+Opcionales: —
+Compilación: ghc, uusi, haskell-hunit, haskell-quickcheck, haskell-tasty, haskell-tasty-hunit, haskell-tasty-quickcheck
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+20. hunspell pl
 Paquete: hunspell-pl
 Repositorio: extra
 Versión: 20251101-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: hunspell-dictionary
 Estado SST: [ ]
 
-20. intltool
+21. intltool
 Paquete: intltool
 Repositorio: extra
 Versión: 0.51.0-7
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. ipmitool
+22. ipmitool
 Paquete: ipmitool
 Repositorio: extra
 Versión: 1.8.19-5
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. kaddressbook
+23. kaddressbook
 Paquete: kaddressbook
 Repositorio: extra
 Versión: 26.12.0-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. kmplot
+24. kmplot
 Paquete: kmplot
 Repositorio: extra
 Versión: 26.12.0-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. kube linter
+25. kube linter
 Paquete: kube-linter
 Repositorio: extra
 Versión: 0.8.3-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. kubernetes control plane common
+26. kubernetes control plane common
 Paquete: kubernetes-control-plane-common
 Repositorio: extra
 Versión: 1.37.4-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. lasem docs
+27. lasem docs
 Paquete: lasem-docs
 Repositorio: extra
 Versión: 0.6.0-4
@@ -388,7 +403,7 @@ Pruebas: librsvg
 Proporciona: —
 Estado SST: [ ]
 
-27. lib32 libpciaccess
+28. lib32 libpciaccess
 Paquete: lib32-libpciaccess
 Repositorio: multilib
 Versión: 0.19.1-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. libaemu
+29. libaemu
 Paquete: libaemu
 Repositorio: extra
 Versión: 0.1.2-5
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. libftdi compat
+30. libftdi compat
 Paquete: libftdi-compat
 Repositorio: extra
 Versión: 0.20-10
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. lua52 cqueues
+31. lua52 cqueues
 Paquete: lua52-cqueues
 Repositorio: extra
 Versión: 20261006-2
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. lua53 lpeg patterns
+32. lua53 lpeg patterns
 Paquete: lua53-lpeg-patterns
 Repositorio: extra
 Versión: 0.5-3
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. maelstrom run
+33. maelstrom run
 Paquete: maelstrom-run
 Repositorio: extra
 Versión: 0.14.0-3
@@ -478,7 +493,7 @@ Pruebas: go, python-pip, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-33. mariadb libs
+34. mariadb libs
 Paquete: mariadb-libs
 Repositorio: extra
 Versión: 13.1.2-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: libmariadbclient, mariadb-connector-c, libmariadb.so=3-64, libmariadbd.so=19-64
 Estado SST: [ ]
 
-34. mdk4
+35. mdk4
 Paquete: mdk4
 Repositorio: extra
 Versión: 4.2-2
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. munge
+36. munge
 Paquete: munge
 Repositorio: extra
 Versión: 0.5.18-3
@@ -523,7 +538,7 @@ Pruebas: procps-ng
 Proporciona: —
 Estado SST: [ ]
 
-36. neomutt
+37. neomutt
 Paquete: neomutt
 Repositorio: extra
 Versión: 1:20260616-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. nettle3
+38. nettle3
 Paquete: nettle3
 Repositorio: extra
 Versión: 3.10.2-2
@@ -553,7 +568,7 @@ Pruebas: valgrind
 Proporciona: libnettle.so=8-64, libhogweed.so=6-64
 Estado SST: [ ]
 
-38. nvme cli
+39. nvme cli
 Paquete: nvme-cli
 Repositorio: extra
 Versión: 3.3-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. openvdb
+40. openvdb
 Paquete: openvdb
 Repositorio: extra
 Versión: 13.0.0-3
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. pacmanlogviewer
+41. pacmanlogviewer
 Paquete: pacmanlogviewer
 Repositorio: extra
 Versión: 1.5.1-3
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. par2cmdline
+42. par2cmdline
 Paquete: par2cmdline
 Repositorio: extra
 Versión: 2.0.0-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. perl inline cpp
+43. perl inline cpp
 Paquete: perl-inline-cpp
 Repositorio: extra
 Versión: 0.80-10
@@ -628,7 +643,7 @@ Pruebas: perl-inline-filters
 Proporciona: —
 Estado SST: [ ]
 
-43. perl module implementation
+44. perl module implementation
 Paquete: perl-module-implementation
 Repositorio: extra
 Versión: 0.09-13
@@ -643,7 +658,7 @@ Pruebas: perl-test-requires, perl-test-fatal
 Proporciona: —
 Estado SST: [ ]
 
-44. perl net idn encode
+45. perl net idn encode
 Paquete: perl-net-idn-encode
 Repositorio: extra
 Versión: 2.600-1
@@ -658,7 +673,7 @@ Pruebas: perl-test-nowarnings, perl-test-pod, perl-test-pod-coverage
 Proporciona: —
 Estado SST: [ ]
 
-45. python django sekizai
+46. python django sekizai
 Paquete: python-django-sekizai
 Repositorio: extra
 Versión: 4.1.0-6
@@ -673,7 +688,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-46. python fpylll
+47. python fpylll
 Paquete: python-fpylll
 Repositorio: extra
 Versión: 0.6.4-3
@@ -688,7 +703,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-47. python http server mock
+48. python http server mock
 Paquete: python-http-server-mock
 Repositorio: extra
 Versión: 1.7-1
@@ -703,7 +718,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-48. python keyutils
+49. python keyutils
 Paquete: python-keyutils
 Repositorio: extra
 Versión: 0.6-12
@@ -718,7 +733,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-49. python pickleshare
+50. python pickleshare
 Paquete: python-pickleshare
 Repositorio: extra
 Versión: 0.7.5-13
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. python pivy
+51. python pivy
 Paquete: python-pivy
 Repositorio: extra
 Versión: 1:0.6.11-2
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. python pwdlib
+52. python pwdlib
 Paquete: python-pwdlib
 Repositorio: extra
 Versión: 0.4.2-1
@@ -763,7 +778,7 @@ Pruebas: python-argon2-cffi, python-bcrypt, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-52. python pyroute2
+53. python pyroute2
 Paquete: python-pyroute2
 Repositorio: extra
 Versión: 0.9.8-1
@@ -778,7 +793,7 @@ Pruebas: python-pytest, python-netaddr, python-pytest-asyncio
 Proporciona: —
 Estado SST: [ ]
 
-53. python rencode
+54. python rencode
 Paquete: python-rencode
 Repositorio: extra
 Versión: 1.0.9-1
@@ -793,7 +808,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-54. python should dsl
+55. python should dsl
 Paquete: python-should-dsl
 Repositorio: extra
 Versión: 2.1.2-8
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. python snowboy
+56. python snowboy
 Paquete: python-snowboy
 Repositorio: extra
 Versión: 1.3.0-9
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. rhino javadoc
+57. rhino javadoc
 Paquete: rhino-javadoc
 Repositorio: extra
 Versión: 1.7.15-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. ruby cucumber query
+58. ruby cucumber query
 Paquete: ruby-cucumber-query
 Repositorio: extra
 Versión: 16.4.0-1
@@ -853,7 +868,7 @@ Pruebas: ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-58. ruby llhttp
+59. ruby llhttp
 Paquete: ruby-llhttp
 Repositorio: extra
 Versión: 0.6.3-1
@@ -868,7 +883,7 @@ Pruebas: curl, ruby-async, ruby-io-endpoint, ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-59. seahorse
+60. seahorse
 Paquete: seahorse
 Repositorio: extra
 Versión: 1:47.0.1-7
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: x11-ssh-askpass
 Estado SST: [ ]
 
-60. soundtouch
+61. soundtouch
 Paquete: soundtouch
 Repositorio: extra
 Versión: 2.4.1-1
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. tesseract data lav
+62. tesseract data lav
 Paquete: tesseract-data-lav
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-62. tesseract data por
+63. tesseract data por
 Paquete: tesseract-data-por
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-63. vim spell nn
+64. vim spell nn
 Paquete: vim-spell-nn
 Repositorio: extra
 Versión: 20220628-2
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. voff
+65. voff
 Paquete: voff
 Repositorio: extra
 Versión: 0.1.1-1
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. xsel
+66. xsel
 Paquete: xsel
 Repositorio: extra
 Versión: 1.2.1-2
@@ -971,19 +986,4 @@ Opcionales: —
 Compilación: libxt, git
 Pruebas: —
 Proporciona: —
-Estado SST: [ ]
-
-66. xz
-Paquete: xz
-Repositorio: core
-Versión: 5.8.5-1
-Arquitectura: x86_64
-Descripción: Library and command line tools for XZ and LZMA compressed files
-Upstream: https://tukaani.org/xz/
-Licencia: GPL-2.0-or-later AND 0BSD AND LicenseRef-Public-Domain AND LGPL-2.1-or-later
-Dependencias: glibc, sh
-Opcionales: —
-Compilación: git, po4a, doxygen
-Pruebas: —
-Proporciona: liblzma.so=5-64
 Estado SST: [ ]

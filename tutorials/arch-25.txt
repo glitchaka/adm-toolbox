@@ -301,14 +301,14 @@ Estado SST: [ ]
 21. krun
 Paquete: krun
 Repositorio: extra
-Versión: 1.32-1
+Versión: 1.32-3
 Arquitectura: x86_64
 Descripción: crun based OCI runtime using libkrun to run containerized programs in isolated KVM environments
 Upstream: https://github.com/containers/crun
 Licencia: LGPL-2.1-or-later
-Dependencias: crun, libkrun
+Dependencias: crun, libkrun1
 Opcionales: —
-Compilación: criu, git, go-md2man, json-c, libblake3, libcap, libkrun, libseccomp, libtool, python, systemd
+Compilación: criu, git, go-md2man, json-c, libblake3, libcap, libkrun1, libseccomp, libtool, python, systemd
 Pruebas: —
 Proporciona: oci-runtime
 Estado SST: [ ]
@@ -646,7 +646,7 @@ Estado SST: [ ]
 44. python urllib3 future
 Paquete: python-urllib3-future
 Repositorio: extra
-Versión: 2.25.911-1
+Versión: 2.25.912-1
 Arquitectura: any
 Descripción: HTTP/1.1, HTTP/2 and HTTP/3 client with synchronous and asynchronous APIs
 Upstream: https://github.com/jawah/urllib3.future
@@ -736,7 +736,7 @@ Estado SST: [ ]
 50. rocksndiamonds data
 Paquete: rocksndiamonds-data
 Repositorio: extra
-Versión: 4.4.2.4-1
+Versión: 4.4.3.0-1
 Arquitectura: any
 Descripción: rockndiamonds game data and levels
 Upstream: https://www.artsoft.org/rocksndiamonds/

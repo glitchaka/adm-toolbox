@@ -136,16 +136,16 @@ Estado SST: [ ]
 10. firefox i18n gu in
 Paquete: firefox-i18n-gu-in
 Repositorio: extra
-Versión: 162.0.1-1
+Versión: 162.0.2-1
 Arquitectura: any
 Descripción: Gujarati (India) language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=162.0.1
+Dependencias: firefox>=162.0.2
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=162.0.1-1
+Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
 11. ghc
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell regex compat tdfa
 Paquete: haskell-regex-compat-tdfa
 Repositorio: extra
-Versión: 0.95.1.4-400
+Versión: 0.95.1.4-401
 Arquitectura: x86_64
 Descripción: One module layer over regex-tdfa to replace Text.Regex.
 Upstream: https://hub.darcs.net/shelarcy/regex-compat-tdfa
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell rio orphans
 Paquete: haskell-rio-orphans
 Repositorio: extra
-Versión: 0.1.2.0-609
+Versión: 0.1.2.0-610
 Arquitectura: x86_64
 Descripción: Orphan instances for the RIO type in the rio package
 Upstream: https://github.com/commercialhaskell/rio
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell wuss
 Paquete: haskell-wuss
 Repositorio: extra
-Versión: 2.0.2.0-15
+Versión: 2.0.2.0-16
 Arquitectura: x86_64
 Descripción: Secure WebSocket (WSS) clients
 Upstream: https://github.com/tfausak/wuss
@@ -571,12 +571,12 @@ Estado SST: [ ]
 39. python fido2
 Paquete: python-fido2
 Repositorio: extra
-Versión: 2.3.0-1
+Versión: 2.3.0-2
 Arquitectura: any
-Descripción: Library for FIDO 2.0, including communication with a device over USBA
+Descripción: Library for FIDO 2.0, including communication with a device over USB
 Upstream: https://github.com/Yubico/python-fido2
 Licencia: custom:BSD-2-clause
-Dependencias: python
+Dependencias: publicsuffix-list, python
 Opcionales: —
 Compilación: git, python-build, python-installer, python-poetry-core
 Pruebas: python-cryptography, python-pyscard, python-pytest
@@ -766,7 +766,7 @@ Estado SST: [ ]
 52. python uhd
 Paquete: python-uhd
 Repositorio: extra
-Versión: 4.11.0.0-4
+Versión: 4.11.0.0-5
 Arquitectura: x86_64
 Descripción: Universal Software Radio Peripheral (USRP) userspace driver (Python API)
 Upstream: https://github.com/EttusResearch/uhd

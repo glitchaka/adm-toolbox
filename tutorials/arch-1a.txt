@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. apache orc
 Paquete: apache-orc
 Repositorio: extra
-Versión: 2.3.1-6
+Versión: 2.3.1-7
 Arquitectura: x86_64
 Descripción: Columnar storage for Hadoop workloads.
 Upstream: https://orc.apache.org
@@ -226,16 +226,16 @@ Estado SST: [ ]
 16. firefox i18n oc
 Paquete: firefox-i18n-oc
 Repositorio: extra
-Versión: 162.0.1-1
+Versión: 162.0.2-1
 Arquitectura: any
 Descripción: Occitan language pack for Firefox
 Upstream: https://www.mozilla.org/firefox/
 Licencia: MPL-2.0
-Dependencias: firefox>=162.0.1
+Dependencias: firefox>=162.0.2
 Opcionales: —
 Compilación: —
 Pruebas: —
-Proporciona: firefox-i18n=162.0.1-1
+Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
 17. gexiv2
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell witherable
 Paquete: haskell-witherable
 Repositorio: extra
-Versión: 0.5-38
+Versión: 0.5-39
 Arquitectura: x86_64
 Descripción: filterable traversable
 Upstream: https://github.com/fumieval/witherable
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell yesod static
 Paquete: haskell-yesod-static
 Repositorio: extra
-Versión: 1.6.1.3-118
+Versión: 1.6.1.3-120
 Arquitectura: x86_64
 Descripción: Static file serving subsite for Yesod Web Framework.
 Upstream: http://www.yesodweb.com/
@@ -736,7 +736,7 @@ Estado SST: [ ]
 50. vlc plugin aalib
 Paquete: vlc-plugin-aalib
 Repositorio: extra
-Versión: 3.0.24-7
+Versión: 3.0.24-8
 Arquitectura: x86_64
 Descripción: Free and open source cross-platform multimedia player and framework - ASCII art video output plugin
 Upstream: https://www.videolan.org/vlc/
@@ -766,14 +766,14 @@ Estado SST: [ ]
 52. xf86 video intel
 Paquete: xf86-video-intel
 Repositorio: extra
-Versión: 1:2.99.917+939+g4a64400e-2
+Versión: 1:2.99.917+939+g4a64400e-3
 Arquitectura: x86_64
 Descripción: X.org Intel i810/i830/i915/945G/G965+ video drivers
 Upstream: https://gitlab.freedesktop.org/xorg/driver/xf86-video-intel
 Licencia: MIT
-Dependencias: mesa, libxvmc, pixman, xcb-util>=0.3.9, systemd-libs, libxcb, libxfixes, libxshmfence, libdrm, libxrender, libx11, libxdamage, libxext, libpciaccess, glibc
+Dependencias: glibc, libdrm, libpciaccess, libx11, libxcb, libxdamage, libxext, libxfixes, libxfont2, libxrender, libxshmfence, libxvmc, mesa, pixman, systemd-libs, xcb-util
 Opcionales: libxrandr: for intel-virtual-output, libxinerama: for intel-virtual-output, libxcursor: for intel-virtual-output, libxtst: for intel-virtual-output, libxss: for intel-virtual-output
-Compilación: xorg-server-devel, X-ABI-VIDEODRV_VERSION=28.0, libxv, libxrandr, libxinerama, libxcursor, libxtst, libxss, git
+Compilación: xorg-server-devel, X-ABI-VIDEODRV_VERSION=28.0, libxv, libxcursor, libxinerama, libxrandr, libxss, libxtst, git
 Pruebas: —
 Proporciona: xf86-video-intel-uxa, xf86-video-intel-sna
 Estado SST: [ ]

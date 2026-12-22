@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. chatty
 Paquete: chatty
 Repositorio: extra
-Versión: 0.8.9-10
+Versión: 0.8.9-11
 Arquitectura: x86_64
 Descripción: Simple to use SMS and Matrix messaging application
 Upstream: https://gitlab.gnome.org/World/Chatty
@@ -133,7 +133,22 @@ Pruebas: —
 Proporciona: scp
 Estado SST: [ ]
 
-10. fd
+10. drum machine
+Paquete: drum-machine
+Repositorio: extra
+Versión: 2.2.0-1
+Arquitectura: any
+Descripción: Modern and intuitive application for creating, playing, and managing drum patterns
+Upstream: https://apps.gnome.org/DrumMachine/
+Licencia: GPL-3.0-or-later
+Dependencias: dconf, glib2, gtk4, hicolor-icon-theme, libadwaita, python, python-gobject, python-mido, python-numpy, python-pygame
+Opcionales: —
+Compilación: appstream, blueprint-compiler, git, meson
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+11. fd
 Paquete: fd
 Repositorio: extra
 Versión: 10.5.2-1
@@ -148,22 +163,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. firefox developer edition i18n es es
+12. firefox developer edition i18n es es
 Paquete: firefox-developer-edition-i18n-es-es
 Repositorio: extra
-Versión: 163.0b6-1
+Versión: 163.0b7-1
 Arquitectura: any
 Descripción: Spanish (Spain) language pack for Firefox Developer Edition
 Upstream: https://www.mozilla.org/firefox/developer
 Licencia: MPL-2.0
-Dependencias: firefox-developer-edition>=163.0b6
+Dependencias: firefox-developer-edition>=163.0b7
 Opcionales: —
 Compilación: —
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. gmp ecm
+13. gmp ecm
 Paquete: gmp-ecm
 Repositorio: extra
 Versión: 7.0.7-3
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. gtkdatabox
+14. gtkdatabox
 Paquete: gtkdatabox
 Repositorio: extra
 Versión: 1.0.0-2
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell fmlist
+15. haskell fmlist
 Paquete: haskell-fmlist
 Repositorio: extra
 Versión: 0.9.5-2
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. haskell generics sop
+16. haskell generics sop
 Paquete: haskell-generics-sop
 Repositorio: extra
 Versión: 0.5.1.4-5
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. haskell loch th
+17. haskell loch th
 Paquete: haskell-loch-th
 Repositorio: extra
 Versión: 0.2.2-23
@@ -238,10 +253,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. haskell test framework smallcheck
+18. haskell test framework smallcheck
 Paquete: haskell-test-framework-smallcheck
 Repositorio: extra
-Versión: 0.2-435
+Versión: 0.2-436
 Arquitectura: x86_64
 Descripción: SmallCheck support for the test-framework package
 Upstream: https://github.com/feuerbach/smallcheck
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. kcharselect
+19. kcharselect
 Paquete: kcharselect
 Repositorio: extra
 Versión: 26.12.0-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. kernelshark
+20. kernelshark
 Paquete: kernelshark
 Repositorio: extra
 Versión: 2.4.0-2
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: libkshark.so=2-64, libkshark-plot.so=2.4.0-64, libkshark-gui.so=2.4.0-64
 Estado SST: [ ]
 
-20. kicad library 3d
+21. kicad library 3d
 Paquete: kicad-library-3d
 Repositorio: extra
 Versión: 10.0.9-1
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. ktexteditor5
+22. ktexteditor5
 Paquete: ktexteditor5
 Repositorio: extra
 Versión: 5.116.0-2
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. lib32 libunistring
+23. lib32 libunistring
 Paquete: lib32-libunistring
 Repositorio: multilib
 Versión: 1.5-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. libev
+24. libev
 Paquete: libev
 Repositorio: extra
 Versión: 4.33-5
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: libev.so=4-64
 Estado SST: [ ]
 
-24. libical docs
+25. libical docs
 Paquete: libical-docs
 Repositorio: extra
 Versión: 4.0.9-1
@@ -358,7 +373,7 @@ Pruebas: python-gobject
 Proporciona: —
 Estado SST: [ ]
 
-25. libreoffice fresh de
+26. libreoffice fresh de
 Paquete: libreoffice-fresh-de
 Repositorio: extra
 Versión: 26.8.3-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: libreoffice-de, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-26. libreoffice fresh gug
+27. libreoffice fresh gug
 Paquete: libreoffice-fresh-gug
 Repositorio: extra
 Versión: 26.8.3-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libreoffice-gug, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-27. libsolv
+28. libsolv
 Paquete: libsolv
 Repositorio: extra
 Versión: 0.7.41-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. mpc
+29. mpc
 Paquete: mpc
 Repositorio: extra
 Versión: 0.36-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. mysql workbench
+30. mysql workbench
 Paquete: mysql-workbench
 Repositorio: extra
 Versión: 8.0.47-6
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. noctalia greeter
+31. noctalia greeter
 Paquete: noctalia-greeter
 Repositorio: extra
 Versión: 1.7.3-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: greetd-greeter
 Estado SST: [ ]
 
-31. nsync
+32. nsync
 Paquete: nsync
 Repositorio: extra
 Versión: 1.30.0-2
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. nuklear
+33. nuklear
 Paquete: nuklear
 Repositorio: extra
 Versión: 4.12.8-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. opensearch performance analyzer plugin
+34. opensearch performance analyzer plugin
 Paquete: opensearch-performance-analyzer-plugin
 Repositorio: extra
 Versión: 3.10.1.0-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. ot chonk docs
+35. ot chonk docs
 Paquete: ot-chonk-docs
 Repositorio: extra
 Versión: 1.0.0-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. papers
+36. papers
 Paquete: papers
 Repositorio: extra
 Versión: 51.1-1
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. perl log log4perl
+37. perl log log4perl
 Paquete: perl-log-log4perl
 Repositorio: extra
 Versión: 1.58-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. perl lwp protocol https
+38. perl lwp protocol https
 Paquete: perl-lwp-protocol-https
 Repositorio: extra
 Versión: 6.17-1
@@ -553,7 +568,7 @@ Pruebas: perl-test-needs
 Proporciona: —
 Estado SST: [ ]
 
-38. perl svn simple edit
+39. perl svn simple edit
 Paquete: perl-svn-simple-edit
 Repositorio: extra
 Versión: 0.28-7
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. plasma applet window buttons
+40. plasma applet window buttons
 Paquete: plasma-applet-window-buttons
 Repositorio: extra
 Versión: 0.14.0-5
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. prjtrellis db
+41. prjtrellis db
 Paquete: prjtrellis-db
 Repositorio: extra
 Versión: r262.f7f8375-4
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. puzzles
+42. puzzles
 Paquete: puzzles
 Repositorio: extra
 Versión: 20261129.8291b01-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python cligj
+43. python cligj
 Paquete: python-cligj
 Repositorio: extra
 Versión: 0.7.2-8
@@ -628,7 +643,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-43. python inflection
+44. python inflection
 Paquete: python-inflection
 Repositorio: extra
 Versión: 0.6.1-1
@@ -643,7 +658,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python markdownify
+45. python markdownify
 Paquete: python-markdownify
 Repositorio: extra
 Versión: 1.2.4-1
@@ -658,7 +673,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-45. python memory allocator
+46. python memory allocator
 Paquete: python-memory-allocator
 Repositorio: extra
 Versión: 0.2.1-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. python mimeparse
+47. python mimeparse
 Paquete: python-mimeparse
 Repositorio: extra
 Versión: 2.0.0-3
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. qemu block iscsi
+48. qemu block iscsi
 Paquete: qemu-block-iscsi
 Repositorio: extra
 Versión: 11.2.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. retroarch assets xmb
+49. retroarch assets xmb
 Paquete: retroarch-assets-xmb
 Repositorio: extra
 Versión: 1:20261001.174016.gd9f969054dc7-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. rhvoice voice alicja
+50. rhvoice voice alicja
 Paquete: rhvoice-voice-alicja
 Repositorio: extra
 Versión: 1.16.5-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. rocm
+51. rocm
 Paquete: rocm
 Repositorio: extra
 Versión: 10.2-3
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. routino
+52. routino
 Paquete: routino
 Repositorio: extra
 Versión: 3.4.4-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. ruby builder
+53. ruby builder
 Paquete: ruby-builder
 Repositorio: extra
 Versión: 3.3.0-1
@@ -778,7 +793,7 @@ Pruebas: ruby-minitest
 Proporciona: —
 Estado SST: [ ]
 
-53. ruby sus fixtures async
+54. ruby sus fixtures async
 Paquete: ruby-sus-fixtures-async
 Repositorio: extra
 Versión: 0.2.0-3
@@ -793,7 +808,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bundler, ruby-covered, ruby-decode
 Proporciona: —
 Estado SST: [ ]
 
-54. teamtype
+55. teamtype
 Paquete: teamtype
 Repositorio: extra
 Versión: 0.9.3-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: ethersync
 Estado SST: [ ]
 
-55. tesseract data swa
+56. tesseract data swa
 Paquete: tesseract-data-swa
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-56. typstyle
+57. typstyle
 Paquete: typstyle
 Repositorio: extra
 Versión: 0.15.4-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. zimg
+58. zimg
 Paquete: zimg
 Repositorio: extra
 Versión: 3.0.6-2
