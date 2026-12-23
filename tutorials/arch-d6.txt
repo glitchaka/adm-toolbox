@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell sorted list
 Paquete: haskell-sorted-list
 Repositorio: extra
-Versión: 0.2.3.1-161
+Versión: 0.2.3.1-162
 Arquitectura: x86_64
 Descripción: Type-enforced sorted lists and related functions
 Upstream: https://hackage.haskell.org/package/sorted-list
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell stream
 Paquete: haskell-stream
 Repositorio: extra
-Versión: 0.4.7.2-305
+Versión: 0.4.7.2-306
 Arquitectura: x86_64
 Descripción: A library for manipulating infinite lists.
 Upstream: https://hackage.haskell.org/package/Stream
@@ -376,12 +376,12 @@ Estado SST: [ ]
 26. libnl
 Paquete: libnl
 Repositorio: core
-Versión: 3.12.0-1
+Versión: 3.12.0-2
 Arquitectura: x86_64
 Descripción: Library for applications dealing with netlink sockets
 Upstream: https://github.com/thom311/libnl/
 Licencia: LGPL-2.1-only
-Dependencias: glibc, gcc-libs
+Dependencias: glibc, libgcc, libgcc_s.so=1-64
 Opcionales: —
 Compilación: git
 Pruebas: —

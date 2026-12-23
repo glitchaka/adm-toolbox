@@ -151,12 +151,12 @@ Estado SST: [ ]
 11. gnuradio iqbal
 Paquete: gnuradio-iqbal
 Repositorio: extra
-Versión: 0.38.3-3
+Versión: 0.38.3-4
 Arquitectura: x86_64
 Descripción: Gnuradio I/Q balancing
 Upstream: https://cgit.osmocom.org/gr-iqbal/
 Licencia: GPL-3.0-or-later
-Dependencias: gcc-libs, glibc, python, python-pygccxml, fftw, libfftw3f.so=3-64, gnuradio, libgnuradio-pmt.so=3.10.12-64, libgnuradio-runtime.so=3.10.12-64
+Dependencias: libgcc, libstdc++, glibc, python, python-pygccxml, fftw, libfftw3f.so=3-64, gnuradio, libgnuradio-pmt.so=3.10.12-64, libgnuradio-runtime.so=3.10.12-64
 Opcionales: —
 Compilación: boost, cmake, fftw, git, gmp, gnuradio, libvolk, pybind11
 Pruebas: —
@@ -193,10 +193,25 @@ Pruebas: xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell html conduit
+14. haskell composition prelude
+Paquete: haskell-composition-prelude
+Repositorio: extra
+Versión: 3.0.1.0-1
+Arquitectura: x86_64
+Descripción: Higher-order function combinators
+Upstream: https://hub.darcs.net/vmchale/composition-prelude
+Licencia: BSD-3-Clause
+Dependencias: ghc-libs
+Opcionales: —
+Compilación: ghc, uusi
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+15. haskell html conduit
 Paquete: haskell-html-conduit
 Repositorio: extra
-Versión: 1.3.2.2-497
+Versión: 1.3.2.2-498
 Arquitectura: x86_64
 Descripción: Parse HTML documents using xml-conduit datatypes
 Upstream: https://github.com/snoyberg/xml
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. haskell rawfilepath
+16. haskell rawfilepath
 Paquete: haskell-rawfilepath
 Repositorio: extra
 Versión: 1.1.1-4
@@ -223,10 +238,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. haskell recv
+17. haskell recv
 Paquete: haskell-recv
 Repositorio: extra
-Versión: 0.1.2-3
+Versión: 0.1.2-4
 Arquitectura: x86_64
 Descripción: Efficient network recv
 Upstream: https://github.com/yesodweb/wai
@@ -238,10 +253,10 @@ Pruebas: haskell-hspec, haskell-hspec-discover
 Proporciona: —
 Estado SST: [ ]
 
-17. haskell row types
+18. haskell row types
 Paquete: haskell-row-types
 Repositorio: extra
-Versión: 1.0.1.2-157
+Versión: 1.0.1.2-158
 Arquitectura: x86_64
 Descripción: Open Records and Variants
 Upstream: https://hackage.haskell.org/package/row-types
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. jwm
+19. jwm
 Paquete: jwm
 Repositorio: extra
 Versión: 2.4.6-2
@@ -268,10 +283,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. jxrlib
+20. jxrlib
 Paquete: jxrlib
 Repositorio: extra
-Versión: 1.4.10-1
+Versión: 1.5.0-1
 Arquitectura: x86_64
 Descripción: Open source implementation of jpegxr
 Upstream: https://github.com/mircomir/jxrlib
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. kpat
+21. kpat
 Paquete: kpat
 Repositorio: extra
 Versión: 26.12.0-1
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. lib32 libogg
+22. lib32 libogg
 Paquete: lib32-libogg
 Repositorio: multilib
 Versión: 1.3.6-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: libogg.so=0-32
 Estado SST: [ ]
 
-22. libmpdclient
+23. libmpdclient
 Paquete: libmpdclient
 Repositorio: extra
 Versión: 2.28-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: libmpdclient.so=2-64
 Estado SST: [ ]
 
-23. libp11
+24. libp11
 Paquete: libp11
 Repositorio: extra
 Versión: 0.4.21-2
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. libreoffice still fa
+25. libreoffice still fa
 Paquete: libreoffice-still-fa
 Repositorio: extra
 Versión: 26.2.7-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libreoffice-fa, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-25. libreoffice still sq
+26. libreoffice still sq
 Paquete: libreoffice-still-sq
 Repositorio: extra
 Versión: 26.2.7-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: libreoffice-sq, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-26. libxnvctrl
+27. libxnvctrl
 Paquete: libxnvctrl
 Repositorio: extra
 Versión: 620.85.02-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libXNVCtrl.so=0-64
 Estado SST: [ ]
 
-27. logcli
+28. logcli
 Paquete: logcli
 Repositorio: extra
 Versión: 3.6.6-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. lua libguestfs
+29. lua libguestfs
 Paquete: lua-libguestfs
 Repositorio: extra
 Versión: 1.60.1-3
@@ -418,7 +433,7 @@ Pruebas: linux-lts, libvirt-python, ruby-minitest, ruby-test-unit
 Proporciona: —
 Estado SST: [ ]
 
-29. lxdm
+30. lxdm
 Paquete: lxdm
 Repositorio: extra
 Versión: 0.5.3-10
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. netstat nat
+31. netstat nat
 Paquete: netstat-nat
 Repositorio: extra
 Versión: 1.4.10-6
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. ntfs 3g
+32. ntfs 3g
 Paquete: ntfs-3g
 Repositorio: extra
 Versión: 2026.11.30-1
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. openjph doc
+33. openjph doc
 Paquete: openjph-doc
 Repositorio: extra
 Versión: 0.33.0-1
@@ -478,7 +493,7 @@ Pruebas: expat
 Proporciona: —
 Estado SST: [ ]
 
-33. openvino intel npu plugin
+34. openvino intel npu plugin
 Paquete: openvino-intel-npu-plugin
 Repositorio: extra
 Versión: 2026.5.1-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl text template
+35. perl text template
 Paquete: perl-text-template
 Repositorio: extra
 Versión: 1.61-7
@@ -508,7 +523,7 @@ Pruebas: perl-test-warnings, perl-test-more-utf8
 Proporciona: —
 Estado SST: [ ]
 
-35. perl xml smart
+36. perl xml smart
 Paquete: perl-xml-smart
 Repositorio: extra
 Versión: 1.79-14
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. pypy3
+37. pypy3
 Paquete: pypy3
 Repositorio: extra
 Versión: 8.1.1-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. python asgiref
+38. python asgiref
 Paquete: python-asgiref
 Repositorio: extra
 Versión: 3.13.0-1
@@ -553,7 +568,7 @@ Pruebas: python-packaging, python-pytest, python-pytest-asyncio
 Proporciona: —
 Estado SST: [ ]
 
-38. python iwlib
+39. python iwlib
 Paquete: python-iwlib
 Repositorio: extra
 Versión: 1.8.0-1
@@ -568,7 +583,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-39. python jaraco envs
+40. python jaraco envs
 Paquete: python-jaraco.envs
 Repositorio: extra
 Versión: 2.6.0-4
@@ -583,7 +598,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-40. python langtool
+41. python langtool
 Paquete: python-langtool
 Repositorio: extra
 Versión: 1.3.0-6
@@ -598,7 +613,7 @@ Pruebas: python-pytest, python-pytest-xdist
 Proporciona: —
 Estado SST: [ ]
 
-41. python logutils
+42. python logutils
 Paquete: python-logutils
 Repositorio: extra
 Versión: 0.3.5-15
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python opentelemetry instrumentation boto3sqs
+43. python opentelemetry instrumentation boto3sqs
 Paquete: python-opentelemetry-instrumentation-boto3sqs
 Repositorio: extra
 Versión: 0.67b2-1
@@ -628,7 +643,7 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-43. python orderedmultidict
+44. python orderedmultidict
 Paquete: python-orderedmultidict
 Repositorio: extra
 Versión: 1.0.2-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. python pedalboard
+45. python pedalboard
 Paquete: python-pedalboard
 Repositorio: extra
 Versión: 0.9.26-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. python pyenchant docs
+46. python pyenchant docs
 Paquete: python-pyenchant-docs
 Repositorio: extra
 Versión: 3.3.0-3
@@ -673,7 +688,7 @@ Pruebas: hunspell, hunspell-en_us, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-46. python qh3
+47. python qh3
 Paquete: python-qh3
 Repositorio: extra
 Versión: 2.1.2-1
@@ -688,7 +703,7 @@ Pruebas: python-brotli, python-cryptography, python-dnspython, python-pyarrow, p
 Proporciona: —
 Estado SST: [ ]
 
-47. python roman
+48. python roman
 Paquete: python-roman
 Repositorio: extra
 Versión: 5.2-2
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python sphinx design
+49. python sphinx design
 Paquete: python-sphinx-design
 Repositorio: extra
 Versión: 0.8.0-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. python sphinxcontrib mermaid
+50. python sphinxcontrib mermaid
 Paquete: python-sphinxcontrib-mermaid
 Repositorio: extra
 Versión: 2.1.1-1
@@ -733,7 +748,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-50. qt6 tasktree
+51. qt6 tasktree
 Paquete: qt6-tasktree
 Repositorio: extra
 Versión: 6.12.1-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. tesseract data est
+52. tesseract data est
 Paquete: tesseract-data-est
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-52. ultramaster kr106 lv2
+53. ultramaster kr106 lv2
 Paquete: ultramaster-kr106-lv2
 Repositorio: extra
 Versión: 2.5.13-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. vulkan profiles
+54. vulkan profiles
 Paquete: vulkan-profiles
 Repositorio: extra
 Versión: 1.4.370.0-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. yubico c client
+55. yubico c client
 Paquete: yubico-c-client
 Repositorio: extra
 Versión: 2.15-7

@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell errors
 Paquete: haskell-errors
 Repositorio: extra
-Versión: 2.3.0-252
+Versión: 2.3.0-253
 Arquitectura: x86_64
 Descripción: Simplified error-handling
 Upstream: https://hackage.haskell.org/package/errors
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell linear base
 Paquete: haskell-linear-base
 Repositorio: extra
-Versión: 0.8.1-18
+Versión: 0.8.1-19
 Arquitectura: x86_64
 Descripción: Standard library for linear types
 Upstream: https://github.com/tweag/linear-base
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell th extras
 Paquete: haskell-th-extras
 Repositorio: extra
-Versión: 0.1.0.0-7
+Versión: 0.1.0.0-8
 Arquitectura: x86_64
 Descripción: A grab bag of functions for use with Template Haskell
 Upstream: https://github.com/erikd/th-extras
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell trifecta
 Paquete: haskell-trifecta
 Repositorio: extra
-Versión: 2.1.4-264
+Versión: 2.1.4-265
 Arquitectura: x86_64
 Descripción: A modern parser combinator library with convenient diagnostics
 Upstream: https://github.com/ekmett/trifecta
@@ -826,14 +826,14 @@ Estado SST: [ ]
 56. spectmorph tools
 Paquete: spectmorph-tools
 Repositorio: extra
-Versión: 0.6.1-2
+Versión: 0.6.1-3
 Arquitectura: x86_64
 Descripción: Analyze samples of musical instruments and combine them (morphing) - tools
 Upstream: https://spectmorph.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: gcc-libs, glibc, glib2, libglib-2.0.so=0-64, jack, libjack.so=0-64, libao, libspectmorph, qt5-base, python, python-lxml
+Dependencias: libgcc, libstdc++, glibc, glib2, libglib-2.0.so=0-64, jack, libjack.so=0-64, libao, libspectmorph, qt5-base, python, python-lxml
 Opcionales: spectmorph-instruments: for standard instruments
-Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, lv2, qt5-base
+Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, libstdc++, lv2, qt5-base
 Pruebas: lv2lint, python
 Proporciona: —
 Estado SST: [ ]

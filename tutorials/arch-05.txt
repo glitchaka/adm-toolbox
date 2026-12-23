@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell hashable time
 Paquete: haskell-hashable-time
 Repositorio: extra
-Versión: 0.3-294
+Versión: 0.3-295
 Arquitectura: x86_64
 Descripción: Hashable instances for Data.Time
 Upstream: https://github.com/w3rs/hashable-time
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell mersenne random pure64
 Paquete: haskell-mersenne-random-pure64
 Repositorio: extra
-Versión: 0.2.2.0-358
+Versión: 0.2.2.0-359
 Arquitectura: x86_64
 Descripción: Generate high quality pseudorandom numbers purely using a Mersenne Twister
 Upstream: http://code.haskell.org/~dons/code/mersenne-random-pure64/
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. lib32 vulkan asahi
 Paquete: lib32-vulkan-asahi
 Repositorio: multilib
-Versión: 1:26.3.2-2
+Versión: 1:26.3.3-1
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Apple GPUs - 32-bit
 Upstream: https://www.mesa3d.org/
@@ -331,14 +331,14 @@ Estado SST: [ ]
 23. libspectmorph
 Paquete: libspectmorph
 Repositorio: extra
-Versión: 0.6.1-2
+Versión: 0.6.1-3
 Arquitectura: x86_64
 Descripción: Analyze samples of musical instruments and combine them (morphing) - libs
 Upstream: https://spectmorph.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: cairo, gcc-libs, glibc, fftw, libfftw3f.so=3-64, libfftw3f_threads.so=3-64, freetype2, libfreetype.so=6-64, glib2, libglib-2.0.so=0-64, jack, libjack.so=0-64, libglvnd, libGL.so=1-64, libsndfile, libsndfile.so=1-64, libx11, qt5-base, zlib
+Dependencias: cairo, libgcc, libstdc++, glibc, fftw, libfftw3f.so=3-64, libfftw3f_threads.so=3-64, freetype2, libfreetype.so=6-64, glib2, libglib-2.0.so=0-64, jack, libjack.so=0-64, libglvnd, libGL.so=1-64, libsndfile, libsndfile.so=1-64, libx11, qt5-base, zlib
 Opcionales: —
-Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, lv2, qt5-base
+Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, libstdc++, lv2, qt5-base
 Pruebas: lv2lint, python
 Proporciona: libspectmorphjack.so=0-64, libspectmorphgui.so=0-64, libspectmorphglui.so=0-64, libspectmorph.so=0-64
 Estado SST: [ ]
@@ -481,14 +481,14 @@ Estado SST: [ ]
 33. python cli helpers
 Paquete: python-cli_helpers
 Repositorio: extra
-Versión: 2.15.7-1
+Versión: 3.0.0-1
 Arquitectura: any
 Descripción: Python helpers for common CLI tasks
 Upstream: https://github.com/dbcli/cli_helpers
 Licencia: BSD-3-Clause
 Dependencias: python, python-tabulate, python-configobj, python-wcwidth
 Opcionales: python-pygments: for styles extras
-Compilación: git, python-build, python-installer, python-wheel, python-setuptools
+Compilación: git, python-build, python-installer, python-wheel, python-setuptools, python-setuptools-scm
 Pruebas: python-pytest, python-pygments
 Proporciona: —
 Estado SST: [ ]

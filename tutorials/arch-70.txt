@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell doctest discover
 Paquete: haskell-doctest-discover
 Repositorio: extra
-Versión: 0.2.0.0-312
+Versión: 0.2.0.0-313
 Arquitectura: x86_64
 Descripción: Easy way to run doctests via cabal
 Upstream: https://github.com/karun012/doctest-discover
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell fingertree
 Paquete: haskell-fingertree
 Repositorio: extra
-Versión: 0.1.6.3-64
+Versión: 0.1.6.3-65
 Arquitectura: x86_64
 Descripción: Generic finger-tree structure, with example instances
 Upstream: https://hackage.haskell.org/package/fingertree
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell http
 Paquete: haskell-http
 Repositorio: extra
-Versión: 4000.5.0-129
+Versión: 4000.5.0-131
 Arquitectura: x86_64
 Descripción: A library for client-side HTTP
 Upstream: https://hackage.haskell.org/package/HTTP
@@ -376,19 +376,34 @@ Estado SST: [ ]
 26. haskell regex
 Paquete: haskell-regex
 Repositorio: extra
-Versión: 1.1.0.2-137
+Versión: 1.1.0.2-139
 Arquitectura: x86_64
 Descripción: Toolkit for regex-base
 Upstream: http://regex.uk
 Licencia: BSD-3-Clause
-Dependencias: ghc-libs, haskell-base-compat, haskell-hashable, haskell-regex-base, haskell-regex-pcre, haskell-regex-tdfa, haskell-time-locale-compat, haskell-unordered-containers, haskell-utf8-string
+Dependencias: ghc-libs, haskell-base-compat, haskell-hashable, haskell-regex-base, haskell-regex-pcre2, haskell-regex-tdfa, haskell-time-locale-compat, haskell-unordered-containers, haskell-utf8-string
 Opcionales: —
 Compilación: ghc, uusi
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. ktoblzcheck
+27. haskell regex pcre2
+Paquete: haskell-regex-pcre2
+Repositorio: extra
+Versión: 1.1.0.0-2
+Arquitectura: x86_64
+Descripción: PCRE2 Backend for "Text.Regex" (regex-base)
+Upstream: https://dev.piglet.ch/pdr/regex-pcre2
+Licencia: BSD-3-Clause
+Dependencias: ghc-libs, haskell-regex-base, pcre2
+Opcionales: —
+Compilación: ghc, haskell-hunit, haskell-utf8-string
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+28. ktoblzcheck
 Paquete: ktoblzcheck
 Repositorio: extra
 Versión: 1.53-8
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. libcddb
+29. libcddb
 Paquete: libcddb
 Repositorio: extra
 Versión: 1.3.2-9
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. libevent docs
+30. libevent docs
 Paquete: libevent-docs
 Repositorio: core
 Versión: 2.1.13-3
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. libreoffice still el
+31. libreoffice still el
 Paquete: libreoffice-still-el
 Repositorio: extra
 Versión: 26.2.7-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: libreoffice-el, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-31. libretro beetle supergrafx
+32. libretro beetle supergrafx
 Paquete: libretro-beetle-supergrafx
 Repositorio: extra
 Versión: 20261006.014627.g9c11dcd213a7-1
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. libspeechd
+33. libspeechd
 Paquete: libspeechd
 Repositorio: extra
 Versión: 0.12.1-3
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. libu2f server
+34. libu2f server
 Paquete: libu2f-server
 Repositorio: extra
 Versión: 1.1.0-8
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. libuv
+35. libuv
 Paquete: libuv
 Repositorio: extra
 Versión: 1.53.0-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. libverto
+36. libverto
 Paquete: libverto
 Repositorio: core
 Versión: 0.3.2-6
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: libverto.so=1-64, libverto-libevent.so=1-64, libverto-module-base
 Estado SST: [ ]
 
-36. linux firmware nvidia
+37. linux firmware nvidia
 Paquete: linux-firmware-nvidia
 Repositorio: core
 Versión: 20261124-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. lua52 say
+38. lua52 say
 Paquete: lua52-say
 Repositorio: extra
 Versión: 1.4.1-3
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. lua54 lub
+39. lua54 lub
 Paquete: lua54-lub
 Repositorio: extra
 Versión: 1.1.0-7
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. lxmenu data
+40. lxmenu data
 Paquete: lxmenu-data
 Repositorio: extra
 Versión: 0.1.7-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. man pages zh tw
+41. man pages zh tw
 Paquete: man-pages-zh_tw
 Repositorio: extra
 Versión: 1.6.4.5-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. mkinitcpio dropbear
+42. mkinitcpio dropbear
 Paquete: mkinitcpio-dropbear
 Repositorio: extra
 Versión: 0.0.3-9
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. msgraph docs
+43. msgraph docs
 Paquete: msgraph-docs
 Repositorio: extra
 Versión: 0.3.5-1
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. muparser
+44. muparser
 Paquete: muparser
 Repositorio: extra
 Versión: 2.3.5-2
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. onetbb
+45. onetbb
 Paquete: onetbb
 Repositorio: extra
 Versión: 2023.2.0-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: intel-tbb=2023.2.0, tbb=2023.2.0
 Estado SST: [ ]
 
-45. opensips
+46. opensips
 Paquete: opensips
 Repositorio: extra
 Versión: 4.0.4-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. pari galdata
+47. pari galdata
 Paquete: pari-galdata
 Repositorio: extra
 Versión: 20080412-2
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. pass otp
+48. pass otp
 Paquete: pass-otp
 Repositorio: extra
 Versión: 1.2.0-4
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. pd lua
+49. pd lua
 Paquete: pd-lua
 Repositorio: extra
 Versión: 0.12.23-2
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. python anytree
+50. python anytree
 Paquete: python-anytree
 Repositorio: extra
 Versión: 2.13.0-2
@@ -733,7 +748,7 @@ Pruebas: python-pytest, python-pytest-cov, graphviz, python-test2ref, python-yam
 Proporciona: —
 Estado SST: [ ]
 
-50. python electrum aionostr
+51. python electrum aionostr
 Paquete: python-electrum-aionostr
 Repositorio: extra
 Versión: 0.1.0-2
@@ -748,7 +763,7 @@ Pruebas: python-click, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-51. python enrich
+52. python enrich
 Paquete: python-enrich
 Repositorio: extra
 Versión: 1.3.0-3
@@ -763,7 +778,7 @@ Pruebas: python-pytest, python-pytest-mock, python-pytest-xdist
 Proporciona: —
 Estado SST: [ ]
 
-52. python hachoir
+53. python hachoir
 Paquete: python-hachoir
 Repositorio: extra
 Versión: 3.4.0-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. python jaconv
+54. python jaconv
 Paquete: python-jaconv
 Repositorio: extra
 Versión: 0.5.0-1
@@ -793,7 +808,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-54. python manilaclient
+55. python manilaclient
 Paquete: python-manilaclient
 Repositorio: extra
 Versión: 6.4.0-1
@@ -808,7 +823,7 @@ Pruebas: python-ddt, python-fixtures, python-requests-mock, python-stestr, pytho
 Proporciona: —
 Estado SST: [ ]
 
-55. python markdown
+56. python markdown
 Paquete: python-markdown
 Repositorio: extra
 Versión: 3.11.4-1
@@ -823,7 +838,7 @@ Pruebas: python-yaml, python-pygments
 Proporciona: —
 Estado SST: [ ]
 
-56. python playwright
+57. python playwright
 Paquete: python-playwright
 Repositorio: extra
 Versión: 1.66.1-1
@@ -838,7 +853,7 @@ Pruebas: python-autobahn, python-flaky, python-objgraph, python-pixelmatch, pyth
 Proporciona: —
 Estado SST: [ ]
 
-57. python psygnal
+58. python psygnal
 Paquete: python-psygnal
 Repositorio: extra
 Versión: 0.17.0-1
@@ -853,7 +868,7 @@ Pruebas: python-pytest, python-pytest-asyncio, python-anyio, python-attrs, pytho
 Proporciona: —
 Estado SST: [ ]
 
-58. python pytz
+59. python pytz
 Paquete: python-pytz
 Repositorio: extra
 Versión: 2026.1-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. python time machine
+60. python time machine
 Paquete: python-time-machine
 Repositorio: extra
 Versión: 3.6.0-1
@@ -883,7 +898,7 @@ Pruebas: python-pytest, python-pytest-randomly, python-tokenize-rt, python-freez
 Proporciona: —
 Estado SST: [ ]
 
-60. python wurlitzer
+61. python wurlitzer
 Paquete: python-wurlitzer
 Repositorio: extra
 Versión: 3.1.1-3
@@ -898,7 +913,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-61. python zyte parsers
+62. python zyte parsers
 Paquete: python-zyte-parsers
 Repositorio: extra
 Versión: 0.6.0-1
@@ -913,7 +928,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-62. qemu audio sdl
+63. qemu audio sdl
 Paquete: qemu-audio-sdl
 Repositorio: extra
 Versión: 11.2.0-1
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. roc toolkit
+64. roc toolkit
 Paquete: roc-toolkit
 Repositorio: extra
 Versión: 0.4.0-3
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: libroc.so=0.4-64
 Estado SST: [ ]
 
-64. ruby sd notify
+65. ruby sd notify
 Paquete: ruby-sd_notify
 Repositorio: extra
 Versión: 0.1.1-6
@@ -958,7 +973,7 @@ Pruebas: ruby-minitest
 Proporciona: —
 Estado SST: [ ]
 
-65. srslte
+66. srslte
 Paquete: srslte
 Repositorio: extra
 Versión: 26.10-1
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: srsue, srsenb, srsepc
 Estado SST: [ ]
 
-66. switchboard plug keyboard
+67. switchboard plug keyboard
 Paquete: switchboard-plug-keyboard
 Repositorio: extra
 Versión: 8.1.1-2
@@ -988,7 +1003,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-67. symposium
+68. symposium
 Paquete: symposium
 Repositorio: extra
 Versión: 0.7.0-1
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: cargo-agents
 Estado SST: [ ]
 
-68. thunderbird i18n ast
+69. thunderbird i18n ast
 Paquete: thunderbird-i18n-ast
 Repositorio: extra
 Versión: 162.0-1
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-69. tpm2 totp
+70. tpm2 totp
 Paquete: tpm2-totp
 Repositorio: extra
 Versión: 0.3.0-3
@@ -1033,7 +1048,7 @@ Pruebas: iproute2, oath-toolkit, swtpm, tpm2-tools
 Proporciona: —
 Estado SST: [ ]
 
-70. ttc iosevka ss05
+71. ttc iosevka ss05
 Paquete: ttc-iosevka-ss05
 Repositorio: extra
 Versión: 34.9.2-1
@@ -1048,7 +1063,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-71. ttf anonymous pro
+72. ttf anonymous pro
 Paquete: ttf-anonymous-pro
 Repositorio: extra
 Versión: 1.003-9
@@ -1063,7 +1078,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-72. whisper cpp
+73. whisper cpp
 Paquete: whisper-cpp
 Repositorio: extra
 Versión: 1.9.5-2
@@ -1078,7 +1093,7 @@ Pruebas: —
 Proporciona: whisper-cpp
 Estado SST: [ ]
 
-73. xorg xedit
+74. xorg xedit
 Paquete: xorg-xedit
 Repositorio: extra
 Versión: 1.2.5-1
@@ -1093,7 +1108,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-74. yubikey touch detector
+75. yubikey touch detector
 Paquete: yubikey-touch-detector
 Repositorio: extra
 Versión: 1.15.0-1
@@ -1108,7 +1123,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-75. zigbee2mqtt
+76. zigbee2mqtt
 Paquete: zigbee2mqtt
 Repositorio: extra
 Versión: 2.14.4-1

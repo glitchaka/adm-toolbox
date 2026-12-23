@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. erlang syntax tools
 Paquete: erlang-syntax_tools
 Repositorio: extra
-Versión: 29.2-2
+Versión: 29.2.1-1
 Arquitectura: x86_64
 Descripción: A set of tools for dealing with erlang sources
 Upstream: https://erlang.org/
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell data fix
 Paquete: haskell-data-fix
 Repositorio: extra
-Versión: 0.3.4-316
+Versión: 0.3.4-318
 Arquitectura: x86_64
 Descripción: Fixpoint data types
 Upstream: https://github.com/spell-music/data-fix
@@ -268,10 +268,25 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. haskell show
+19. haskell hspec golden aeson
+Paquete: haskell-hspec-golden-aeson
+Repositorio: extra
+Versión: 0.9.0.0-2
+Arquitectura: x86_64
+Descripción: Use tests to monitor changes in Aeson serialization
+Upstream: https://github.com/plow-technologies/hspec-golden-aeson#readme
+Licencia: BSD-3-Clause
+Dependencias: ghc-libs, haskell-aeson, haskell-aeson-pretty, haskell-hspec, haskell-hunit, haskell-quickcheck, haskell-quickcheck-arbitrary-adt, haskell-random
+Opcionales: —
+Compilación: ghc, haskell-hspec-core, haskell-silently
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+20. haskell show
 Paquete: haskell-show
 Repositorio: extra
-Versión: 0.6-326
+Versión: 0.6-327
 Arquitectura: x86_64
 Descripción: 'Show' instances for Lambdabot
 Upstream: https://github.com/mokus0/show.git
@@ -283,10 +298,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. haskell simple sendfile
+21. haskell simple sendfile
 Paquete: haskell-simple-sendfile
 Repositorio: extra
-Versión: 0.2.33-22
+Versión: 0.2.33-23
 Arquitectura: x86_64
 Descripción: Cross platform library for the sendfile system call
 Upstream: https://github.com/kazu-yamamoto/simple-sendfile
@@ -298,10 +313,10 @@ Pruebas: haskell-hunit, haskell-conduit, haskell-conduit-extra, haskell-easy-fil
 Proporciona: —
 Estado SST: [ ]
 
-21. haskell tomland
+22. haskell tomland
 Paquete: haskell-tomland
 Repositorio: extra
-Versión: 1.3.3.3-203
+Versión: 1.3.3.3-204
 Arquitectura: x86_64
 Descripción: Implementation of bidirectional TOML serialization.
 Upstream: https://github.com/kowainik/tomland
@@ -313,10 +328,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. haskell yaml
+23. haskell yaml
 Paquete: haskell-yaml
 Repositorio: extra
-Versión: 0.11.11.2-306
+Versión: 0.11.11.2-307
 Arquitectura: x86_64
 Descripción: Support for parsing and rendering YAML documents.
 Upstream: https://github.com/snoyberg/yaml/
@@ -328,10 +343,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. haskell yesod auth
+24. haskell yesod auth
 Paquete: haskell-yesod-auth
 Repositorio: extra
-Versión: 1.6.12.1-64
+Versión: 1.6.12.1-66
 Arquitectura: x86_64
 Descripción: Authentication for Yesod.
 Upstream: http://www.yesodweb.com/
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. kalm
+25. kalm
 Paquete: kalm
 Repositorio: extra
 Versión: 26.12.0-1
@@ -358,22 +373,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. libbacktrace
+26. libbacktrace
 Paquete: libbacktrace
 Repositorio: extra
-Versión: 1.0.git1-1
+Versión: 1.0.git1-2
 Arquitectura: x86_64
 Descripción: A C library that may be linked into a C/C++ program to produce symbolic backtraces
 Upstream: https://github.com/ianlancetaylor/libbacktrace
 Licencia: BSD-3-Clause
-Dependencias: gcc-libs, zlib
+Dependencias: libgcc, zlib
 Opcionales: —
 Compilación: git, libunwind
 Pruebas: —
 Proporciona: libbacktrace.so=0-64
 Estado SST: [ ]
 
-26. libreoffice fresh sid
+27. libreoffice fresh sid
 Paquete: libreoffice-fresh-sid
 Repositorio: extra
 Versión: 26.8.3-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libreoffice-sid, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-27. libreoffice fresh uk
+28. libreoffice fresh uk
 Paquete: libreoffice-fresh-uk
 Repositorio: extra
 Versión: 26.8.3-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: libreoffice-uk, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-28. libxss
+29. libxss
 Paquete: libxss
 Repositorio: extra
 Versión: 1.2.5-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. linux atm
+30. linux atm
 Paquete: linux-atm
 Repositorio: extra
 Versión: 2.5.2-9
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. lua52 decasify
+31. lua52 decasify
 Paquete: lua52-decasify
 Repositorio: extra
 Versión: 0.11.4-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. lua53 lanes
+32. lua53 lanes
 Paquete: lua53-lanes
 Repositorio: extra
 Versión: 4.0.0-3
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. marble qt
+33. marble qt
 Paquete: marble-qt
 Repositorio: extra
 Versión: 26.12.0-3
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. minikube
+34. minikube
 Paquete: minikube
 Repositorio: extra
 Versión: 1.38.1-2
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. nodejs lts krypton
+35. nodejs lts krypton
 Paquete: nodejs-lts-krypton
 Repositorio: extra
 Versión: 24.22.3-3
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: nodejs=24.22.3, nodejs-lts
 Estado SST: [ ]
 
-35. nwg drawer
+36. nwg drawer
 Paquete: nwg-drawer
 Repositorio: extra
 Versión: 0.7.6-2
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. opensearch repository s3 plugin
+37. opensearch repository s3 plugin
 Paquete: opensearch-repository-s3-plugin
 Repositorio: extra
 Versión: 3.10.1-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. pciutils
+38. pciutils
 Paquete: pciutils
 Repositorio: core
 Versión: 3.15.0-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. pd gem
+39. pd gem
 Paquete: pd-gem
 Repositorio: extra
 Versión: 0.95.0-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. perl file shouldupdate
+40. perl file shouldupdate
 Paquete: perl-file-shouldupdate
 Repositorio: extra
 Versión: 0.2.1-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. perl log report optional
+41. perl log report optional
 Paquete: perl-log-report-optional
 Repositorio: extra
 Versión: 1.08-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. perl par
+42. perl par
 Paquete: perl-par
 Repositorio: extra
 Versión: 1.021-2
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. postfwd
+43. postfwd
 Paquete: postfwd
 Repositorio: extra
 Versión: 2.03-3
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python iso8601
+44. python iso8601
 Paquete: python-iso8601
 Repositorio: extra
 Versión: 2.1.0-4
@@ -643,7 +658,7 @@ Pruebas: python-pytest, python-hypothesis, python-pytz
 Proporciona: —
 Estado SST: [ ]
 
-44. python langchain core
+45. python langchain core
 Paquete: python-langchain-core
 Repositorio: extra
 Versión: 1.9.6-1
@@ -658,7 +673,7 @@ Pruebas: python-blockbuster, python-freezegun, python-grandalf, python-langchain
 Proporciona: —
 Estado SST: [ ]
 
-45. python mwparserfromhell
+46. python mwparserfromhell
 Paquete: python-mwparserfromhell
 Repositorio: extra
 Versión: 0.7.3-1
@@ -673,7 +688,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-46. python recurring ical events
+47. python recurring ical events
 Paquete: python-recurring-ical-events
 Repositorio: extra
 Versión: 3.10.3-1
@@ -688,7 +703,7 @@ Pruebas: python-pytest, python-pytz, python-tzdata
 Proporciona: —
 Estado SST: [ ]
 
-47. python requests gssapi
+48. python requests gssapi
 Paquete: python-requests-gssapi
 Repositorio: extra
 Versión: 1.4.0-2
@@ -703,7 +718,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-48. python rzpipe
+49. python rzpipe
 Paquete: python-rzpipe
 Repositorio: extra
 Versión: 0.6.2-4
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. python wikipedia
+50. python wikipedia
 Paquete: python-wikipedia
 Repositorio: extra
 Versión: 1.4.0-14
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. qemu audio dbus
+51. qemu audio dbus
 Paquete: qemu-audio-dbus
 Repositorio: extra
 Versión: 11.2.0-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. qt6 quick3dphysics
+52. qt6 quick3dphysics
 Paquete: qt6-quick3dphysics
 Repositorio: extra
 Versión: 6.12.1-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. qtkeychain qt6
+53. qtkeychain qt6
 Paquete: qtkeychain-qt6
 Repositorio: extra
 Versión: 0.18.0-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. runc
+54. runc
 Paquete: runc
 Repositorio: extra
 Versión: 1.6.1-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: oci-runtime
 Estado SST: [ ]
 
-54. scaleway cli
+55. scaleway cli
 Paquete: scaleway-cli
 Repositorio: extra
 Versión: 2.65.1-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. semver
+56. semver
 Paquete: semver
 Repositorio: extra
 Versión: 7.8.6-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. shake
+57. shake
 Paquete: shake
 Repositorio: extra
 Versión: 1.0-5
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. tela circle icon theme pink
+58. tela circle icon theme pink
 Paquete: tela-circle-icon-theme-pink
 Repositorio: extra
 Versión: 2026_07_07-1
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: tela-circle-icon-theme
 Estado SST: [ ]
 
-58. testssl sh
+59. testssl sh
 Paquete: testssl.sh
 Repositorio: extra
 Versión: 3.2.5-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. ukui search
+60. ukui search
 Paquete: ukui-search
 Repositorio: extra
 Versión: 4.25.0.0-2
@@ -883,7 +898,7 @@ Pruebas: bubblewrap
 Proporciona: libchinese-segmentation.so=1-64, libukui-search.so=2-64
 Estado SST: [ ]
 
-60. xfce4 taskmanager
+61. xfce4 taskmanager
 Paquete: xfce4-taskmanager
 Repositorio: extra
 Versión: 1.6.0-1

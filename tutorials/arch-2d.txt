@@ -1,7 +1,7 @@
 1. biome
 Paquete: biome
 Repositorio: extra
-Versión: 2.6.11-1
+Versión: 2.6.12-1
 Arquitectura: x86_64
 Descripción: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
 Upstream: https://biomejs.dev
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell reflection
 Paquete: haskell-reflection
 Repositorio: extra
-Versión: 2.1.9-155
+Versión: 2.1.9-156
 Arquitectura: x86_64
 Descripción: Reifies arbitrary terms into types that can be reflected back into terms
 Upstream: https://github.com/ekmett/reflection
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell stm hamt
 Paquete: haskell-stm-hamt
 Repositorio: extra
-Versión: 1.2.2.1-54
+Versión: 1.2.2.1-55
 Arquitectura: x86_64
 Descripción: STM-specialised Hash Array Mapped Trie
 Upstream: https://github.com/nikita-volkov/stm-hamt
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell tasty checklist
 Paquete: haskell-tasty-checklist
 Repositorio: extra
-Versión: 1.0.11.0-3
+Versión: 1.0.11.0-4
 Arquitectura: x86_64
 Descripción: Check multiple items during a tasty test
 Upstream: https://github.com/kquick/tasty-checklist
@@ -436,7 +436,7 @@ Estado SST: [ ]
 30. openobserve
 Paquete: openobserve
 Repositorio: extra
-Versión: 1.2.0-1
+Versión: 1.3.0-1
 Arquitectura: x86_64
 Descripción: Observability platform for logs, metrics, traces, and frontend monitoring
 Upstream: https://openobserve.ai/
@@ -646,12 +646,12 @@ Estado SST: [ ]
 44. rebuilderd
 Paquete: rebuilderd
 Repositorio: extra
-Versión: 0.25.0-1
+Versión: 0.29.0-2
 Arquitectura: x86_64
 Descripción: Independent verification system of binary packages (server package)
 Upstream: https://github.com/kpcyrd/rebuilderd
 Licencia: GPL-3.0-or-later
-Dependencias: gcc-libs, glibc, archlinux-repro, libsqlite3.so=0-64, libzstd.so=1-64, rebuilderd-tools
+Dependencias: libgcc, libgcc_s.so=1-64, glibc, archlinux-repro, libsqlite3.so=0-64, libzstd.so=1-64, rebuilderd-tools, sh
 Opcionales: —
 Compilación: cargo, scdoc, shared-mime-info, sqlite, libsqlite3.so, xz, liblzma.so, zstd, libzstd.so
 Pruebas: —

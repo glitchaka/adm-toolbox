@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. erlang snmp
 Paquete: erlang-snmp
 Repositorio: extra
-Versión: 29.2-2
+Versión: 29.2.1-1
 Arquitectura: x86_64
 Descripción: Simple Network Management Protocol (SNMP) support
 Upstream: https://erlang.org/
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell hls test utils
 Paquete: haskell-hls-test-utils
 Repositorio: extra
-Versión: 2.5.0.0-17
+Versión: 2.5.0.0-20
 Arquitectura: x86_64
 Descripción: Utilities used in the tests of Haskell Language Server
 Upstream: https://github.com/haskell/haskell-language-server#readme
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hspec discover
 Paquete: haskell-hspec-discover
 Repositorio: extra
-Versión: 2.11.10-36
+Versión: 2.11.10-38
 Arquitectura: x86_64
 Descripción: Automatically discover and run Hspec tests
 Upstream: https://hspec.github.io/
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell shell escape
 Paquete: haskell-shell-escape
 Repositorio: extra
-Versión: 0.2.0-381
+Versión: 0.2.0-382
 Arquitectura: x86_64
 Descripción: Shell escaping library
 Upstream: https://github.com/solidsnack/shell-escape
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell static bytes
 Paquete: haskell-static-bytes
 Repositorio: extra
-Versión: 0.2.0-11
+Versión: 0.2.0-12
 Arquitectura: x86_64
 Descripción: A Haskell library to provide companion threads.
 Upstream: https://github.com/commercialhaskell/companion
@@ -226,12 +226,12 @@ Estado SST: [ ]
 16. kbt
 Paquete: kbt
 Repositorio: extra
-Versión: 2.1.0-1
+Versión: 2.1.0-2
 Arquitectura: x86_64
 Descripción: Keyboard tester in terminal
 Upstream: https://github.com/bloznelis/kbt
 Licencia: MIT
-Dependencias: gcc-libs, libx11
+Dependencias: libgcc, libx11
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. linux rt docs
 Paquete: linux-rt-docs
 Repositorio: extra
-Versión: 7.3.10.rt2.arch1-1
+Versión: 7.3.11.rt2.arch1-1
 Arquitectura: x86_64
 Descripción: Documentation for the Linux RT kernel
 Upstream: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. marksman
 Paquete: marksman
 Repositorio: extra
-Versión: 20260208-4
+Versión: 20261218-1
 Arquitectura: x86_64
 Descripción: Write Markdown with code assist and intelligence in the comfort of your favourite editor.
 Upstream: https://github.com/artempyanykh/marksman
@@ -571,12 +571,12 @@ Estado SST: [ ]
 39. poketex
 Paquete: poketex
 Repositorio: extra
-Versión: 1.17.0-1
+Versión: 1.17.0-2
 Arquitectura: x86_64
 Descripción: Simple Pokedex based on TUI
 Upstream: https://github.com/ckaznable/poketex
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -631,7 +631,7 @@ Estado SST: [ ]
 43. python fakeredis
 Paquete: python-fakeredis
 Repositorio: extra
-Versión: 2.41.0-1
+Versión: 2.42.0-1
 Arquitectura: any
 Descripción: Fake implementation of redis API (redis-py) for testing purposes
 Upstream: https://github.com/dsoftwareinc/fakeredis-py
@@ -691,7 +691,7 @@ Estado SST: [ ]
 47. python pytube
 Paquete: python-pytube
 Repositorio: extra
-Versión: 15.1.0-1
+Versión: 16.0.0-1
 Arquitectura: any
 Descripción: A lightweight, dependency-free Python library (and command-line utility) for downloading YouTube Videos
 Upstream: https://github.com/pytube/pytube
@@ -781,12 +781,12 @@ Estado SST: [ ]
 53. rebuilderd tools
 Paquete: rebuilderd-tools
 Repositorio: extra
-Versión: 0.25.0-1
+Versión: 0.29.0-2
 Arquitectura: x86_64
 Descripción: Independent verification system of binary packages (tools package)
 Upstream: https://github.com/kpcyrd/rebuilderd
 Licencia: GPL-3.0-or-later
-Dependencias: gcc-libs, glibc, liblzma.so=5-64, libzstd.so=1-64, shared-mime-info
+Dependencias: libgcc, libgcc_s.so=1-64, glibc, liblzma.so=5-64, libzstd.so=1-64, shared-mime-info
 Opcionales: —
 Compilación: cargo, scdoc, shared-mime-info, sqlite, libsqlite3.so, xz, liblzma.so, zstd, libzstd.so
 Pruebas: —

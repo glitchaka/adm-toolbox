@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell cryptohash sha256
 Paquete: haskell-cryptohash-sha256
 Repositorio: extra
-Versión: 0.11.102.1-270
+Versión: 0.11.102.1-271
 Arquitectura: x86_64
 Descripción: Fast, pure and practical SHA-256 implementation
 Upstream: https://github.com/hvr/cryptohash-sha256
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell fuzzy
 Paquete: haskell-fuzzy
 Repositorio: extra
-Versión: 0.1.1.0-234
+Versión: 0.1.1.0-235
 Arquitectura: x86_64
 Descripción: Filters a list based on a fuzzy string search.
 Upstream: https://github.com/joom/fuzzy
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell hsopenssl
 Paquete: haskell-hsopenssl
 Repositorio: extra
-Versión: 0.11.7.11-32
+Versión: 0.11.7.11-33
 Arquitectura: x86_64
 Descripción: Partial OpenSSL binding for Haskell
 Upstream: https://github.com/haskell-cryptography/HsOpenSSL
@@ -388,10 +388,25 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. knot
+27. keypunch
+Paquete: keypunch
+Repositorio: extra
+Versión: 7.0-1
+Arquitectura: x86_64
+Descripción: Practice your typing skills
+Upstream: https://apps.gnome.org/Keypunch/
+Licencia: GPL-3.0-or-later
+Dependencias: dconf, glib2, glibc, graphene, gtk4, hicolor-icon-theme, libadwaita, libgcc, pango
+Opcionales: —
+Compilación: appstream, blueprint-compiler, git, meson, rust
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+28. knot
 Paquete: knot
 Repositorio: extra
-Versión: 3.6.0-1
+Versión: 3.6.3-1
 Arquitectura: x86_64
 Descripción: High-performance authoritative-only DNS server
 Upstream: https://www.knot-dns.cz/
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. ksquares
+29. ksquares
 Paquete: ksquares
 Repositorio: extra
 Versión: 26.12.0-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. lib32 gdk pixbuf2
+30. lib32 gdk pixbuf2
 Paquete: lib32-gdk-pixbuf2
 Repositorio: multilib
 Versión: 2.44.8-2
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: libgdk_pixbuf-2.0.so=0-32
 Estado SST: [ ]
 
-30. libdca
+31. libdca
 Paquete: libdca
 Repositorio: extra
 Versión: 0.0.7-3
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. libofx doc
+32. libofx doc
 Paquete: libofx-doc
 Repositorio: extra
 Versión: 0.10.9-2
@@ -463,7 +478,7 @@ Pruebas: gnupg
 Proporciona: —
 Estado SST: [ ]
 
-32. librsvg docs
+33. librsvg docs
 Paquete: librsvg-docs
 Repositorio: extra
 Versión: 2:2.63.5-1
@@ -478,7 +493,7 @@ Pruebas: ttf-dejavu
 Proporciona: —
 Estado SST: [ ]
 
-33. libscanmem
+34. libscanmem
 Paquete: libscanmem
 Repositorio: extra
 Versión: 0.17-11
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. libxslt
+35. libxslt
 Paquete: libxslt
 Repositorio: extra
 Versión: 1.1.45-5
@@ -508,7 +523,7 @@ Pruebas: docbook-xml
 Proporciona: libxslt.so=1-64, libexslt.so=0-64
 Estado SST: [ ]
 
-35. lua51 mpack
+36. lua51 mpack
 Paquete: lua51-mpack
 Repositorio: extra
 Versión: 1.0.13-2
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. myrepos
+37. myrepos
 Paquete: myrepos
 Repositorio: extra
 Versión: 1.20180726-8
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: mr, webcheckout
 Estado SST: [ ]
 
-37. openredir
+38. openredir
 Paquete: openredir
 Repositorio: extra
 Versión: 1.0-3
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. opensearch dashboards observability plugin
+39. opensearch dashboards observability plugin
 Paquete: opensearch-dashboards-observability-plugin
 Repositorio: extra
 Versión: 3.10.0.0-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. opensearch neural search plugin
+40. opensearch neural search plugin
 Paquete: opensearch-neural-search-plugin
 Repositorio: extra
 Versión: 3.10.1.0-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. perl test number delta
+41. perl test number delta
 Paquete: perl-test-number-delta
 Repositorio: extra
 Versión: 1.06-12
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. prometheus fastly exporter
+42. prometheus fastly exporter
 Paquete: prometheus-fastly-exporter
 Repositorio: extra
 Versión: 10.5.0-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: fastly-exporter
 Estado SST: [ ]
 
-42. python aiodiscover
+43. python aiodiscover
 Paquete: python-aiodiscover
 Repositorio: extra
 Versión: 3.3.2-1
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python flake8 isort
+44. python flake8 isort
 Paquete: python-flake8-isort
 Repositorio: extra
 Versión: 7.1.0-1
@@ -643,7 +658,7 @@ Pruebas: python-pytest, python-toml
 Proporciona: —
 Estado SST: [ ]
 
-44. python jose
+45. python jose
 Paquete: python-jose
 Repositorio: extra
 Versión: 3.5.0-2
@@ -658,7 +673,7 @@ Pruebas: python-cryptography, python-pycryptodome, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-45. python jsondiff
+46. python jsondiff
 Paquete: python-jsondiff
 Repositorio: extra
 Versión: 2.2.1-3
@@ -673,7 +688,7 @@ Pruebas: python-pytest, python-hypothesis
 Proporciona: —
 Estado SST: [ ]
 
-46. python jupyter ydoc
+47. python jupyter ydoc
 Paquete: python-jupyter-ydoc
 Repositorio: extra
 Versión: 4.2.1-1
@@ -688,7 +703,7 @@ Pruebas: hypercorn, python-pytest-asyncio, python-websockets, python-pycrdt-webs
 Proporciona: —
 Estado SST: [ ]
 
-47. python logfire api
+48. python logfire api
 Paquete: python-logfire-api
 Repositorio: extra
 Versión: 6.3.0-1
@@ -703,7 +718,7 @@ Pruebas: python-aiohttp, python-aiosqlite, python-anthropic, python-anyio, pytho
 Proporciona: —
 Estado SST: [ ]
 
-48. python osqp
+49. python osqp
 Paquete: python-osqp
 Repositorio: extra
 Versión: 1.1.3-1
@@ -718,7 +733,7 @@ Pruebas: intel-oneapi-mkl, python-joblib, python-pytest, python-pytorch
 Proporciona: —
 Estado SST: [ ]
 
-49. python python pkcs11
+50. python python pkcs11
 Paquete: python-python-pkcs11
 Repositorio: extra
 Versión: 0.10.1-1
@@ -733,7 +748,7 @@ Pruebas: python-cryptography, python-oscrypto, python-parameterized, python-pyte
 Proporciona: —
 Estado SST: [ ]
 
-50. python tabview
+51. python tabview
 Paquete: python-tabview
 Repositorio: extra
 Versión: 1.5.0-1
@@ -748,7 +763,7 @@ Pruebas: expect
 Proporciona: —
 Estado SST: [ ]
 
-51. python visitor
+52. python visitor
 Paquete: python-visitor
 Repositorio: extra
 Versión: 0.1.3-13
@@ -763,7 +778,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-52. qt6ct
+53. qt6ct
 Paquete: qt6ct
 Repositorio: extra
 Versión: 0.11-10
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. rocprofiler register
+54. rocprofiler register
 Paquete: rocprofiler-register
 Repositorio: extra
 Versión: 10.2-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. ruby build
+55. ruby build
 Paquete: ruby-build
 Repositorio: extra
 Versión: 20260924-1
@@ -808,7 +823,7 @@ Pruebas: bats
 Proporciona: —
 Estado SST: [ ]
 
-55. ruby multi json
+56. ruby multi json
 Paquete: ruby-multi_json
 Repositorio: extra
 Versión: 1.19.1-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. rz ghidra
+57. rz ghidra
 Paquete: rz-ghidra
 Repositorio: extra
 Versión: 0.9.0-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. setzer
+58. setzer
 Paquete: setzer
 Repositorio: extra
 Versión: 66-5
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. sshfs
+59. sshfs
 Paquete: sshfs
 Repositorio: extra
 Versión: 3.7.7-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. testdisk
+60. testdisk
 Paquete: testdisk
 Repositorio: extra
 Versión: 7.2-6
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. tickrs
+61. tickrs
 Paquete: tickrs
 Repositorio: extra
 Versión: 2:0.15.0-3
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. vte common
+62. vte common
 Paquete: vte-common
 Repositorio: extra
 Versión: 0.84.3-1
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. wireplumber docs
+63. wireplumber docs
 Paquete: wireplumber-docs
 Repositorio: extra
 Versión: 0.5.21-1
@@ -928,7 +943,7 @@ Pruebas: pipewire-audio
 Proporciona: —
 Estado SST: [ ]
 
-63. xclip
+64. xclip
 Paquete: xclip
 Repositorio: extra
 Versión: 0.13-6
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. xorg server devel
+65. xorg server devel
 Paquete: xorg-server-devel
 Repositorio: extra
 Versión: 26.1.0-4
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. yarn
+66. yarn
 Paquete: yarn
 Repositorio: extra
 Versión: 1.22.22-2
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. zerotier one full
+67. zerotier one full
 Paquete: zerotier-one-full
 Repositorio: extra
 Versión: 1.16.2-2
@@ -988,7 +1003,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-67. zmap
+68. zmap
 Paquete: zmap
 Repositorio: extra
 Versión: 4.4.0-1

@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. croc
 Paquete: croc
 Repositorio: extra
-Versión: 1:11.7.4-1
+Versión: 1:11.7.5-1
 Arquitectura: x86_64
 Descripción: Easily and securely send things from one computer to another.
 Upstream: https://github.com/schollz/croc
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell interpolate
 Paquete: haskell-interpolate
 Repositorio: extra
-Versión: 0.2.1-546
+Versión: 0.2.1-547
 Arquitectura: x86_64
 Descripción: String interpolation done right
 Upstream: https://github.com/sol/interpolate
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell pipes safe
 Paquete: haskell-pipes-safe
 Repositorio: extra
-Versión: 2.3.5-149
+Versión: 2.3.5-150
 Arquitectura: x86_64
 Descripción: Safety for the pipes ecosystem
 Upstream: https://github.com/Gabriella439/Haskell-Pipes-Safe-Library
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell utf8 string
 Paquete: haskell-utf8-string
 Repositorio: extra
-Versión: 1.0.2-407
+Versión: 1.0.2-409
 Arquitectura: x86_64
 Descripción: Support for reading and writing UTF8 Strings
 Upstream: https://hackage.haskell.org/package/utf8-string
@@ -316,12 +316,12 @@ Estado SST: [ ]
 22. heh
 Paquete: heh
 Repositorio: extra
-Versión: 0.6.3-1
+Versión: 0.6.3-3
 Arquitectura: x86_64
 Descripción: A terminal UI to edit bytes by the nibble
 Upstream: https://github.com/ndd7xv/heh
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -361,12 +361,12 @@ Estado SST: [ ]
 25. laszip2
 Paquete: laszip2
 Repositorio: extra
-Versión: 2.2.0-3
+Versión: 2.2.0-4
 Arquitectura: x86_64
 Descripción: ASPRS LAS lossless compression library — version 2
 Upstream: https://laszip.org
 Licencia: LGPL
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: —
 Pruebas: —
@@ -616,12 +616,12 @@ Estado SST: [ ]
 42. portsmf
 Paquete: portsmf
 Repositorio: extra
-Versión: 234-3
+Versión: 234-4
 Arquitectura: x86_64
 Descripción: Portable library for reading/writing Standard MIDI Files
 Upstream: https://sourceforge.net/p/portmedia/wiki/portsmf/
 Licencia: MIT
-Dependencias: gcc-libs, glibc
+Dependencias: libgcc, libstdc++, glibc
 Opcionales: —
 Compilación: subversion
 Pruebas: —

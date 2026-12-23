@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. dhall yaml
 Paquete: dhall-yaml
 Repositorio: extra
-Versión: 1.2.12-308
+Versión: 1.2.12-309
 Arquitectura: x86_64
 Descripción: Convert between Dhall and YAML
 Upstream: https://github.com/dhall-lang/dhall-haskell/tree/master/dhall-yaml
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell cryptonite
 Paquete: haskell-cryptonite
 Repositorio: extra
-Versión: 0.30-251
+Versión: 0.30-252
 Arquitectura: x86_64
 Descripción: Cryptography Primitives sink
 Upstream: https://github.com/vincenthz/cryptonite
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell doctest
 Paquete: haskell-doctest
 Repositorio: extra
-Versión: 0.22.10-31
+Versión: 0.22.10-33
 Arquitectura: x86_64
 Descripción: Test interactive Haskell examples
 Upstream: https://github.com/sol/doctest
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell hackage security
 Paquete: haskell-hackage-security
 Repositorio: extra
-Versión: 0.6.4.0-28
+Versión: 0.6.4.0-29
 Arquitectura: x86_64
 Descripción: Hackage security library
 Upstream: https://github.com/well-typed/hackage-security
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell hspec meta
 Paquete: haskell-hspec-meta
 Repositorio: extra
-Versión: 2.11.10-63
+Versión: 2.11.10-66
 Arquitectura: x86_64
 Descripción: A version of Hspec which is used to test Hspec itself
 Upstream: http://hspec.github.io/
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. haskell wai websockets
 Paquete: haskell-wai-websockets
 Repositorio: extra
-Versión: 3.0.1.2-690
+Versión: 3.0.1.2-691
 Arquitectura: x86_64
 Descripción: Provide a bridge between WAI and the websockets package.
 Upstream: https://github.com/yesodweb/wai
@@ -526,12 +526,12 @@ Estado SST: [ ]
 36. lld21
 Paquete: lld21
 Repositorio: extra
-Versión: 21.1.8-1
+Versión: 21.1.8-2
 Arquitectura: x86_64
 Descripción: Linker from the LLVM project (Version 21)
 Upstream: https://lld.llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: llvm21-libs, gcc-libs, zlib, zstd
+Dependencias: llvm21-libs, libstdc++, zlib, zstd
 Opcionales: —
 Compilación: llvm21, cmake, ninja, python-sphinx
 Pruebas: llvm

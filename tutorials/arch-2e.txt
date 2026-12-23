@@ -106,14 +106,14 @@ Estado SST: [ ]
 8. distrho ports vst
 Paquete: distrho-ports-vst
 Repositorio: extra
-Versión: 2021.03.15-4
+Versión: 2021.03.15-6
 Arquitectura: x86_64
 Descripción: Linux audio plugins and LV2 ports - VST plugins
 Upstream: https://github.com/distrho/distrho-ports
 Licencia: GPL2, LGPL3
-Dependencias: alsa-lib, freetype2, gcc-libs, glibc, libglvnd, libx11, libxext, vst-host
+Dependencias: alsa-lib, freetype2, glibc, libgcc, libglvnd, libstdc++, libx11, libxext, vst-host
 Opcionales: —
-Compilación: alsa-lib, fftw, freetype2, git, libglvnd, libx11, libxcursor, libxext, lv2, meson
+Compilación: alsa-lib, fftw, freetype2, git, libgcc, libglvnd, libstdc++, libx11, libxcursor, libxext, lv2, meson
 Pruebas: kxstudio-lv2-extensions, lv2lint, xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell binary orphans
 Paquete: haskell-binary-orphans
 Repositorio: extra
-Versión: 1.0.6-38
+Versión: 1.0.6-39
 Arquitectura: x86_64
 Descripción: Orphan instances for binary
 Upstream: https://github.com/phadej/binary-orphans
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell decimal
 Paquete: haskell-decimal
 Repositorio: extra
-Versión: 0.5.2-305
+Versión: 0.5.2-306
 Arquitectura: x86_64
 Descripción: Decimal numbers with variable precision
 Upstream: https://github.com/PaulJohnson/Haskell-Decimal
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell microspec
 Paquete: haskell-microspec
 Repositorio: extra
-Versión: 0.2.1.3-397
+Versión: 0.2.1.3-398
 Arquitectura: x86_64
 Descripción: A tiny, property-based (and unit) testing library with minimal dependencies
 Upstream: https://hackage.haskell.org/package/microspec
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell network bsd
 Paquete: haskell-network-bsd
 Repositorio: extra
-Versión: 2.8.1.0-396
+Versión: 2.8.1.0-397
 Arquitectura: x86_64
 Descripción: POSIX network database (<netdb.h>) API
 Upstream: https://github.com/haskell/network-bsd
@@ -766,14 +766,14 @@ Estado SST: [ ]
 52. spectmorph lv2
 Paquete: spectmorph-lv2
 Repositorio: extra
-Versión: 0.6.1-2
+Versión: 0.6.1-3
 Arquitectura: x86_64
 Descripción: Analyze samples of musical instruments and combine them (morphing) - LV2 plugin
 Upstream: https://spectmorph.org/
 Licencia: LGPL-2.1-or-later
-Dependencias: gcc-libs, glibc, libspectmorph, lv2-host
+Dependencias: libgcc, libstdc++, glibc, libspectmorph, lv2-host
 Opcionales: spectmorph-instruments: for standard instruments
-Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, lv2, qt5-base
+Compilación: cairo, fftw, freetype2, glib2, glibc, jack, libao, libgcc, libglvnd, libsndfile, libstdc++, lv2, qt5-base
 Pruebas: lv2lint, python
 Proporciona: —
 Estado SST: [ ]

@@ -1,12 +1,12 @@
 1. adlplug lv2
 Paquete: adlplug-lv2
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for ADLMIDI with OPL3 chip emulation - LV2 plugin
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, libx11, libxext, lv2-host
+Dependencias: fmt, freetype2, glibc, libgcc, libstdc++, libx11, libxext, lv2-host
 Opcionales: —
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell filepath bytestring
 Paquete: haskell-filepath-bytestring
 Repositorio: extra
-Versión: 1.5.2.0.5-17
+Versión: 1.5.2.0.5-18
 Arquitectura: x86_64
 Descripción: Library for manipulating RawFilePaths in a cross platform way
 Upstream: https://hackage.haskell.org/package/filepath-bytestring
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell gtk strut
 Paquete: haskell-gtk-strut
 Repositorio: extra
-Versión: 0.1.4.2-1
+Versión: 0.1.4.2-2
 Arquitectura: x86_64
 Descripción: Library for creating strut windows with gi-gtk
 Upstream: https://github.com/IvanMalison/gtk-strut
@@ -193,7 +193,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell th lift
+14. haskell pcre2
+Paquete: haskell-pcre2
+Repositorio: extra
+Versión: 2.3.1-2
+Arquitectura: x86_64
+Descripción: Regular expressions via the PCRE2 C library
+Upstream: https://github.com/sjshuck/hs-pcre2#readme
+Licencia: Apache-2.0
+Dependencias: ghc-libs, pcre2, haskell-microlens
+Opcionales: —
+Compilación: ghc, haskell-microlens-platform, haskell-tasty, haskell-tasty-hunit
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+15. haskell th lift
 Paquete: haskell-th-lift
 Repositorio: extra
 Versión: 0.8.7-5
@@ -208,10 +223,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. haskell uri encode
+16. haskell uri encode
 Paquete: haskell-uri-encode
 Repositorio: extra
-Versión: 1.5.0.7-394
+Versión: 1.5.0.7-395
 Arquitectura: x86_64
 Descripción: Unicode aware uri-encoding
 Upstream: https://github.com/silkapp/uri-encode
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. hunspell es ec
+17. hunspell es ec
 Paquete: hunspell-es_ec
 Repositorio: extra
 Versión: 1:2.9-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: hunspell-dictionary
 Estado SST: [ ]
 
-17. hyprlauncher
+18. hyprlauncher
 Paquete: hyprlauncher
 Repositorio: extra
 Versión: 0.1.8-1
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. i3blocks
+19. i3blocks
 Paquete: i3blocks
 Repositorio: extra
 Versión: 1.5-5
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. intel metrics library
+20. intel metrics library
 Paquete: intel-metrics-library
 Repositorio: extra
 Versión: 1.0.257-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. jmol
+21. jmol
 Paquete: jmol
 Repositorio: extra
 Versión: 16.5.11-1
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. kdesu
+22. kdesu
 Paquete: kdesu
 Repositorio: extra
 Versión: 6.33.0-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. kodi addon screensaver asteroids
+23. kodi addon screensaver asteroids
 Paquete: kodi-addon-screensaver-asteroids
 Repositorio: extra
 Versión: 1:21.0.2-6
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. ksudoku
+24. ksudoku
 Paquete: ksudoku
 Repositorio: extra
 Versión: 26.12.0-1
@@ -343,22 +358,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. kylin wayland compositor
+25. kylin wayland compositor
 Paquete: kylin-wayland-compositor
 Repositorio: extra
-Versión: 1.3.2-3
+Versión: 1.3.3-1
 Arquitectura: x86_64
 Descripción: Wayland compositor and control tools for UKUI
 Upstream: https://gitee.com/openkylin/kylin-wayland-compositor
 Licencia: MIT, CC0-1.0, GPL-3.0-or-later, HPND-sell-variant, LGPL-2.1-or-later, MIT-CMU
-Dependencias: cairo, glib2, glibc, json-c, libdisplay-info, libdrm, libei, libepoxy, libglvnd, libinput, libjpeg-turbo, libpng, librsvg, libunwind, libxcb, libxkbcommon, mesa, openssl, pango, pixman, systemd-libs, wayland, wlroots0.20, libkywc
+Dependencias: cairo, glib2, glibc, json-c, libdrm, libei, libepoxy, libglvnd, libinput, libjpeg-turbo, libpipewire, libpng, librsvg, libunwind, libxcb, libxkbcommon, mesa, openssl, pango, pixman, systemd-libs, wayland, wlroots0.20, xcb-util-errors, xcb-util-wm, libkywc
 Opcionales: ukui-session-manager: UKUI session for the display manager entry, xdg-desktop-portal-wlcom: desktop portal integration, xorg-xwayland: X11 application support
 Compilación: git, hwdata, meson, scdoc, vulkan-headers, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. libbs2b
+26. libbs2b
 Paquete: libbs2b
 Repositorio: extra
 Versión: 3.1.0-11
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: libbs2b.so=0-64
 Estado SST: [ ]
 
-26. libdovi
+27. libdovi
 Paquete: libdovi
 Repositorio: extra
 Versión: 3.4.0-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libdovi.so=3-64
 Estado SST: [ ]
 
-27. linux lts
+28. linux lts
 Paquete: linux-lts
 Repositorio: core
 Versión: 6.18.70-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: KSMBD-MODULE, NTSYNC-MODULE, VIRTUALBOX-GUEST-MODULES, WIREGUARD-MODULE
 Estado SST: [ ]
 
-28. linuxdoc tools
+29. linuxdoc tools
 Paquete: linuxdoc-tools
 Repositorio: extra
 Versión: 0.9.86-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. mg
+30. mg
 Paquete: mg
 Repositorio: extra
 Versión: 20260719-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. msgpack cxx
+31. msgpack cxx
 Paquete: msgpack-cxx
 Repositorio: extra
 Versión: 8.0.0-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. nlohmann json
+32. nlohmann json
 Paquete: nlohmann-json
 Repositorio: extra
 Versión: 3.12.0-3
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. nodm
+33. nodm
 Paquete: nodm
 Repositorio: extra
 Versión: 0.13-4
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. nwg menu
+34. nwg menu
 Paquete: nwg-menu
 Repositorio: extra
 Versión: 0.1.9-3
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. obconf qt
+35. obconf qt
 Paquete: obconf-qt
 Repositorio: extra
 Versión: 0.16.6-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. ocrfeeder
+36. ocrfeeder
 Paquete: ocrfeeder
 Repositorio: extra
 Versión: 0.8.5-11
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. oo7
+37. oo7
 Paquete: oo7
 Repositorio: extra
 Versión: 0.7.3-2
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: org.freedesktop.secrets
 Estado SST: [ ]
 
-37. openmotif
+38. openmotif
 Paquete: openmotif
 Repositorio: extra
 Versión: 2.3.8-4
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. otf lilex
+39. otf lilex
 Paquete: otf-lilex
 Repositorio: extra
 Versión: 2.630-2
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: lilex-font
 Estado SST: [ ]
 
-39. pdfjs
+40. pdfjs
 Paquete: pdfjs
 Repositorio: extra
 Versión: 6.5.438-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. perl try tiny
+41. perl try tiny
 Paquete: perl-try-tiny
 Repositorio: extra
 Versión: 0.32-4
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. pipewire roc
+42. pipewire roc
 Paquete: pipewire-roc
 Repositorio: extra
 Versión: 1:1.6.12-1
@@ -613,7 +628,7 @@ Pruebas: desktop-file-utils, openal
 Proporciona: —
 Estado SST: [ ]
 
-42. python aioitertools
+43. python aioitertools
 Paquete: python-aioitertools
 Repositorio: extra
 Versión: 0.13.0-2
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python augeas
+44. python augeas
 Paquete: python-augeas
 Repositorio: extra
 Versión: 1.2.0-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. python cvxopt
+45. python cvxopt
 Paquete: python-cvxopt
 Repositorio: extra
 Versión: 1.3.3-1
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. python flake8 black
+46. python flake8 black
 Paquete: python-flake8-black
 Repositorio: extra
 Versión: 1:0.5.0-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. python potr
+47. python potr
 Paquete: python-potr
 Repositorio: extra
 Versión: 1.0.2-11
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. python pymad
+48. python pymad
 Paquete: python-pymad
 Repositorio: extra
 Versión: 0.11.3-4
@@ -703,7 +718,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-48. python sphinxcontrib htmlhelp
+49. python sphinxcontrib htmlhelp
 Paquete: python-sphinxcontrib-htmlhelp
 Repositorio: extra
 Versión: 2.1.0-5
@@ -718,7 +733,7 @@ Pruebas: python-html5lib, python-pytest, python-sphinx
 Proporciona: —
 Estado SST: [ ]
 
-49. python zipstream ng
+50. python zipstream ng
 Paquete: python-zipstream-ng
 Repositorio: extra
 Versión: 1.9.3-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: python-zipstream=1.9.3
 Estado SST: [ ]
 
-50. pyupgrade
+51. pyupgrade
 Paquete: pyupgrade
 Repositorio: extra
 Versión: 3.22.0-1
@@ -748,7 +763,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-51. qemu system s390x firmware
+52. qemu system s390x firmware
 Paquete: qemu-system-s390x-firmware
 Repositorio: extra
 Versión: 11.2.0-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. qt5 script
+53. qt5 script
 Paquete: qt5-script
 Repositorio: extra
 Versión: 5.15.19-4
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. quassel common
+54. quassel common
 Paquete: quassel-common
 Repositorio: extra
 Versión: 0.14.0-4
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. rasqal
+55. rasqal
 Paquete: rasqal
 Repositorio: extra
 Versión: 1:0.9.33-9
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: librasqal.so=3-64
 Estado SST: [ ]
 
-55. rhvoice voice victoria
+56. rhvoice voice victoria
 Paquete: rhvoice-voice-victoria
 Repositorio: extra
 Versión: 1.16.5-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. riscv64 elf newlib
+57. riscv64 elf newlib
 Paquete: riscv64-elf-newlib
 Repositorio: extra
 Versión: 4.6.0.20260123-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. river classic
+58. river classic
 Paquete: river-classic
 Repositorio: extra
 Versión: 0.3.18-1
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: wayland-compositor
 Estado SST: [ ]
 
-58. ruby climate control
+59. ruby climate control
 Paquete: ruby-climate_control
 Repositorio: extra
 Versión: 1.2.0-5
@@ -868,7 +883,7 @@ Pruebas: ruby-bundler
 Proporciona: —
 Estado SST: [ ]
 
-59. ruby websocket driver
+60. ruby websocket driver
 Paquete: ruby-websocket-driver
 Repositorio: extra
 Versión: 0.8.2-1
@@ -883,7 +898,7 @@ Pruebas: ruby-bundler, ruby-eventmachine, ruby-permessage_deflate, ruby-rake, ru
 Proporciona: —
 Estado SST: [ ]
 
-60. setbfree common
+61. setbfree common
 Paquete: setbfree-common
 Repositorio: extra
 Versión: 0.8.17-1
@@ -898,7 +913,7 @@ Pruebas: lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-61. shiboken6
+62. shiboken6
 Paquete: shiboken6
 Repositorio: extra
 Versión: 6.12.1-2
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. texlive doc
+63. texlive doc
 Paquete: texlive-doc
 Repositorio: extra
 Versión: 2026.1-1
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. tinygo
+64. tinygo
 Paquete: tinygo
 Repositorio: extra
 Versión: 0.43.0-1
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. ttf lato
+65. ttf lato
 Paquete: ttf-lato
 Repositorio: extra
 Versión: 2.015-6
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. ukui sni
+66. ukui sni
 Paquete: ukui-sni
 Repositorio: extra
 Versión: 4.24.0.1-1
@@ -973,7 +988,7 @@ Pruebas: breeze-icons, dbus, qt6-svg
 Proporciona: libukui-sni-host.so=1-64
 Estado SST: [ ]
 
-66. vulture
+67. vulture
 Paquete: vulture
 Repositorio: extra
 Versión: 2.16-1
@@ -988,7 +1003,7 @@ Pruebas: python-pytest, python-pint, python-pytest-cov
 Proporciona: —
 Estado SST: [ ]
 
-67. warzone2100
+68. warzone2100
 Paquete: warzone2100
 Repositorio: extra
 Versión: 4.7.0-13
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-68. xournalpp
+69. xournalpp
 Paquete: xournalpp
 Repositorio: extra
 Versión: 1.3.8-1
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-69. zabbix agent
+70. zabbix agent
 Paquete: zabbix-agent
 Repositorio: extra
 Versión: 8.0.0-1

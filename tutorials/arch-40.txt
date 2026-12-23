@@ -61,12 +61,12 @@ Estado SST: [ ]
 5. certbot dns cloudflare
 Paquete: certbot-dns-cloudflare
 Repositorio: extra
-Versión: 5.12.0-1
+Versión: 5.12.1-1
 Arquitectura: any
 Descripción: Cloudflare DNS Authenticator plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-dns-cloudflare
 Licencia: Apache-2.0
-Dependencias: certbot=5.12.0, python-acme=5.12.0, python-cloudflare
+Dependencias: certbot=5.12.1, python-acme=5.12.1, python-cloudflare
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
@@ -121,14 +121,14 @@ Estado SST: [ ]
 9. easytier core
 Paquete: easytier-core
 Repositorio: extra
-Versión: 2.6.4-9
+Versión: 2.7.2-1
 Arquitectura: x86_64
 Descripción: A simple, decentralized mesh VPN with WireGuard support - Core daemon
 Upstream: https://easytier.cn/
 Licencia: LGPL-3.0-only
-Dependencias: glibc, libgcc, zstd, openssl
+Dependencias: glibc, libgcc, zstd, jemalloc, openssl
 Opcionales: easytier-cli: Command-line interface, easytier-web: Web management interface
-Compilación: cargo, openssl, protobuf, rust-bindgen, sqlite, nodejs, pnpm
+Compilación: cargo, jemalloc, openssl, protobuf, rust-bindgen, sqlite, nodejs, pnpm
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell rvar
 Paquete: haskell-rvar
 Repositorio: extra
-Versión: 0.3.0.2-202
+Versión: 0.3.0.2-203
 Arquitectura: x86_64
 Descripción: Random Variables
 Upstream: https://github.com/haskell-numerics/random-fu
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell text zipper
 Paquete: haskell-text-zipper
 Repositorio: extra
-Versión: 0.13-207
+Versión: 0.13-208
 Arquitectura: x86_64
 Descripción: A text editor zipper library
 Upstream: https://github.com/jtdaugherty/text-zipper/
@@ -601,7 +601,7 @@ Estado SST: [ ]
 41. nextcloud app calendar
 Paquete: nextcloud-app-calendar
 Repositorio: extra
-Versión: 1:6.7.1-1
+Versión: 1:6.7.2-1
 Arquitectura: any
 Descripción: Calendar app for nextcloud
 Upstream: https://github.com/nextcloud/calendar/

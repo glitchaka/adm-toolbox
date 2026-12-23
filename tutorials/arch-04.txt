@@ -1,7 +1,7 @@
 1. agda
 Paquete: agda
 Repositorio: extra
-Versión: 2.8.0.2-48
+Versión: 2.8.0.2-49
 Arquitectura: x86_64
 Descripción: A dependently typed functional programming language and proof assistant
 Upstream: https://wiki.portal.chalmers.se/agda/
@@ -91,14 +91,14 @@ Estado SST: [ ]
 7. easytier cli
 Paquete: easytier-cli
 Repositorio: extra
-Versión: 2.6.4-9
+Versión: 2.7.2-1
 Arquitectura: x86_64
 Descripción: A simple, decentralized mesh VPN with WireGuard support - Command-line interface
 Upstream: https://easytier.cn/
 Licencia: LGPL-3.0-only
 Dependencias: glibc, libgcc, zstd
 Opcionales: easytier-core: for managing a local EasyTier instance
-Compilación: cargo, openssl, protobuf, rust-bindgen, sqlite, nodejs, pnpm
+Compilación: cargo, jemalloc, openssl, protobuf, rust-bindgen, sqlite, nodejs, pnpm
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -178,10 +178,25 @@ Pruebas: desktop-file-utils, openal
 Proporciona: —
 Estado SST: [ ]
 
-13. haskell cryptohash md5
+13. haskell casing
+Paquete: haskell-casing
+Repositorio: extra
+Versión: 0.1.4.1-2
+Arquitectura: x86_64
+Descripción: Convert between various source code casing conventions
+Upstream: https://github.com/tdammers/casing
+Licencia: MIT
+Dependencias: ghc-libs, haskell-split
+Opcionales: —
+Compilación: ghc, haskell-tasty, haskell-tasty-hunit
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+14. haskell cryptohash md5
 Paquete: haskell-cryptohash-md5
 Repositorio: extra
-Versión: 0.11.101.0-280
+Versión: 0.11.101.0-281
 Arquitectura: x86_64
 Descripción: Fast, pure and practical MD5 implementation
 Upstream: https://github.com/hvr/cryptohash-md5
@@ -193,10 +208,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell gi graphene
+15. haskell gi graphene
 Paquete: haskell-gi-graphene
 Repositorio: extra
-Versión: 1.0.9-7
+Versión: 1.0.9-8
 Arquitectura: x86_64
 Descripción: Graphene bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -208,10 +223,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. haskell mysql simple
+16. haskell mysql simple
 Paquete: haskell-mysql-simple
 Repositorio: extra
-Versión: 0.4.9-226
+Versión: 0.4.9-228
 Arquitectura: x86_64
 Descripción: A mid-level MySQL client library
 Upstream: https://github.com/paul-rouse/mysql-simple
@@ -223,7 +238,7 @@ Pruebas: mariadb
 Proporciona: —
 Estado SST: [ ]
 
-16. hugo
+17. hugo
 Paquete: hugo
 Repositorio: extra
 Versión: 0.172.4-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. kpty5
+18. kpty5
 Paquete: kpty5
 Repositorio: extra
 Versión: 5.116.0-2
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. lib32 nss
+19. lib32 nss
 Paquete: lib32-nss
 Repositorio: multilib
 Versión: 3.135-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. lib32 vulkan utility libraries
+20. lib32 vulkan utility libraries
 Paquete: lib32-vulkan-utility-libraries
 Repositorio: multilib
 Versión: 1.4.370.0-2
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. libantlr3c
+21. libantlr3c
 Paquete: libantlr3c
 Repositorio: extra
 Versión: 3.5.3-2
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. libgpod
+22. libgpod
 Paquete: libgpod
 Repositorio: extra
 Versión: 0.8.3-20
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: libgpod.so=4-64
 Estado SST: [ ]
 
-22. libphonenumber
+23. libphonenumber
 Paquete: libphonenumber
 Repositorio: extra
 Versión: 1:9.0.46-2
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: libgeocoding.so=9-64, libphonenumber.so=9-64
 Estado SST: [ ]
 
-23. libptytty
+24. libptytty
 Paquete: libptytty
 Repositorio: extra
 Versión: 2.0-6
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. libreoffice fresh sw tz
+25. libreoffice fresh sw tz
 Paquete: libreoffice-fresh-sw-tz
 Repositorio: extra
 Versión: 26.8.3-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libreoffice-sw-TZ, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-25. lxmusic
+26. lxmusic
 Paquete: lxmusic
 Repositorio: extra
 Versión: 0.4.8-3
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-26. mbelib
+27. mbelib
 Paquete: mbelib
 Repositorio: extra
 Versión: 1.3.0-4
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. nextcloud app contacts
+28. nextcloud app contacts
 Paquete: nextcloud-app-contacts
 Repositorio: extra
 Versión: 8.10.2-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. ogre
+29. ogre
 Paquete: ogre
 Repositorio: extra
 Versión: 14.6.4-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. perl curses
+30. perl curses
 Paquete: perl-curses
 Repositorio: extra
 Versión: 1.46-2
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. perl datetime timezone
+31. perl datetime timezone
 Paquete: perl-datetime-timezone
 Repositorio: extra
 Versión: 2.72-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. perl io all
+32. perl io all
 Paquete: perl-io-all
 Repositorio: extra
 Versión: 0.87-10
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. perl probe perl
+33. perl probe perl
 Paquete: perl-probe-perl
 Repositorio: extra
 Versión: 0.03-10
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. perl string crc32
+34. perl string crc32
 Paquete: perl-string-crc32
 Repositorio: extra
 Versión: 2.100-6
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl sub override
+35. perl sub override
 Paquete: perl-sub-override
 Repositorio: extra
 Versión: 0.12-3
@@ -508,7 +523,7 @@ Pruebas: perl-test-fatal
 Proporciona: —
 Estado SST: [ ]
 
-35. perl tie simple
+36. perl tie simple
 Paquete: perl-tie-simple
 Repositorio: extra
 Versión: 1.04-16
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. python libblockdev
+37. python libblockdev
 Paquete: python-libblockdev
 Repositorio: extra
 Versión: 3.6.0-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. python memcached
+38. python memcached
 Paquete: python-memcached
 Repositorio: extra
 Versión: 1.62-4
@@ -553,7 +568,7 @@ Pruebas: memcached, pifpaf, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-38. python motor
+39. python motor
 Paquete: python-motor
 Repositorio: extra
 Versión: 3.7.1-2
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. python sphinx autodoc typehints
+40. python sphinx autodoc typehints
 Paquete: python-sphinx-autodoc-typehints
 Repositorio: extra
 Versión: 3.17.12-1
@@ -583,7 +598,7 @@ Pruebas: python-pytest, python-sphobjinv, python-typing_extensions, python-annot
 Proporciona: —
 Estado SST: [ ]
 
-40. python watchdog
+41. python watchdog
 Paquete: python-watchdog
 Repositorio: extra
 Versión: 7.1.1-1
@@ -598,7 +613,7 @@ Pruebas: python-flaky, python-pytest, python-pytest-timeout, python-yaml
 Proporciona: —
 Estado SST: [ ]
 
-41. qrencode
+42. qrencode
 Paquete: qrencode
 Repositorio: extra
 Versión: 4.1.1-4
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. redo python
+43. redo python
 Paquete: redo-python
 Repositorio: extra
 Versión: 0.42.d-6
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: redo
 Estado SST: [ ]
 
-43. ruby mixlib shellout
+44. ruby mixlib shellout
 Paquete: ruby-mixlib-shellout
 Repositorio: extra
 Versión: 3.4.14-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. ruby test queue
+45. ruby test queue
 Paquete: ruby-test-queue
 Repositorio: extra
 Versión: 0.12.0-1
@@ -658,7 +673,7 @@ Pruebas: ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-45. shim
+46. shim
 Paquete: shim
 Repositorio: extra
 Versión: 16.1-1
@@ -673,7 +688,7 @@ Pruebas: efivar, xxd
 Proporciona: —
 Estado SST: [ ]
 
-46. skia sharp
+47. skia sharp
 Paquete: skia-sharp
 Repositorio: extra
 Versión: 4.153.1-1
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: libSkiaSharp.so=153.1.0-64
 Estado SST: [ ]
 
-47. soapyremote
+48. soapyremote
 Paquete: soapyremote
 Repositorio: extra
 Versión: 0.5.4-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. sqlsmith
+49. sqlsmith
 Paquete: sqlsmith
 Repositorio: extra
 Versión: 1.5-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. sse2neon
+50. sse2neon
 Paquete: sse2neon
 Repositorio: extra
 Versión: 1.9.1-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. syft
+51. syft
 Paquete: syft
 Repositorio: extra
 Versión: 1.57.2-1
@@ -748,22 +763,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. taskim
+52. taskim
 Paquete: taskim
 Repositorio: extra
-Versión: 0.3.0-1
+Versión: 0.3.0-2
 Arquitectura: x86_64
 Descripción: TUI Task Manager with vim-ish motions
 Upstream: https://github.com/RohanAdwankar/taskim
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. tinyproxy
+53. tinyproxy
 Paquete: tinyproxy
 Repositorio: extra
 Versión: 1.11.3-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. toastify
+54. toastify
 Paquete: toastify
 Repositorio: extra
 Versión: 0.5.4-2
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. toxic
+55. toxic
 Paquete: toxic
 Repositorio: extra
 Versión: 0.16.3-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. ueberzugpp
+56. ueberzugpp
 Paquete: ueberzugpp
 Repositorio: extra
 Versión: 2.9.10-3
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: ueberzug
 Estado SST: [ ]
 
-56. xfce4 genmon plugin
+57. xfce4 genmon plugin
 Paquete: xfce4-genmon-plugin
 Repositorio: extra
 Versión: 4.3.0-1

@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. gallery dl
 Paquete: gallery-dl
 Repositorio: extra
-Versión: 1.32.22-1
+Versión: 1.32.23-1
 Arquitectura: any
 Descripción: Command-line program to download image-galleries and collections from several image hosting sites
 Upstream: https://codeberg.org/mikf/gallery-dl
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. git credential gopass
 Paquete: git-credential-gopass
 Repositorio: extra
-Versión: 1.18.0-1
+Versión: 1.18.2-1
 Arquitectura: x86_64
 Descripción: git-credentials helper for gopass
 Upstream: https://github.com/gopasspw/git-credential-gopass
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell blaze markup
 Paquete: haskell-blaze-markup
 Repositorio: extra
-Versión: 0.8.3.0-191
+Versión: 0.8.3.0-192
 Arquitectura: x86_64
 Descripción: A blazingly fast markup combinator library for Haskell
 Upstream: https://jaspervdj.be/blaze
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell cipher aes128
 Paquete: haskell-cipher-aes128
 Repositorio: extra
-Versión: 0.7.0.6-15
+Versión: 0.7.0.6-16
 Arquitectura: x86_64
 Descripción: AES and common modes using AES-NI when available.
 Upstream: https://github.com/TomMD/cipher-aes128
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell hadrian
 Paquete: haskell-hadrian
 Repositorio: extra
-Versión: 0.1.0.0+9.6.7-80
+Versión: 0.1.0.0+9.6.7-82
 Arquitectura: x86_64
 Descripción: GHC build system
 Upstream: https://gitlab.haskell.org/ghc/ghc
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell hslua objectorientation
 Paquete: haskell-hslua-objectorientation
 Repositorio: extra
-Versión: 2.5.0-36
+Versión: 2.5.0-37
 Arquitectura: x86_64
 Descripción: Object orientation tools for HsLua
 Upstream: https://hslua.org/
@@ -541,12 +541,12 @@ Estado SST: [ ]
 37. python fastmcp
 Paquete: python-fastmcp
 Repositorio: extra
-Versión: 4.2.10-1
+Versión: 4.2.11-1
 Arquitectura: any
 Descripción: The fast, Pythonic way to build MCP servers and clients
 Upstream: https://github.com/PrefectHQ/fastmcp
 Licencia: Apache-2.0
-Dependencias: python, python-aiofile, python-anyio, python-cachetools, python-certifi, python-cyclopts, python-dotenv, python-email-validator, python-exceptiongroup, python-griffelib, python-httpx2, python-joserfc, python-jsonref, python-jsonschema, python-jsonschema-path, python-mcp, python-mcp-types, python-openapi-pydantic, python-opentelemetry-api, python-packaging, python-platformdirs, python-py-key-value-aio, python-pydantic, python-pydantic-settings, python-pyperclip, python-python-multipart, python-rich, python-starlette, python-typing_extensions, python-uncalled-for, python-watchfiles, python-websockets, python-yaml, uvicorn, python-fastmcp-slim
+Dependencias: python, python-aiofile, python-anyio, python-cachetools, python-certifi, python-cyclopts, python-dotenv, python-email-validator, python-exceptiongroup, python-griffelib, python-httpx2, python-joserfc, python-jsonref, python-jsonschema, python-jsonschema-path, python-mcp, python-mcp-types, python-openapi-pydantic, python-opentelemetry-api, python-packaging, python-platformdirs, python-py-key-value-aio, python-pydantic, python-pydantic-settings, python-pyperclip, python-python-multipart, python-rich, python-starlette, python-truststore, python-typing_extensions, python-uncalled-for, python-watchfiles, python-websockets, python-yaml, uvicorn, python-fastmcp-slim
 Opcionales: python-anthropic: Anthropic sampling handler, python-fastmcp-events: event streaming support, python-fastmcp-tasks: background task execution, python-google-genai: Google GenAI sampling handler, python-openai: OpenAI sampling handler, python-prefab-ui: MCP app interfaces, python-pydantic-monty: code-mode sandbox, uv: isolated environments for MCP servers
 Compilación: git, python-build, python-hatchling, python-installer, python-uv-dynamic-versioning, python-wheel
 Pruebas: jq, npm, python-anthropic, python-coverage, python-cryptography, python-dirty-equals, python-fastapi, python-google-genai, python-hypothesis, python-httpx, python-inline-snapshot, python-openai, python-opentelemetry-sdk, python-prefab-ui, python-psutil, python-pydantic-monty, python-pydocket, python-pyjwt, python-pytest, python-pytest-asyncio, python-pytest-env, python-pytest-examples, python-pytest-retry, python-pytest-timeout, python-standardwebhooks, uv, valkey
@@ -766,12 +766,12 @@ Estado SST: [ ]
 52. ttyper
 Paquete: ttyper
 Repositorio: extra
-Versión: 1.6.0-1
+Versión: 1.6.0-2
 Arquitectura: x86_64
 Descripción: Terminal-based typing test
 Upstream: https://github.com/max-niederman/ttyper
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —

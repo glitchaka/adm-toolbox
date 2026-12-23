@@ -1,12 +1,12 @@
 1. adlplug standalone
 Paquete: adlplug-standalone
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for ADLMIDI with OPL3 chip emulation - JACK standalone
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, hicolor-icon-theme, jack, liblo, libx11, libxext
+Dependencias: fmt, freetype2, glibc, hicolor-icon-theme, jack, libgcc, liblo, libstdc++, libx11, libxext
 Opcionales: new-session-manager: for session management
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. elm compiler
 Paquete: elm-compiler
 Repositorio: extra
-Versión: 0.19.1-93
+Versión: 0.19.1-95
 Arquitectura: x86_64
 Descripción: Compiler for Elm, a functional language for reliable web applications
 Upstream: https://elm-lang.org
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell doctest driver gen
 Paquete: haskell-doctest-driver-gen
 Repositorio: extra
-Versión: 0.3.0.8-189
+Versión: 0.3.0.8-190
 Arquitectura: x86_64
 Descripción: Generate driver file for doctest's cabal integration
 Upstream: https://github.com/Hexirp/doctest-driver-gen#readme
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. haskell hspec golden
 Paquete: haskell-hspec-golden
 Repositorio: extra
-Versión: 0.2.2.0-128
+Versión: 0.2.2.0-129
 Arquitectura: x86_64
 Descripción: Golden tests for hspec.
 Upstream: https://github.com/stackbuilders/hspec-golden
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. haskell summoner tui
 Paquete: haskell-summoner-tui
 Repositorio: extra
-Versión: 2.2.0.0-60
+Versión: 2.2.0.0-61
 Arquitectura: x86_64
 Descripción: Tool for scaffolding fully configured batteries-included production-level Haskell projects using TUI.
 Upstream: https://github.com/kowainik/summoner
@@ -661,7 +661,7 @@ Estado SST: [ ]
 45. pandoc crossref
 Paquete: pandoc-crossref
 Repositorio: extra
-Versión: 0.3.20-92
+Versión: 0.3.20-94
 Arquitectura: x86_64
 Descripción: Pandoc filter for cross-references
 Upstream: https://hackage.haskell.org/package/pandoc-crossref
@@ -751,7 +751,7 @@ Estado SST: [ ]
 51. python mcp types
 Paquete: python-mcp-types
 Repositorio: extra
-Versión: 2.4.0-1
+Versión: 2.4.1-1
 Arquitectura: any
 Descripción: Model Context Protocol wire types
 Upstream: https://github.com/modelcontextprotocol/python-sdk
@@ -1036,12 +1036,12 @@ Estado SST: [ ]
 70. ttysvr
 Paquete: ttysvr
 Repositorio: extra
-Versión: 0.3.4-1
+Versión: 0.3.4-2
 Arquitectura: x86_64
 Descripción: Screen saver for your terminal
 Upstream: https://github.com/cxreiff/ttysvr
 Licencia: MIT, Apache-2.0
-Dependencias: gcc-libs, alsa-lib, systemd-libs
+Dependencias: libgcc, alsa-lib, systemd-libs
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -1051,12 +1051,12 @@ Estado SST: [ ]
 71. vbindiff
 Paquete: vbindiff
 Repositorio: extra
-Versión: 3.0_beta5-3
+Versión: 3.0_beta5-4
 Arquitectura: x86_64
 Descripción: displays files in hexadecimal and ASCII (or EBCDIC) and highlight the differences between them
 Upstream: https://www.cjmweb.net/vbindiff/
 Licencia: GPL
-Dependencias: gcc-libs, ncurses
+Dependencias: libgcc, libstdc++, ncurses
 Opcionales: —
 Compilación: —
 Pruebas: —

@@ -46,14 +46,14 @@ Estado SST: [ ]
 4. distrho ports lv2
 Paquete: distrho-ports-lv2
 Repositorio: extra
-Versión: 2021.03.15-4
+Versión: 2021.03.15-6
 Arquitectura: x86_64
 Descripción: Linux audio plugins and LV2 ports - LV2 plugins
 Upstream: https://github.com/distrho/distrho-ports
 Licencia: GPL2, LGPL3
-Dependencias: alsa-lib, freetype2, gcc-libs, glibc, libglvnd, libx11, libxext, lv2-host
+Dependencias: alsa-lib, freetype2, glibc, libgcc, libglvnd, libstdc++, libx11, libxext, lv2-host
 Opcionales: —
-Compilación: alsa-lib, fftw, freetype2, git, libglvnd, libx11, libxcursor, libxext, lv2, meson
+Compilación: alsa-lib, fftw, freetype2, git, libgcc, libglvnd, libstdc++, libx11, libxcursor, libxext, lv2, meson
 Pruebas: kxstudio-lv2-extensions, lv2lint, xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell direct sqlite
 Paquete: haskell-direct-sqlite
 Repositorio: extra
-Versión: 2.3.29-185
+Versión: 2.3.29-186
 Arquitectura: x86_64
 Descripción: Low-level binding to SQLite3. Includes UTF8 and BLOB support.
 Upstream: https://github.com/IreneKnapp/direct-sqlite
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell persistent sqlite
 Paquete: haskell-persistent-sqlite
 Repositorio: extra
-Versión: 2.13.3.0-89
+Versión: 2.13.3.0-91
 Arquitectura: x86_64
 Descripción: Backend for the persistent library using sqlite3
 Upstream: https://www.yesodweb.com/book/persistent

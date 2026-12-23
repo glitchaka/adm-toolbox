@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell heapsize
 Paquete: haskell-heapsize
 Repositorio: extra
-Versión: 0.3.0.1-417
+Versión: 0.3.0.1-418
 Arquitectura: x86_64
 Descripción: Determine the size of runtime data structures
 Upstream: https://github.com/pepeiborra/heapsize.git
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell ipynb
 Paquete: haskell-ipynb
 Repositorio: extra
-Versión: 0.2-382
+Versión: 0.2-383
 Arquitectura: x86_64
 Descripción: Data structure for working with Jupyter notebooks (ipynb)
 Upstream: https://github.com/jgm/ipynb
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell validity
 Paquete: haskell-validity
 Repositorio: extra
-Versión: 0.12.2.0-9
+Versión: 0.12.2.0-10
 Arquitectura: x86_64
 Descripción: Validity typeclass
 Upstream: https://github.com/NorfairKing/validity
@@ -391,12 +391,12 @@ Estado SST: [ ]
 27. opnplug standalone
 Paquete: opnplug-standalone
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for OPNMIDI with OPN2 chip emulation - JACK standalone
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, hicolor-icon-theme, jack, liblo, libx11, libxext
+Dependencias: fmt, freetype2, glibc, hicolor-icon-theme, jack, libgcc, liblo, libstdc++, libx11, libxext
 Opcionales: new-session-manager: for session management
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -676,12 +676,12 @@ Estado SST: [ ]
 46. repro go
 Paquete: repro-go
 Repositorio: extra
-Versión: 0.1.1-1
+Versión: 0.1.1-2
 Arquitectura: x86_64
 Descripción: Reproducible Builds, Binary hardening, Debug symbols - Minimal Go build system
 Upstream: https://github.com/kpcyrd/repro-go
 Licencia: GPL-3.0-or-later
-Dependencias: gcc-libs, glibc, go
+Dependencias: libgcc, glibc, go
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -691,12 +691,12 @@ Estado SST: [ ]
 47. rustlings
 Paquete: rustlings
 Repositorio: extra
-Versión: 6.5.0-1
+Versión: 6.5.0-2
 Arquitectura: x86_64
 Descripción: Small exercises to get you used to reading and writing Rust code
 Upstream: https://github.com/rust-lang/rustlings
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —

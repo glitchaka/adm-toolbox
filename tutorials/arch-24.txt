@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. git annex
 Paquete: git-annex
 Repositorio: extra
-Versión: 10.20261026-69
+Versión: 10.20261026-71
 Arquitectura: x86_64
 Descripción: Manage files with git, without checking their contents into git
 Upstream: https://git-annex.branchable.com/
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. haskell binary conduit
 Paquete: haskell-binary-conduit
 Repositorio: extra
-Versión: 1.3.1-689
+Versión: 1.3.1-690
 Arquitectura: x86_64
 Descripción: Data serialization/deserialization conduit library
 Upstream: https://github.com/qnikst/binary-conduit/
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell gi gtk hs
 Paquete: haskell-gi-gtk-hs
 Repositorio: extra
-Versión: 0.3.19-23
+Versión: 0.3.19-24
 Arquitectura: x86_64
 Descripción: A wrapper for gi-gtk, adding a few more idiomatic API parts on top
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell semigroupoids
 Paquete: haskell-semigroupoids
 Repositorio: extra
-Versión: 6.0.2-95
+Versión: 6.0.2-97
 Arquitectura: x86_64
 Descripción: Semigroupoids: Category sans id
 Upstream: https://github.com/ekmett/semigroupoids
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell topograph
 Paquete: haskell-topograph
 Repositorio: extra
-Versión: 1.0.1-91
+Versión: 1.0.1-92
 Arquitectura: x86_64
 Descripción: Directed acyclic graphs
 Upstream: https://github.com/phadej/topograph
@@ -346,12 +346,12 @@ Estado SST: [ ]
 24. libspatialindex
 Paquete: libspatialindex
 Repositorio: extra
-Versión: 2.1.0-1
+Versión: 2.1.0-2
 Arquitectura: x86_64
 Descripción: Extensible framework that supports robust spatial indexing methods and sophisticated spatial queries
 Upstream: https://libspatialindex.github.io/
 Licencia: MIT
-Dependencias: gcc-libs
+Dependencias: libgcc, libstdc++
 Opcionales: —
 Compilación: git, cmake, ninja
 Pruebas: —

@@ -1,12 +1,12 @@
 1. adlplug vst
 Paquete: adlplug-vst
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for ADLMIDI with OPL3 chip emulation - VST plugin
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, libx11, libxext, vst-host
+Dependencias: fmt, freetype2, glibc, libgcc, libstdc++, libx11, libxext, vst-host
 Opcionales: —
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -46,12 +46,12 @@ Estado SST: [ ]
 4. base
 Paquete: base
 Repositorio: core
-Versión: 3-3
+Versión: 3-4
 Arquitectura: any
 Descripción: Minimal package set to define a basic Arch Linux installation
 Upstream: https://www.archlinux.org
 Licencia: GPL
-Dependencias: filesystem, gcc-libs, glibc, bash, coreutils, file, findutils, gawk, grep, procps-ng, sed, tar, gettext, pciutils, psmisc, shadow, util-linux, bzip2, gzip, xz, licenses, pacman, archlinux-keyring, systemd, systemd-sysvcompat, iputils, iproute2
+Dependencias: filesystem, libgcc, glibc, bash, coreutils, file, findutils, gawk, grep, procps-ng, sed, tar, gettext, pciutils, psmisc, shadow, util-linux, bzip2, gzip, xz, licenses, pacman, archlinux-keyring, systemd, systemd-sysvcompat, iputils, iproute2
 Opcionales: linux: bare metal support
 Compilación: —
 Pruebas: —
@@ -136,12 +136,12 @@ Estado SST: [ ]
 10. certbot dns google
 Paquete: certbot-dns-google
 Repositorio: extra
-Versión: 5.12.0-1
+Versión: 5.12.1-1
 Arquitectura: any
 Descripción: Google Cloud DNS Authenticator plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-dns-google
 Licencia: Apache-2.0
-Dependencias: certbot=5.12.0, python-acme=5.12.0, python-google-api-python-client, python-httplib2
+Dependencias: certbot=5.12.1, python-acme=5.12.1, python-google-api-python-client, python-httplib2
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
@@ -361,7 +361,7 @@ Estado SST: [ ]
 25. grafana
 Paquete: grafana
 Repositorio: extra
-Versión: 13.4.0-1
+Versión: 13.4.1-1
 Arquitectura: x86_64
 Descripción: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
 Upstream: https://grafana.com/
@@ -376,7 +376,7 @@ Estado SST: [ ]
 26. gram
 Paquete: gram
 Repositorio: extra
-Versión: 3.8.0-1
+Versión: 3.8.1-1
 Arquitectura: x86_64
 Descripción: A code editor for humanoid apes and grumpy toads
 Upstream: https://gram-editor.com
@@ -391,7 +391,7 @@ Estado SST: [ ]
 27. haskell html parse
 Paquete: haskell-html-parse
 Repositorio: extra
-Versión: 0.2.2.0-158
+Versión: 0.2.2.0-159
 Arquitectura: x86_64
 Descripción: A high-performance HTML tokenizer
 Upstream: https://github.com/bgamari/html-parse
@@ -406,7 +406,7 @@ Estado SST: [ ]
 28. haskell test framework leancheck
 Paquete: haskell-test-framework-leancheck
 Repositorio: extra
-Versión: 0.0.4-290
+Versión: 0.0.4-291
 Arquitectura: x86_64
 Descripción: LeanCheck support for test-framework
 Upstream: https://github.com/rudymatela/test-framework-leancheck
@@ -421,7 +421,7 @@ Estado SST: [ ]
 29. haskell th reify many
 Paquete: haskell-th-reify-many
 Repositorio: extra
-Versión: 0.1.10-286
+Versión: 0.1.10-287
 Arquitectura: x86_64
 Descripción: Recurseively reify template haskell datatype info
 Upstream: https://github.com/mgsloan/th-reify-many
@@ -571,14 +571,14 @@ Estado SST: [ ]
 39. new session manager
 Paquete: new-session-manager
 Repositorio: extra
-Versión: 1.6.1-3
+Versión: 1.6.1-4
 Arquitectura: x86_64
 Descripción: Audio session manager
 Upstream: https://github.com/jackaudio/new-session-manager
 Licencia: GPL3
-Dependencias: gcc-libs, glibc, libjack.so=0-64, liblo.so=7-64
+Dependencias: libgcc, libstdc++, glibc, libjack.so=0-64, liblo.so=7-64
 Opcionales: fltk: for nsm-legacy-gui
-Compilación: fltk, jack, liblo, meson
+Compilación: cairo, fltk, jack, liblo, meson
 Pruebas: —
 Proporciona: non-session-manager
 Estado SST: [ ]
@@ -661,12 +661,12 @@ Estado SST: [ ]
 45. opnplug vst
 Paquete: opnplug-vst
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for OPNMIDI with OPN2 chip emulation - VST plugin
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, libx11, libxext, vst-host
+Dependencias: fmt, freetype2, glibc, libgcc, libstdc++, libx11, libxext, vst-host
 Opcionales: —
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. python tensorflow opt cuda
 Paquete: python-tensorflow-opt-cuda
 Repositorio: extra
-Versión: 2.22.0-4
+Versión: 2.22.1-1
 Arquitectura: x86_64
 Descripción: Library for computation using data flow graphs for scalable machine learning (with CUDA and AVX CPU optimizations)
 Upstream: https://www.tensorflow.org/
@@ -931,7 +931,7 @@ Estado SST: [ ]
 63. ruby sass embedded
 Paquete: ruby-sass-embedded
 Repositorio: extra
-Versión: 2.1.0-1
+Versión: 2.2.0-1
 Arquitectura: any
 Descripción: Embedded Sass Host for Ruby
 Upstream: https://github.com/sass-contrib/sass-embedded-host-ruby
@@ -1066,7 +1066,7 @@ Estado SST: [ ]
 72. vulkan panfrost
 Paquete: vulkan-panfrost
 Repositorio: extra
-Versión: 1:26.3.2-2
+Versión: 1:26.3.3-1
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Mali GPUs
 Upstream: https://www.mesa3d.org/
@@ -1096,12 +1096,12 @@ Estado SST: [ ]
 74. xrt plugin amdxdna
 Paquete: xrt-plugin-amdxdna
 Repositorio: extra
-Versión: 1:2.21.75-2
+Versión: 1:2.21.75-3
 Arquitectura: x86_64
 Descripción: Runtime for AIE and FPGA based platforms
 Upstream: https://github.com/amd/xdna-driver
 Licencia: LicenseRef-AMD-Proprietary AND Apache-2.0
-Dependencias: glibc, gcc-libs, libdrm, xrt, jq
+Dependencias: glibc, libgcc, libstdc++, libdrm, xrt, jq
 Opcionales: —
 Compilación: git, awk, cmake, ninja, rapidjson, boost, python, pybind11, linux-headers, rocm-opencl-runtime
 Pruebas: —

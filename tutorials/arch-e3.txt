@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. erlang inets
 Paquete: erlang-inets
 Repositorio: extra
-Versión: 29.2-2
+Versión: 29.2.1-1
 Arquitectura: x86_64
 Descripción: A set of services such as a Web server and a HTTP client etc
 Upstream: https://erlang.org/
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. gamescope
 Paquete: gamescope
 Repositorio: extra
-Versión: 3.17.3-1
+Versión: 3.17.4-1
 Arquitectura: x86_64
 Descripción: SteamOS session compositing window manager
 Upstream: https://github.com/ValveSoftware/gamescope
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell hjsmin
 Paquete: haskell-hjsmin
 Repositorio: extra
-Versión: 0.2.1-168
+Versión: 0.2.1-169
 Arquitectura: x86_64
 Descripción: Haskell implementation of a javascript minifier
 Upstream: https://github.com/erikd/hjsmin
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell integer conversion
 Paquete: haskell-integer-conversion
 Repositorio: extra
-Versión: 0.1.1-134
+Versión: 0.1.1-135
 Arquitectura: x86_64
 Descripción: Conversion from strings to Integer
 Upstream: https://github.com/phadej/integer-conversion
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell syb
 Paquete: haskell-syb
 Repositorio: extra
-Versión: 0.7.4-68
+Versión: 0.7.4-70
 Arquitectura: x86_64
 Descripción: library for generic programming in Haskell
 Upstream: https://github.com/dreixel/syb
@@ -331,12 +331,12 @@ Estado SST: [ ]
 23. libupnpp
 Paquete: libupnpp
 Repositorio: extra
-Versión: 1.0.4-1
+Versión: 1.0.4-2
 Arquitectura: x86_64
 Descripción: A C++ wrapper for libupnp - used with upmpdcli or upplay
 Upstream: https://www.lesbonscomptes.com//upmpdcli/libupnpp-refdoc/libupnpp-ctl.html
 Licencia: LGPL-2.1-or-later
-Dependencias: glibc, gcc-libs, curl, expat, libnpupnp, libnpupnp.so=13-64
+Dependencias: glibc, libgcc, libstdc++, curl, expat, libnpupnp, libnpupnp.so=13-64
 Opcionales: —
 Compilación: meson
 Pruebas: —
@@ -601,7 +601,7 @@ Estado SST: [ ]
 41. postgrest
 Paquete: postgrest
 Repositorio: extra
-Versión: 11.0.0-8
+Versión: 11.0.1-4
 Arquitectura: x86_64
 Descripción: REST API for any Postgres database
 Upstream: https://github.com/begriffs/postgrest
@@ -691,7 +691,7 @@ Estado SST: [ ]
 47. python lzo
 Paquete: python-lzo
 Repositorio: extra
-Versión: 1.16-1
+Versión: 1.17-1
 Arquitectura: x86_64
 Descripción: Python bindings for the LZO data compression library
 Upstream: https://github.com/jd-boyd/python-lzo
@@ -841,12 +841,12 @@ Estado SST: [ ]
 57. sqlite dist
 Paquete: sqlite-dist
 Repositorio: extra
-Versión: 0.0.1.alpha.22-1
+Versión: 0.0.1.alpha.22-2
 Arquitectura: x86_64
 Descripción: CLI tool for packing and distributing pre-compiled SQLite extensions
 Upstream: https://github.com/asg017/sqlite-dist
 Licencia: MIT, Apache-2.0
-Dependencias: bzip2, gcc-libs, glibc, zstd
+Dependencias: bzip2, libgcc, glibc, zstd
 Opcionales: —
 Compilación: cargo, git
 Pruebas: —

@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell glib
 Paquete: haskell-glib
 Repositorio: extra
-Versión: 0.13.12.0-104
+Versión: 0.13.12.0-105
 Arquitectura: x86_64
 Descripción: Binding to the GLIB library for Gtk2Hs.
 Upstream: https://hackage.haskell.org/package/glib
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell oeis
 Paquete: haskell-oeis
 Repositorio: extra
-Versión: 0.3.10.2-122
+Versión: 0.3.10.2-123
 Arquitectura: x86_64
 Descripción: Interface to the Online Encyclopedia of Integer Sequences (OEIS)
 Upstream: https://github.com/niteria/oeis.git
@@ -166,14 +166,14 @@ Estado SST: [ ]
 12. iempluginsuite vst3
 Paquete: iempluginsuite-vst3
 Repositorio: extra
-Versión: 1.14.1-3
+Versión: 1.14.1-4
 Arquitectura: x86_64
 Descripción: Plug-in suite including Ambisonic plug-ins up to 7th order - VST3 plugins
 Upstream: https://plugins.iem.at
-Licencia: GPL3
-Dependencias: alsa-lib, fftw, freetype2, gcc-libs, glibc, libglvnd, libpng, libjpeg-turbo, vst3-host, zlib
+Licencia: GPL-3.0-or-later
+Dependencias: alsa-lib, fftw, freetype2, glibc, libgcc, libglvnd, libpng, libjpeg-turbo, libstdc++, vst3-host, zlib
 Opcionales: —
-Compilación: alsa-lib, cmake, fftw, freetype2, gcc-libs, gendesk, glibc, jack, juce, libglvnd, libjpeg-turbo, libpng, libx11, libxcursor, libxext, libxinerama, libxrandr, zlib
+Compilación: alsa-lib, cmake, fftw, freetype2, gendesk, git, glibc, jack, juce, libgcc, libglvnd, libjpeg-turbo, libpng, libstdc++, libx11, libxcursor, libxext, libxinerama, libxrandr, zlib
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

@@ -133,7 +133,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. gst plugin demucs
+10. ghcup
+Paquete: ghcup
+Repositorio: extra
+Versión: 0.2.7.1-2
+Arquitectura: x86_64
+Descripción: ghc toolchain installer
+Upstream: https://github.com/haskell/ghcup-hs
+Licencia: LGPL-3.0-only
+Dependencias: ghc-libs, dhall, haskell-aeson, haskell-aeson-pretty, haskell-ansi-terminal, haskell-async, haskell-attoparsec, haskell-base16-bytestring, haskell-brick, haskell-bz2, haskell-case-insensitive, haskell-casing, haskell-conduit, haskell-conduit-extra, haskell-cryptohash-sha256, haskell-disk-free-space, haskell-either, haskell-file-uri, haskell-filepattern, haskell-indexed-traversable, haskell-libarchive, haskell-megaparsec, haskell-optics, haskell-optparse-applicative, haskell-os-release, haskell-pretty-terminal, haskell-regex-posix, haskell-resourcet, haskell-retry, haskell-safe, haskell-safe-exceptions, haskell-scientific, haskell-split, haskell-strict-base, haskell-tagsoup, haskell-temporary, haskell-terminal-size, haskell-th-lift, haskell-unix-bytestring, haskell-unliftio-core, haskell-unordered-containers, haskell-uri-bytestring, haskell-utf8-string, haskell-variant, haskell-vector, haskell-versions, haskell-vty, haskell-witherable, haskell-word8, haskell-xz, haskell-yaml, haskell-zlib
+Opcionales: —
+Compilación: ghc, git, dhall-json, dhall-yaml, haskell-generic-arbitrary, haskell-hspec, haskell-hspec-discover, haskell-hspec-golden, haskell-hspec-golden-aeson, haskell-quickcheck, haskell-quickcheck-arbitrary-adt, haskell-tasty, haskell-tasty-hunit
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+11. gst plugin demucs
 Paquete: gst-plugin-demucs
 Repositorio: extra
 Versión: 0.15.4-3
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. gtkspellmm
+12. gtkspellmm
 Paquete: gtkspellmm
 Repositorio: extra
 Versión: 3.0.5-6
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. haskell data inttrie
+13. haskell data inttrie
 Paquete: haskell-data-inttrie
 Repositorio: extra
 Versión: 0.1.4-5
@@ -178,10 +193,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. haskell string interpolate
+14. haskell string interpolate
 Paquete: haskell-string-interpolate
 Repositorio: extra
-Versión: 0.3.4.0-221
+Versión: 0.3.4.0-222
 Arquitectura: x86_64
 Descripción: Haskell string/text/bytestring interpolation that just works
 Upstream: https://gitlab.com/williamyaoh/string-interpolate/blob/master/README.md
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. icon naming utils
+15. icon naming utils
 Paquete: icon-naming-utils
 Repositorio: extra
 Versión: 0.8.90-6
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. inn
+16. inn
 Paquete: inn
 Repositorio: extra
 Versión: 2.7.4-5
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. java batik
+17. java batik
 Paquete: java-batik
 Repositorio: extra
 Versión: 1.20-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. kfind
+18. kfind
 Paquete: kfind
 Repositorio: extra
 Versión: 26.12.0-1
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. kgeography
+19. kgeography
 Paquete: kgeography
 Repositorio: extra
 Versión: 26.12.0-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. labplot
+20. labplot
 Paquete: labplot
 Repositorio: extra
 Versión: 3.0.0-2
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. lib32 libpng
+21. lib32 libpng
 Paquete: lib32-libpng
 Repositorio: multilib
 Versión: 1.6.59-1
@@ -298,10 +313,10 @@ Pruebas: —
 Proporciona: libpng16.so=16-32
 Estado SST: [ ]
 
-21. lib32 vulkan intel
+22. lib32 vulkan intel
 Paquete: lib32-vulkan-intel
 Repositorio: multilib
-Versión: 1:26.3.2-2
+Versión: 1:26.3.3-1
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Intel GPUs - 32-bit
 Upstream: https://www.mesa3d.org/
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: lib32-vulkan-driver
 Estado SST: [ ]
 
-22. libdbi docs
+23. libdbi docs
 Paquete: libdbi-docs
 Repositorio: extra
 Versión: 0.9.0-8
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. libnitrokey
+24. libnitrokey
 Paquete: libnitrokey
 Repositorio: extra
 Versión: 3.8-4
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: libnitrokey.so=3-64
 Estado SST: [ ]
 
-24. libreoffice fresh sq
+25. libreoffice fresh sq
 Paquete: libreoffice-fresh-sq
 Repositorio: extra
 Versión: 26.8.3-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libreoffice-sq, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-25. linux firmware broadcom
+26. linux firmware broadcom
 Paquete: linux-firmware-broadcom
 Repositorio: core
 Versión: 20261124-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: linux-firmware-bnx2x
 Estado SST: [ ]
 
-26. linux firmware intel
+27. linux firmware intel
 Paquete: linux-firmware-intel
 Repositorio: core
 Versión: 20261124-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. lua lpeg patterns
+28. lua lpeg patterns
 Paquete: lua-lpeg-patterns
 Repositorio: extra
 Versión: 0.5-3
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. mariadb
+29. mariadb
 Paquete: mariadb
 Repositorio: extra
 Versión: 13.1.2-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: mariadb-server=13.1.2, mysql
 Estado SST: [ ]
 
-29. mediawriter
+30. mediawriter
 Paquete: mediawriter
 Repositorio: extra
 Versión: 5.3.2-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. ocaml
+31. ocaml
 Paquete: ocaml
 Repositorio: extra
 Versión: 5.5.2-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. openscad
+32. openscad
 Paquete: openscad
 Repositorio: extra
 Versión: 2021.01-23
@@ -463,7 +478,7 @@ Pruebas: cmake, python, xorg-server-xvfb, xorgproto
 Proporciona: —
 Estado SST: [ ]
 
-32. opensmtpd
+33. opensmtpd
 Paquete: opensmtpd
 Repositorio: extra
 Versión: 7.9.0p0-2
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: smtp-server, smtp-forwarder
 Estado SST: [ ]
 
-33. orca
+34. orca
 Paquete: orca
 Repositorio: extra
 Versión: 51.2-1
@@ -493,7 +508,7 @@ Pruebas: python-pytest, python-pytest-mock, xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-34. pantheon monitor
+35. pantheon monitor
 Paquete: pantheon-monitor
 Repositorio: extra
 Versión: 8.0.1-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl freezethaw
+36. perl freezethaw
 Paquete: perl-freezethaw
 Repositorio: extra
 Versión: 1.00-1
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. perl ical parser
+37. perl ical parser
 Paquete: perl-ical-parser
 Repositorio: extra
 Versión: 1.21-13
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. perl lingua en inflect
+38. perl lingua en inflect
 Paquete: perl-lingua-en-inflect
 Repositorio: extra
 Versión: 1.905-8
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. perl padwalker
+39. perl padwalker
 Paquete: perl-padwalker
 Repositorio: extra
 Versión: 2.5-8
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. picocom
+40. picocom
 Paquete: picocom
 Repositorio: extra
 Versión: 3.1-4
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. pngquant
+41. pngquant
 Paquete: pngquant
 Repositorio: extra
 Versión: 3.0.3-3
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. pulseaudio equalizer ladspa
+42. pulseaudio equalizer ladspa
 Paquete: pulseaudio-equalizer-ladspa
 Repositorio: extra
 Versión: 3.0.2-11
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python cupy rocm gfx12
+43. python cupy rocm gfx12
 Paquete: python-cupy-rocm-gfx12
 Repositorio: extra
 Versión: 14.3.0-1
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: python-cupy
 Estado SST: [ ]
 
-43. python formerly
+44. python formerly
 Paquete: python-formerly
 Repositorio: extra
 Versión: 0.1.0-1
@@ -643,7 +658,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python fs
+45. python fs
 Paquete: python-fs
 Repositorio: extra
 Versión: 2.4.16-6
@@ -658,7 +673,7 @@ Pruebas: python-pytest, fuse2, python-pyftpdlib, python-psutil, python-parameter
 Proporciona: —
 Estado SST: [ ]
 
-45. python guzzle sphinx theme
+46. python guzzle sphinx theme
 Paquete: python-guzzle-sphinx-theme
 Repositorio: extra
 Versión: 0.7.11-15
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. python keystone
+47. python keystone
 Paquete: python-keystone
 Repositorio: extra
 Versión: 0.9.2-9
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. python more itertools
+48. python more itertools
 Paquete: python-more-itertools
 Repositorio: extra
 Versión: 11.2.1-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python oyaml
+49. python oyaml
 Paquete: python-oyaml
 Repositorio: extra
 Versión: 1.1-4
@@ -718,7 +733,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-49. python pwntools
+50. python pwntools
 Paquete: python-pwntools
 Repositorio: extra
 Versión: 4.15.1-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. python pyls spyder
+51. python pyls spyder
 Paquete: python-pyls-spyder
 Repositorio: extra
 Versión: 0.4.0-8
@@ -748,7 +763,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-51. python pyreqwest
+52. python pyreqwest
 Paquete: python-pyreqwest
 Repositorio: extra
 Versión: 0.17.0-1
@@ -763,7 +778,7 @@ Pruebas: python-cryptography, python-dirty-equals, python-docker, python-granian
 Proporciona: —
 Estado SST: [ ]
 
-52. python pyudev
+53. python pyudev
 Paquete: python-pyudev
 Repositorio: extra
 Versión: 0.24.4-1
@@ -778,7 +793,7 @@ Pruebas: python-pytest, python-docutils, python-hypothesis, python-pip
 Proporciona: —
 Estado SST: [ ]
 
-53. qd
+54. qd
 Paquete: qd
 Repositorio: extra
 Versión: 2.3.24-2
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. qemu system microblaze firmware
+55. qemu system microblaze firmware
 Paquete: qemu-system-microblaze-firmware
 Repositorio: extra
 Versión: 11.2.0-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. qmk udev
+56. qmk udev
 Paquete: qmk-udev
 Repositorio: extra
 Versión: 0.1.23-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. ruby minitar
+57. ruby minitar
 Paquete: ruby-minitar
 Repositorio: extra
 Versión: 1.1.0-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. ruby net ftp
+58. ruby net ftp
 Paquete: ruby-net-ftp
 Repositorio: extra
 Versión: 0.3.9-1
@@ -853,7 +868,7 @@ Pruebas: ruby-bundler, ruby-rake, ruby-test-unit
 Proporciona: —
 Estado SST: [ ]
 
-58. sdedit
+59. sdedit
 Paquete: sdedit
 Repositorio: extra
 Versión: 4.2.1-2
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. sfizz ui
+60. sfizz ui
 Paquete: sfizz-ui
 Repositorio: extra
 Versión: 1.2.3-19
@@ -883,10 +898,10 @@ Pruebas: catch2-v2, lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-60. shellcheck
+61. shellcheck
 Paquete: shellcheck
 Repositorio: extra
-Versión: 0.12.0-8
+Versión: 0.12.0-9
 Arquitectura: x86_64
 Descripción: Shell script analysis tool
 Upstream: https://www.shellcheck.net
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. splint
+62. splint
 Paquete: splint
 Repositorio: extra
 Versión: 3.1.2.git20180129-4
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. ssh key confirmer
+63. ssh key confirmer
 Paquete: ssh-key-confirmer
 Repositorio: extra
 Versión: 0.1-4
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. systemd
+64. systemd
 Paquete: systemd
 Repositorio: core
 Versión: 262.3-1
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: nss-myhostname, systemd-tools=262.3, udev=262.3
 Estado SST: [ ]
 
-64. thunderbird i18n da
+65. thunderbird i18n da
 Paquete: thunderbird-i18n-da
 Repositorio: extra
 Versión: 162.0-1
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. thunderbird i18n ga ie
+66. thunderbird i18n ga ie
 Paquete: thunderbird-i18n-ga-ie
 Repositorio: extra
 Versión: 162.0-1
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. topology toolkit
+67. topology toolkit
 Paquete: topology-toolkit
 Repositorio: extra
 Versión: 1.4.0-5
@@ -988,7 +1003,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-67. ttf anonymouspro nerd
+68. ttf anonymouspro nerd
 Paquete: ttf-anonymouspro-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -1003,7 +1018,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-68. xorg server
+69. xorg server
 Paquete: xorg-server
 Repositorio: extra
 Versión: 26.1.0-4
@@ -1018,7 +1033,7 @@ Pruebas: —
 Proporciona: X-ABI-VIDEODRV_VERSION=28.0, X-ABI-XINPUT_VERSION=26.0, X-ABI-EXTENSION_VERSION=11.0, x-server
 Estado SST: [ ]
 
-69. xtensor
+70. xtensor
 Paquete: xtensor
 Repositorio: extra
 Versión: 0.27.1-1
@@ -1033,7 +1048,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-70. zabbix agent2
+71. zabbix agent2
 Paquete: zabbix-agent2
 Repositorio: extra
 Versión: 8.0.0-1
@@ -1048,7 +1063,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-71. zettlr
+72. zettlr
 Paquete: zettlr
 Repositorio: extra
 Versión: 4.11.1-1
@@ -1063,22 +1078,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-72. zfp
+73. zfp
 Paquete: zfp
 Repositorio: extra
-Versión: 1.0.1-5
+Versión: 1.0.1-6
 Arquitectura: x86_64
 Descripción: Compressed numerical arrays that support high-speed random access
 Upstream: https://computing.llnl.gov/projects/floating-point-compression
 Licencia: BSD
-Dependencias: glibc, gcc-libs
+Dependencias: glibc, libgcc, libgomp, libstdc++
 Opcionales: —
 Compilación: cmake, gcc-fortran, cython, python, python-numpy, python-setuptools
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-73. zk
+74. zk
 Paquete: zk
 Repositorio: extra
 Versión: 0.15.7-1

@@ -121,12 +121,12 @@ Estado SST: [ ]
 9. flac
 Paquete: flac
 Repositorio: extra
-Versión: 1.5.0-1
+Versión: 1.5.0-2
 Arquitectura: x86_64
 Descripción: Free Lossless Audio Codec
 Upstream: https://xiph.org/flac/
 Licencia: BSD-3-Clause, GPL-2.0-or-later
-Dependencias: glibc, gcc-libs, libogg
+Dependencias: glibc, libgcc, libogg, libstdc++
 Opcionales: —
 Compilación: cmake, doxygen, git, nasm, ninja, pandoc-cli
 Pruebas: —
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell bsb http chunked
 Paquete: haskell-bsb-http-chunked
 Repositorio: extra
-Versión: 0.0.0.4-576
+Versión: 0.0.0.4-577
 Arquitectura: x86_64
 Descripción: Chunked HTTP transfer encoding for bytestring builders
 Upstream: https://github.com/sjakobi/bsb-http-chunked
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell hls call hierarchy plugin
 Paquete: haskell-hls-call-hierarchy-plugin
 Repositorio: extra
-Versión: 2.5.0.0-17
+Versión: 2.5.0.0-20
 Arquitectura: x86_64
 Descripción: Call hierarchy plugin for Haskell Language Server
 Upstream: https://hackage.haskell.org/package/hls-call-hierarchy-plugin
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. ruby chef utils
 Paquete: ruby-chef-utils
 Repositorio: extra
-Versión: 19.5.25-1
+Versión: 19.5.30-1
 Arquitectura: any
 Descripción: Basic utility functions for Core Chef Infra development
 Upstream: https://github.com/chef/chef

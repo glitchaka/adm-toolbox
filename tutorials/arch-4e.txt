@@ -16,12 +16,12 @@ Estado SST: [ ]
 2. blas64
 Paquete: blas64
 Repositorio: extra
-Versión: 3.12.1-2
+Versión: 3.12.1-3
 Arquitectura: x86_64
 Descripción: Basic Linear Algebra Subprograms (64-bit integers)
 Upstream: https://www.netlib.org/lapack
 Licencia: custom
-Dependencias: gcc-libs, glibc
+Dependencias: glibc, libgcc, libgfortran
 Opcionales: —
 Compilación: cmake, git, doxygen, gcc-fortran, python
 Pruebas: —
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell checkers
 Paquete: haskell-checkers
 Repositorio: extra
-Versión: 0.6.0-337
+Versión: 0.6.0-338
 Arquitectura: x86_64
 Descripción: Check properties on standard classes and data structures
 Upstream: https://github.com/haskell-checkers/checkers
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell chimera
 Paquete: haskell-chimera
 Repositorio: extra
-Versión: 0.4.2.0-38
+Versión: 0.4.2.0-39
 Arquitectura: x86_64
 Descripción: Lazy infinite streams with O(1) indexing and applications for memoization
 Upstream: https://github.com/Bodigrim/chimera#readme
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell ghc lib parser ex
 Paquete: haskell-ghc-lib-parser-ex
 Repositorio: extra
-Versión: 9.6.0.2-82
+Versión: 9.6.0.2-83
 Arquitectura: x86_64
 Descripción: Algorithms on GHC parse trees
 Upstream: https://github.com/shayne-fletcher/ghc-lib-parser-ex
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell kvitable
 Paquete: haskell-kvitable
 Repositorio: extra
-Versión: 1.2.0.0-27
+Versión: 1.2.0.0-28
 Arquitectura: x86_64
 Descripción: Key/Value Indexed Table container and formatting library
 Upstream: https://github.com/kquick/kvitable
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell network control
 Paquete: haskell-network-control
 Repositorio: extra
-Versión: 0.1.7-20
+Versión: 0.1.7-21
 Arquitectura: x86_64
 Descripción: Library to control network protocols
 Upstream: https://hackage.haskell.org/package/network-control
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell resolv
 Paquete: haskell-resolv
 Repositorio: extra
-Versión: 0.2.0.3-112
+Versión: 0.2.0.3-113
 Arquitectura: x86_64
 Descripción: Domain Name Service (DNS) lookup via the libresolv standard library routines
 Upstream: https://github.com/hvr/resolv
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. obsidian
 Paquete: obsidian
 Repositorio: extra
-Versión: 1.15.1-1
+Versión: 1.16.2-1
 Arquitectura: x86_64
 Descripción: A powerful knowledge base that works on top of a local folder of plain text Markdown files
 Upstream: https://obsidian.md

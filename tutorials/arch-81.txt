@@ -91,14 +91,14 @@ Estado SST: [ ]
 7. distrho ports vst3
 Paquete: distrho-ports-vst3
 Repositorio: extra
-Versión: 2021.03.15-4
+Versión: 2021.03.15-6
 Arquitectura: x86_64
 Descripción: Linux audio plugins and LV2 ports - VST3 plugins
 Upstream: https://github.com/distrho/distrho-ports
 Licencia: GPL2, LGPL3
-Dependencias: freetype2, gcc-libs, glibc, libglvnd, vst3-host
+Dependencias: freetype2, glibc, libgcc, libglvnd, libstdc++, vst3-host
 Opcionales: —
-Compilación: alsa-lib, fftw, freetype2, git, libglvnd, libx11, libxcursor, libxext, lv2, meson
+Compilación: alsa-lib, fftw, freetype2, git, libgcc, libglvnd, libstdc++, libx11, libxcursor, libxext, lv2, meson
 Pruebas: kxstudio-lv2-extensions, lv2lint, xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell exact pi
 Paquete: haskell-exact-pi
 Repositorio: extra
-Versión: 0.5.1.0-53
+Versión: 0.5.1.0-54
 Arquitectura: x86_64
 Descripción: Exact rational multiples of pi (and integer powers of pi)
 Upstream: https://github.com/dmcclean/exact-pi/
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell gauge
 Paquete: haskell-gauge
 Repositorio: extra
-Versión: 0.2.5-404
+Versión: 0.2.5-405
 Arquitectura: x86_64
 Descripción: Small framework for performance measurement and analysis
 Upstream: https://github.com/vincenthz/hs-gauge
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell http common
 Paquete: haskell-http-common
 Repositorio: extra
-Versión: 0.8.3.4-359
+Versión: 0.8.3.4-360
 Arquitectura: x86_64
 Descripción: Common types for HTTP clients and servers
 Upstream: https://github.com/aesiniath/http-common
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell unliftio
 Paquete: haskell-unliftio
 Repositorio: extra
-Versión: 0.2.25.1-171
+Versión: 0.2.25.1-172
 Arquitectura: x86_64
 Descripción: The MonadUnliftIO typeclass for unlifting monads to IO (batteries included)
 Upstream: https://github.com/fpco/monad-unlift
@@ -406,12 +406,12 @@ Estado SST: [ ]
 28. opnplug lv2
 Paquete: opnplug-lv2
 Repositorio: extra
-Versión: 1.0.2-13
+Versión: 1.0.2-14
 Arquitectura: x86_64
 Descripción: FM synthesizer for OPNMIDI with OPN2 chip emulation - LV2 plugin
 Upstream: https://github.com/jpcima/ADLplug
 Licencia: BSL-1.0, GPL-2.0-or-later, GPL-3.0-only, LGPL-3.0-only, LGPL-2.1-only
-Dependencias: fmt, freetype2, gcc-libs, glibc, libx11, libxext, lv2-host
+Dependencias: fmt, freetype2, glibc, libgcc, libstdc++, libx11, libxext, lv2-host
 Opcionales: —
 Compilación: cmake, fmt, freetype2, jack, liblo, libxrandr, libxinerama, libxcursor
 Pruebas: —
@@ -646,14 +646,14 @@ Estado SST: [ ]
 44. vale
 Paquete: vale
 Repositorio: extra
-Versión: 3.32.0-1
+Versión: 3.33.1-1
 Arquitectura: x86_64
 Descripción: A markup-aware linter for prose built with speed and extensibility in mind
 Upstream: https://vale.sh
 Licencia: MIT
 Dependencias: glibc, libgcc, libstdc++
 Opcionales: —
-Compilación: go, zig
+Compilación: go, zig, binaryen
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

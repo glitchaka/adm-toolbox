@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell gi glib
 Paquete: haskell-gi-glib
 Repositorio: extra
-Versión: 2.0.31-7
+Versión: 2.0.31-8
 Arquitectura: x86_64
 Descripción: GLib bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell language glsl
 Paquete: haskell-language-glsl
 Repositorio: extra
-Versión: 0.3.0-33
+Versión: 0.3.0-34
 Arquitectura: x86_64
 Descripción: GLSL abstract syntax tree, parser, and pretty-printer
 Upstream: https://github.com/noteed/language-glsl
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell lifted async
 Paquete: haskell-lifted-async
 Repositorio: extra
-Versión: 0.11.0-330
+Versión: 0.11.0-334
 Arquitectura: x86_64
 Descripción: Run lifted IO operations asynchronously and wait for their results
 Upstream: https://github.com/maoe/lifted-async
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell list t
 Paquete: haskell-list-t
 Repositorio: extra
-Versión: 1.0.5.7-165
+Versión: 1.0.5.7-166
 Arquitectura: x86_64
 Descripción: ListT done right
 Upstream: https://github.com/nikita-volkov/list-t
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell reducers
 Paquete: haskell-reducers
 Repositorio: extra
-Versión: 3.12.5-206
+Versión: 3.12.5-207
 Arquitectura: x86_64
 Descripción: Semigroups, specialized containers and a general map/reduce framework
 Upstream: https://github.com/ekmett/reducers/
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell tasty silver
 Paquete: haskell-tasty-silver
 Repositorio: extra
-Versión: 3.3.2.1-110
+Versión: 3.3.2.1-111
 Arquitectura: x86_64
 Descripción: A fancy test runner, including support for golden tests
 Upstream: https://github.com/phile314/tasty-silver
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell trial
 Paquete: haskell-trial
 Repositorio: extra
-Versión: 0.0.0.0-7
+Versión: 0.0.0.0-8
 Arquitectura: x86_64
 Descripción: Trial Data Structure
 Upstream: https://github.com/kowainik/trial
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell vty unix
 Paquete: haskell-vty-unix
 Repositorio: extra
-Versión: 0.2.0.0-179
+Versión: 0.2.0.0-180
 Arquitectura: x86_64
 Descripción: Unix backend for Vty
 Upstream: https://github.com/jtdaugherty/vty-unix.git
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell xz
 Paquete: haskell-xz
 Repositorio: extra
-Versión: 5.6.3-1
+Versión: 5.6.3-2
 Arquitectura: x86_64
 Descripción: LZMA/XZ compression and decompression
 Upstream: https://github.com/hasufell/lzma-static
@@ -421,12 +421,12 @@ Estado SST: [ ]
 29. libaemu
 Paquete: libaemu
 Repositorio: extra
-Versión: 0.1.2-5
+Versión: 0.1.2-6
 Arquitectura: x86_64
 Descripción: This is an utility library for common functions used in the Android Emulator
 Upstream: https://android.googlesource.com/platform/hardware/google/aemu/
 Licencia: Apache-2.0
-Dependencias: glibc, gcc-libs
+Dependencias: glibc, libgcc, libstdc++
 Opcionales: —
 Compilación: cmake, git, clang
 Pruebas: —
@@ -436,12 +436,12 @@ Estado SST: [ ]
 30. libftdi compat
 Paquete: libftdi-compat
 Repositorio: extra
-Versión: 0.20-10
+Versión: 0.20-11
 Arquitectura: x86_64
 Descripción: A library to talk to FTDI chips
 Upstream: https://www.intra2net.com/en/developer/libftdi/download.php
 Licencia: GPL2, LGPL2.1
-Dependencias: libusb-compat, gcc-libs
+Dependencias: libusb-compat, libgcc, libstdc++
 Opcionales: —
 Compilación: boost
 Pruebas: —
@@ -961,12 +961,12 @@ Estado SST: [ ]
 65. voff
 Paquete: voff
 Repositorio: extra
-Versión: 0.1.1-1
+Versión: 0.1.1-2
 Arquitectura: x86_64
 Descripción: A workflow builder for coding agents
 Upstream: https://github.com/orhun/voff
 Licencia: MIT, Apache-2.0
-Dependencias: gcc-libs
+Dependencias: libgcc
 Opcionales: —
 Compilación: cargo
 Pruebas: —

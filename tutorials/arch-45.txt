@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. dhall bash
 Paquete: dhall-bash
 Repositorio: extra
-Versión: 1.0.41-308
+Versión: 1.0.41-309
 Arquitectura: x86_64
 Descripción: Compile Dhall to Bash
 Upstream: https://dhall-lang.org
@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. dhall docs
 Paquete: dhall-docs
 Repositorio: extra
-Versión: 1.0.12-301
+Versión: 1.0.12-302
 Arquitectura: x86_64
 Descripción: Generate HTML docs from a dhall package
 Upstream: https://github.com/dhall-lang/dhall-haskell/tree/master/dhall-docs
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell hls gadt plugin
 Paquete: haskell-hls-gadt-plugin
 Repositorio: extra
-Versión: 2.5.0.0-17
+Versión: 2.5.0.0-20
 Arquitectura: x86_64
 Descripción: Convert to GADT syntax plugin
 Upstream: https://github.com/haskell/haskell-language-server.git
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell mime mail
 Paquete: haskell-mime-mail
 Repositorio: extra
-Versión: 0.5.1-318
+Versión: 0.5.1-319
 Arquitectura: x86_64
 Descripción: Compose MIME email messages.
 Upstream: https://github.com/snoyberg/mime-mail
@@ -298,7 +298,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. ironbar
+21. haskell quickcheck arbitrary adt
+Paquete: haskell-quickcheck-arbitrary-adt
+Repositorio: extra
+Versión: 0.3.1.0-2
+Arquitectura: x86_64
+Descripción: Generic typeclasses for generating arbitrary ADTs
+Upstream: https://github.com/plow-technologies/quickcheck-arbitrary-adt#readme
+Licencia: BSD-3-Clause
+Dependencias: ghc-libs, haskell-quickcheck
+Opcionales: —
+Compilación: ghc, haskell-hspec, haskell-lens
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+22. ironbar
 Paquete: ironbar
 Repositorio: extra
 Versión: 0.19.1-2
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. jgmenu
+23. jgmenu
 Paquete: jgmenu
 Repositorio: extra
 Versión: 4.7.1-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. jre21 openjdk
+24. jre21 openjdk
 Paquete: jre21-openjdk
 Repositorio: extra
 Versión: 21.0.13.1.u2-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: java-runtime=21, java-runtime-openjdk=21, jre21-openjdk=21.0.13.1.u2-1, java-runtime-headless=21, java-runtime-headless-openjdk=21, jre21-openjdk-headless=21.0.13.1.u2-1
 Estado SST: [ ]
 
-24. lib32 pcre2
+25. lib32 pcre2
 Paquete: lib32-pcre2
 Repositorio: multilib
 Versión: 10.50-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libpcre2-8.so=0-32, libpcre2-16.so=0-32, libpcre2-32.so=0-32, libpcre2-posix.so=3-32
 Estado SST: [ ]
 
-25. lib32 pipewire jack
+26. lib32 pipewire jack
 Paquete: lib32-pipewire-jack
 Repositorio: multilib
 Versión: 1:1.6.12-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: lib32-jack, libjack.so=0-32, libjacknet.so=0-32, libjackserver.so=0-32
 Estado SST: [ ]
 
-26. libcmis
+27. libcmis
 Paquete: libcmis
 Repositorio: extra
 Versión: 0.6.3-2
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. libluv
+28. libluv
 Paquete: libluv
 Repositorio: extra
 Versión: 1.53.0.1-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. libpagemaker
+29. libpagemaker
 Paquete: libpagemaker
 Repositorio: extra
 Versión: 0.0.5-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. libuhd docs
+30. libuhd docs
 Paquete: libuhd-docs
 Repositorio: extra
 Versión: 4.11.0.0-5
@@ -433,7 +448,7 @@ Pruebas: python-requests
 Proporciona: —
 Estado SST: [ ]
 
-30. lua lanes
+31. lua lanes
 Paquete: lua-lanes
 Repositorio: extra
 Versión: 4.0.0-3
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. lua52 lpeg
+32. lua52 lpeg
 Paquete: lua52-lpeg
 Repositorio: extra
 Versión: 1.1.0-5
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. lua53 say
+33. lua53 say
 Paquete: lua53-say
 Repositorio: extra
 Versión: 1.4.1-3
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. ob xf vst3
+34. ob xf vst3
 Paquete: ob-xf-vst3
 Repositorio: extra
 Versión: 1.1.0-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. odin2 synthesizer standalone
+35. odin2 synthesizer standalone
 Paquete: odin2-synthesizer-standalone
 Repositorio: extra
 Versión: 2.4.2-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl datetime event recurrence
+36. perl datetime event recurrence
 Paquete: perl-datetime-event-recurrence
 Repositorio: extra
 Versión: 0.19-13
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. perl net telnet
+37. perl net telnet
 Paquete: perl-net-telnet
 Repositorio: extra
 Versión: 3.05-8
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. perl socket6
+38. perl socket6
 Paquete: perl-socket6
 Repositorio: extra
 Versión: 0.29-12
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. perl sub uplevel
+39. perl sub uplevel
 Paquete: perl-sub-uplevel
 Repositorio: extra
 Versión: 0.2800-5
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. python aiofiles
+40. python aiofiles
 Paquete: python-aiofiles
 Repositorio: extra
 Versión: 25.1.0-2
@@ -583,7 +598,7 @@ Pruebas: python-pytest-asyncio, python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-40. python calmjs parse
+41. python calmjs parse
 Paquete: python-calmjs.parse
 Repositorio: extra
 Versión: 1.3.4-2
@@ -598,7 +613,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-41. python gast
+42. python gast
 Paquete: python-gast
 Repositorio: extra
 Versión: 0.7.0-3
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python hjson
+43. python hjson
 Paquete: python-hjson
 Repositorio: extra
 Versión: 3.1.0-5
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. python jaraco path
+44. python jaraco path
 Paquete: python-jaraco.path
 Repositorio: extra
 Versión: 3.7.2-2
@@ -643,10 +658,10 @@ Pruebas: python-pytest-enabler, python-pytest-mypy
 Proporciona: —
 Estado SST: [ ]
 
-44. python langgraph
+45. python langgraph
 Paquete: python-langgraph
 Repositorio: extra
-Versión: 1.3.5-1
+Versión: 1.3.6-1
 Arquitectura: any
 Descripción: Building stateful, multi-actor applications with LLMs
 Upstream: https://github.com/langchain-ai/langgraph/tree/main/libs/langgraph
@@ -658,10 +673,10 @@ Pruebas: pifpaf, python-anyio, python-httpx, python-langgraph-checkpoint-postgre
 Proporciona: —
 Estado SST: [ ]
 
-45. python openstackclient
+46. python openstackclient
 Paquete: python-openstackclient
 Repositorio: extra
-Versión: 10.7.0-1
+Versión: 10.8.0-1
 Arquitectura: any
 Descripción: OpenStack Command-line Client
 Upstream: https://docs.openstack.org/python-openstackclient/latest/
@@ -673,7 +688,7 @@ Pruebas: python-ddt, python-fixtures, python-hacking, python-requests-mock, pyth
 Proporciona: —
 Estado SST: [ ]
 
-46. python poetry dynamic versioning
+47. python poetry dynamic versioning
 Paquete: python-poetry-dynamic-versioning
 Repositorio: extra
 Versión: 1.10.2-1
@@ -688,7 +703,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-47. python retrying
+48. python retrying
 Paquete: python-retrying
 Repositorio: extra
 Versión: 1.4.2-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python standard asynchat
+49. python standard asynchat
 Paquete: python-standard-asynchat
 Repositorio: extra
 Versión: 3.13.0-4
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: python-standard-asynchat, python-asynchat
 Estado SST: [ ]
 
-49. r
+50. r
 Paquete: r
 Repositorio: extra
 Versión: 4.6.2-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: r-kernsmooth=2.23.27, r-mass=7.3.66, r-matrix=1.7.6, r-base=4.6.2, r-boot=1.3.32, r-class=7.3.24, r-cluster=2.1.8.3, r-codetools=0.2.20, r-compiler=4.6.2, r-datasets=4.6.2, r-foreign=0.8.92, r-grdevices=4.6.2, r-graphics=4.6.2, r-grid=4.6.2, r-lattice=0.23.1, r-methods=4.6.2, r-mgcv=1.9.4, r-nlme=3.1.171, r-nnet=7.3.21, r-parallel=4.6.2, r-rpart=4.1.27, r-spatial=7.3.19, r-splines=4.6.2, r-stats=4.6.2, r-stats4=4.6.2, r-survival=3.8.12, r-tcltk=4.6.2, r-tools=4.6.2, r-translations=4.6.2, r-utils=4.6.2
 Estado SST: [ ]
 
-50. ruby ffi
+51. ruby ffi
 Paquete: ruby-ffi
 Repositorio: extra
 Versión: 1.17.4-1
@@ -748,7 +763,7 @@ Pruebas: ruby-bigdecimal
 Proporciona: —
 Estado SST: [ ]
 
-51. sad
+52. sad
 Paquete: sad
 Repositorio: extra
 Versión: 0.4.33-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. sensors applet
+53. sensors applet
 Paquete: sensors-applet
 Repositorio: extra
 Versión: 1:3.0.0-6
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. sha3sum
+54. sha3sum
 Paquete: sha3sum
 Repositorio: extra
 Versión: 1.2.5-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. sirocco
+55. sirocco
 Paquete: sirocco
 Repositorio: extra
 Versión: 2.1.1-2
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. tesseract data iku
+56. tesseract data iku
 Paquete: tesseract-data-iku
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-56. tpm2 pkcs11
+57. tpm2 pkcs11
 Paquete: tpm2-pkcs11
 Repositorio: extra
 Versión: 1.10.1-2
@@ -838,7 +853,7 @@ Pruebas: expect, iproute2, java-hamcrest, junit, libp11, opensc, openssh, python
 Proporciona: —
 Estado SST: [ ]
 
-57. ttf baekmuk
+58. ttf baekmuk
 Paquete: ttf-baekmuk
 Repositorio: extra
 Versión: 2.2-14
@@ -853,10 +868,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-58. vulkan intel
+59. vulkan intel
 Paquete: vulkan-intel
 Repositorio: extra
-Versión: 1:26.3.2-2
+Versión: 1:26.3.3-1
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Intel GPUs
 Upstream: https://www.mesa3d.org/
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: vulkan-driver
 Estado SST: [ ]
 
-59. yank
+60. yank
 Paquete: yank
 Repositorio: extra
 Versión: 1.4.0-1

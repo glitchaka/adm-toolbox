@@ -31,12 +31,12 @@ Estado SST: [ ]
 3. compiler rt21
 Paquete: compiler-rt21
 Repositorio: extra
-Versión: 21.1.8-1
+Versión: 21.1.8-2
 Arquitectura: x86_64
 Descripción: Compiler runtime libraries for clang 21
 Upstream: https://compiler-rt.llvm.org/
 Licencia: Apache-2.0 WITH LLVM-exception
-Dependencias: gcc-libs
+Dependencias: libgcc, libstdc++
 Opcionales: —
 Compilación: llvm21, cmake, ninja, python, lib32-gcc-libs
 Pruebas: —
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. haskell tasty hedgehog
 Paquete: haskell-tasty-hedgehog
 Repositorio: extra
-Versión: 1.4.0.2-483
+Versión: 1.4.0.2-485
 Arquitectura: x86_64
 Descripción: Integration for tasty and hedgehog
 Upstream: https://github.com/qfpl/tasty-hedgehog
@@ -361,12 +361,12 @@ Estado SST: [ ]
 25. openvkl
 Paquete: openvkl
 Repositorio: extra
-Versión: 2.0.2-1
+Versión: 2.0.2-2
 Arquitectura: x86_64
 Descripción: Intel® Open Volume Kernel Library
 Upstream: https://www.openvkl.org/
 Licencia: Apache-2.0
-Dependencias: embree, gcc-libs, glibc, onetbb, openvdb, rkcommon
+Dependencias: embree, libgcc, libstdc++, glibc, onetbb, openvdb, rkcommon
 Opcionales: —
 Compilación: boost, cmake, ispc
 Pruebas: —
@@ -841,7 +841,7 @@ Estado SST: [ ]
 57. wasmtime
 Paquete: wasmtime
 Repositorio: extra
-Versión: 52.0.0-1
+Versión: 52.0.1-1
 Arquitectura: x86_64
 Descripción: Standalone JIT-style runtime for WebAssembly, using Cranelift
 Upstream: https://github.com/bytecodealliance/wasmtime

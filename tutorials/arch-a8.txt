@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. gopass hibp
 Paquete: gopass-hibp
 Repositorio: extra
-Versión: 1.18.0-1
+Versión: 1.18.2-1
 Arquitectura: x86_64
 Descripción: haveibeenpwnd.com integration for gopass
 Upstream: https://github.com/gopasspw/gopass-hibp
@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. haskell commonmark extensions
 Paquete: haskell-commonmark-extensions
 Repositorio: extra
-Versión: 0.2.8-10
+Versión: 0.2.8-12
 Arquitectura: x86_64
 Descripción: Pure Haskell commonmark parser
 Upstream: https://github.com/jgm/commonmark-hs
@@ -103,10 +103,25 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. haskell generically
+8. haskell generic arbitrary
+Paquete: haskell-generic-arbitrary
+Repositorio: extra
+Versión: 1.0.1.2-2
+Arquitectura: x86_64
+Descripción: Generic implementation for QuickCheck's Arbitrary
+Upstream: https://github.com/typeable/generic-arbitrary#readme
+Licencia: MIT
+Dependencias: ghc-libs, haskell-quickcheck
+Opcionales: —
+Compilación: ghc, haskell-tasty, haskell-tasty-discover, haskell-tasty-hunit, haskell-tasty-quickcheck
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+9. haskell generically
 Paquete: haskell-generically
 Repositorio: extra
-Versión: 0.1.1-168
+Versión: 0.1.1-169
 Arquitectura: x86_64
 Descripción: Generically newtype to use with DerivingVia
 Upstream: https://github.com/haskell-compat/generically.git
@@ -118,10 +133,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. haskell rio
+10. haskell rio
 Paquete: haskell-rio
 Repositorio: extra
-Versión: 0.1.25.0-36
+Versión: 0.1.25.0-37
 Arquitectura: x86_64
 Descripción: A standard library for Haskell
 Upstream: https://github.com/commercialhaskell/rio
@@ -133,10 +148,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. haskell unicode show
+11. haskell unicode show
 Paquete: haskell-unicode-show
 Repositorio: extra
-Versión: 0.1.1.1-245
+Versión: 0.1.1.1-246
 Arquitectura: x86_64
 Descripción: Print and show in unicode
 Upstream: https://github.com/nushio3/unicode-show#readme
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. jsonrpc glib docs
+12. jsonrpc glib docs
 Paquete: jsonrpc-glib-docs
 Repositorio: extra
 Versión: 3.44.2-2
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. kcachegrind common
+13. kcachegrind common
 Paquete: kcachegrind-common
 Repositorio: extra
 Versión: 26.12.0-1
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. kparts5
+14. kparts5
 Paquete: kparts5
 Repositorio: extra
 Versión: 5.116.0-2
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. libblockdev dm
+15. libblockdev dm
 Paquete: libblockdev-dm
 Repositorio: extra
 Versión: 3.6.0-1
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: libbd_dm.so=3-64
 Estado SST: [ ]
 
-15. libcamera
+16. libcamera
 Paquete: libcamera
 Repositorio: extra
 Versión: 0.7.2-4
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: libcamera.so=0.7-64, libcamera-base.so=0.7-64
 Estado SST: [ ]
 
-16. libkysdk genai
+17. libkysdk genai
 Paquete: libkysdk-genai
 Repositorio: extra
 Versión: 1.2.0.4-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: libkysdk-genai-nlp.so=1-64, libkysdk-genai-vision.so=1-64
 Estado SST: [ ]
 
-17. libnetfilter queue
+18. libnetfilter queue
 Paquete: libnetfilter_queue
 Repositorio: extra
 Versión: 1.0.5-2
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. libpeas demos
+19. libpeas demos
 Paquete: libpeas-demos
 Repositorio: extra
 Versión: 1.38.1-2
@@ -268,7 +283,7 @@ Pruebas: xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-19. libtool
+20. libtool
 Paquete: libtool
 Repositorio: core
 Versión: 2.6.2-5
@@ -283,7 +298,7 @@ Pruebas: gcc-fortran
 Proporciona: libltdl=2.6.2, libtool-multilib=2.6.2
 Estado SST: [ ]
 
-20. llvm julia libs
+21. llvm julia libs
 Paquete: llvm-julia-libs
 Repositorio: extra
 Versión: 20.1.8.5-1
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. mhash
+22. mhash
 Paquete: mhash
 Repositorio: extra
 Versión: 0.9.9.9-7
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. mtxclient
+23. mtxclient
 Paquete: mtxclient
 Repositorio: extra
 Versión: 0.10.1-7
@@ -328,7 +343,7 @@ Pruebas: gmock, gtest
 Proporciona: libmatrix_client.so=0.10.1-64
 Estado SST: [ ]
 
-23. obs studio
+24. obs studio
 Paquete: obs-studio
 Repositorio: extra
 Versión: 33.0.3-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: obs-studio-plugin-browser=33.0.3
 Estado SST: [ ]
 
-24. openbao plugin auth aws
+25. openbao plugin auth aws
 Paquete: openbao-plugin-auth-aws
 Repositorio: extra
 Versión: 0.1.1-2
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. openh264
+26. openh264
 Paquete: openh264
 Repositorio: extra
 Versión: 2.7.0-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: libopenh264.so=8-64
 Estado SST: [ ]
 
-26. perl html scrubber
+27. perl html scrubber
 Paquete: perl-html-scrubber
 Repositorio: extra
 Versión: 0.19-8
@@ -388,7 +403,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. python flask migrate
+28. pgp dump
+Paquete: pgp-dump
+Repositorio: extra
+Versión: 0.2.0-1
+Arquitectura: x86_64
+Descripción: Shows what is inside OpenPGP data: keys, signatures and messages, armored or not
+Upstream: https://github.com/rpgp/cli
+Licencia: Apache-2.0 OR MIT
+Dependencias: glibc, libgcc
+Opcionales: —
+Compilación: rust
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+29. python flask migrate
 Paquete: python-flask-migrate
 Repositorio: extra
 Versión: 4.1.0-2
@@ -403,7 +433,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-28. python rcssmin
+30. python rcssmin
 Paquete: python-rcssmin
 Repositorio: extra
 Versión: 1.3.0-1
@@ -418,7 +448,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-29. python requests file
+31. python requests file
 Paquete: python-requests-file
 Repositorio: extra
 Versión: 2.1.0-3
@@ -433,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. python sgmllib3k
+32. python sgmllib3k
 Paquete: python-sgmllib3k
 Repositorio: extra
 Versión: 1.0.0-8
@@ -448,7 +478,7 @@ Pruebas: —
 Proporciona: python-sgmllib
 Estado SST: [ ]
 
-31. python sphinx prompt
+33. python sphinx prompt
 Paquete: python-sphinx-prompt
 Repositorio: extra
 Versión: 1.10.2-2
@@ -463,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. rhvoice voice zdenek
+34. rhvoice voice zdenek
 Paquete: rhvoice-voice-zdenek
 Repositorio: extra
 Versión: 1.16.5-1
@@ -478,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. ruby cucumber tag expressions
+35. ruby cucumber tag expressions
 Paquete: ruby-cucumber-tag-expressions
 Repositorio: extra
 Versión: 11.2.0-1
@@ -493,7 +523,7 @@ Pruebas: ruby-bundler
 Proporciona: —
 Estado SST: [ ]
 
-34. source highlight
+36. source highlight
 Paquete: source-highlight
 Repositorio: extra
 Versión: 3.1.9-19
@@ -508,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. svgcleaner
+37. svgcleaner
 Paquete: svgcleaner
 Repositorio: extra
 Versión: 0.9.5-5
@@ -523,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. systemctl tui
+38. systemctl tui
 Paquete: systemctl-tui
 Repositorio: extra
 Versión: 0.9.2-1
@@ -538,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. tesseract data fas
+39. tesseract data fas
 Paquete: tesseract-data-fas
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -553,7 +583,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-38. thunderbird i18n fr
+40. thunderbird i18n fr
 Paquete: thunderbird-i18n-fr
 Repositorio: extra
 Versión: 162.0-1
@@ -568,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. umu launcher
+41. umu launcher
 Paquete: umu-launcher
 Repositorio: multilib
 Versión: 1.4.4-1
@@ -583,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. vulkan html docs
+42. vulkan html docs
 Paquete: vulkan-html-docs
 Repositorio: extra
 Versión: 1:1.4.370-1
@@ -598,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. wp cli
+43. wp cli
 Paquete: wp-cli
 Repositorio: extra
 Versión: 3.0.1-1
@@ -613,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. xorg fonts alias 100dpi
+44. xorg fonts alias 100dpi
 Paquete: xorg-fonts-alias-100dpi
 Repositorio: extra
 Versión: 1.0.6-1
@@ -628,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. xorg fonts misc
+45. xorg fonts misc
 Paquete: xorg-fonts-misc
 Repositorio: extra
 Versión: 1.0.4-2
@@ -643,7 +673,7 @@ Pruebas: —
 Proporciona: font-misc-ethiopic, font-misc-meltho
 Estado SST: [ ]
 
-44. xorg xrandr
+46. xorg xrandr
 Paquete: xorg-xrandr
 Repositorio: extra
 Versión: 1.5.4-1

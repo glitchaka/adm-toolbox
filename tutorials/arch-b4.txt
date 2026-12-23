@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell aeson pretty
 Paquete: haskell-aeson-pretty
 Repositorio: extra
-Versión: 0.8.11-62
+Versión: 0.8.11-63
 Arquitectura: x86_64
 Descripción: JSON pretty-printing library and command-line tool.
 Upstream: https://github.com/informatikr/aeson-pretty
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell bytestring tree builder
 Paquete: haskell-bytestring-tree-builder
 Repositorio: extra
-Versión: 0.2.7.13-120
+Versión: 0.2.7.13-121
 Arquitectura: x86_64
 Descripción: A very efficient ByteString builder implementation based on the binary tree
 Upstream: https://github.com/nikita-volkov/bytestring-tree-builder
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell hunit
 Paquete: haskell-hunit
 Repositorio: extra
-Versión: 1.6.2.0-587
+Versión: 1.6.2.0-589
 Arquitectura: x86_64
 Descripción: A unit testing framework for Haskell
 Upstream: http://hunit.sourceforge.net/
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell network ip
 Paquete: haskell-network-ip
 Repositorio: extra
-Versión: 0.3.0.3-549
+Versión: 0.3.0.3-550
 Arquitectura: x86_64
 Descripción: Internet Protocol data structures
 Upstream: https://github.com/mvv/network-ip
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell some
 Paquete: haskell-some
 Repositorio: extra
-Versión: 1.0.6-151
+Versión: 1.0.6-152
 Arquitectura: x86_64
 Descripción: Existential type: Some
 Upstream: https://github.com/haskellari/some
@@ -496,12 +496,12 @@ Estado SST: [ ]
 34. power profiles daemon
 Paquete: power-profiles-daemon
 Repositorio: extra
-Versión: 0.30-1
+Versión: 0.30-2
 Arquitectura: x86_64
 Descripción: Makes power profiles handling available over D-Bus
 Upstream: https://gitlab.freedesktop.org/upower/power-profiles-daemon
 Licencia: GPL-3.0-only
-Dependencias: gcc-libs, glib2, glibc, libgudev, polkit, upower
+Dependencias: glib2, glibc, libgcc, libgudev, polkit, upower
 Opcionales: python-gobject: for powerprofilesctl
 Compilación: bash-completion, git, glib2-devel, python-argparse-manpage, python-shtab, meson
 Pruebas: python-dbusmock, python-isort, python-mccabe, umockdev

@@ -31,12 +31,12 @@ Estado SST: [ ]
 3. certbot apache
 Paquete: certbot-apache
 Repositorio: extra
-Versión: 5.12.0-1
+Versión: 5.12.1-1
 Arquitectura: any
 Descripción: Apache plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-apache
 Licencia: Apache-2.0
-Dependencias: certbot=5.12.0, python-acme=5.12.0, python-augeas
+Dependencias: certbot=5.12.1, python-acme=5.12.1, python-augeas
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: —
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell bin
 Paquete: haskell-bin
 Repositorio: extra
-Versión: 0.1.4.1-58
+Versión: 0.1.4.1-59
 Arquitectura: x86_64
 Descripción: Bin: binary natural numbers.
 Upstream: https://github.com/phadej/vec
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell input parsers
 Paquete: haskell-input-parsers
 Repositorio: extra
-Versión: 0.3.0.2-238
+Versión: 0.3.0.2-239
 Arquitectura: x86_64
 Descripción: Extension of the parsers library with more capability and efficiency
 Upstream: https://github.com/blamario/input-parsers
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell persistent mysql
 Paquete: haskell-persistent-mysql
 Repositorio: extra
-Versión: 2.13.1.5-247
+Versión: 2.13.1.5-250
 Arquitectura: x86_64
 Descripción: Backend for the persistent library using MySQL database server.
 Upstream: http://www.yesodweb.com/book/persistent
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell sockaddr
 Paquete: haskell-sockaddr
 Repositorio: extra
-Versión: 0.1.0-16
+Versión: 0.1.0-17
 Arquitectura: x86_64
 Descripción: Printing SockAddr
 Upstream: https://github.com/kazu-yamamoto/sockaddr
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell test framework
 Paquete: haskell-test-framework
 Repositorio: extra
-Versión: 0.8.2.3-291
+Versión: 0.8.2.3-295
 Arquitectura: x86_64
 Descripción: Framework for running and organising tests, with HUnit and QuickCheck support
 Upstream: https://github.com/haskell/test-framework
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell testcontainers postgresql
 Paquete: haskell-testcontainers-postgresql
 Repositorio: extra
-Versión: 0.2.0.1-10
+Versión: 0.2.0.1-11
 Arquitectura: x86_64
 Descripción: Testcontainers integration for PostgreSQL
 Upstream: https://github.com/nikita-volkov/testcontainers-postgresql
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell texmath
 Paquete: haskell-texmath
 Repositorio: extra
-Versión: 0.13.3.3-10
+Versión: 0.13.3.3-11
 Arquitectura: x86_64
 Descripción: Conversion between math formats.
 Upstream: https://github.com/jgm/texmath
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell text rope
 Paquete: haskell-text-rope
 Repositorio: extra
-Versión: 0.3-178
+Versión: 0.3-179
 Arquitectura: x86_64
 Descripción: Text lines and ropes
 Upstream: https://github.com/Bodigrim/text-rope
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell time compat
 Paquete: haskell-time-compat
 Repositorio: extra
-Versión: 1.9.9-201
+Versión: 1.9.9-204
 Arquitectura: x86_64
 Descripción: Compatibility package for time
 Upstream: https://github.com/phadej/time-compat
@@ -991,12 +991,12 @@ Estado SST: [ ]
 67. rshijack
 Paquete: rshijack
 Repositorio: extra
-Versión: 0.5.2-2
+Versión: 0.5.2-3
 Arquitectura: x86_64
 Descripción: TCP connection hijacker, rust rewrite of shijack
 Upstream: https://github.com/kpcyrd/rshijack
 Licencia: GPL-3.0-or-later
-Dependencias: gcc-libs, glibc
+Dependencias: libgcc, glibc
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -1051,12 +1051,12 @@ Estado SST: [ ]
 71. samply
 Paquete: samply
 Repositorio: extra
-Versión: 0.13.1-1
+Versión: 0.13.1-2
 Arquitectura: x86_64
 Descripción: A command-line sampling profiler for macOS and Linux
 Upstream: https://github.com/mstange/samply
-Licencia: Apache, MIT
-Dependencias: gcc-libs
+Licencia: Apache-2.0 OR MIT
+Dependencias: glibc, libgcc, sqlite3
 Opcionales: —
 Compilación: cargo
 Pruebas: —
@@ -1246,7 +1246,7 @@ Estado SST: [ ]
 84. vulkan asahi
 Paquete: vulkan-asahi
 Repositorio: extra
-Versión: 1:26.3.2-2
+Versión: 1:26.3.3-1
 Arquitectura: x86_64
 Descripción: Open-source Vulkan driver for Apple GPUs
 Upstream: https://www.mesa3d.org/

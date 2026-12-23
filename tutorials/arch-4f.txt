@@ -61,7 +61,7 @@ Estado SST: [ ]
 5. erlang wx
 Paquete: erlang-wx
 Repositorio: extra
-Versión: 29.2-2
+Versión: 29.2.1-1
 Arquitectura: x86_64
 Descripción: A library for wxWidgets support in Erlang
 Upstream: https://erlang.org/
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell hls stan plugin
 Paquete: haskell-hls-stan-plugin
 Repositorio: extra
-Versión: 2.5.0.0-17
+Versión: 2.5.0.0-20
 Arquitectura: x86_64
 Descripción: Stan integration plugin with Haskell Language Server
 Upstream: https://hackage.haskell.org/package/hls-stan-plugin
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell hspec
 Paquete: haskell-hspec
 Repositorio: extra
-Versión: 2.11.10-74
+Versión: 2.11.10-77
 Arquitectura: x86_64
 Descripción: A Testing Framework for Haskell
 Upstream: https://hspec.github.io/
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell xml hamlet
 Paquete: haskell-xml-hamlet
 Repositorio: extra
-Versión: 0.5.0.3-120
+Versión: 0.5.0.3-121
 Arquitectura: x86_64
 Descripción: Hamlet-style quasiquoter for XML content
 Upstream: http://www.yesodweb.com/
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. linux rt lts docs
 Paquete: linux-rt-lts-docs
 Repositorio: extra
-Versión: 6.18.70.rt10.arch1-1
+Versión: 6.18.71.rt10.arch1-1
 Arquitectura: x86_64
 Descripción: Documentation for the Linux RT LTS kernel
 Upstream: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt-lts
@@ -451,14 +451,14 @@ Estado SST: [ ]
 31. python tlsh
 Paquete: python-tlsh
 Repositorio: extra
-Versión: 4.12.0-2
+Versión: 4.12.0-3
 Arquitectura: x86_64
 Descripción: Fuzzy matching library that generates a hash value which can be used for similarity comparisons
 Upstream: https://github.com/trendmicro/tlsh
 Licencia: Apache-2.0
-Dependencias: python, glibc, gcc-libs
+Dependencias: python, glibc, libgcc, libstdc++
 Opcionales: —
-Compilación: cmake, python, gcc-libs, python-build, python-installer, python-setuptools, python-wheel
+Compilación: cmake, python, libgcc, libstdc++, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

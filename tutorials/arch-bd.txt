@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell aeson warning parser
 Paquete: haskell-aeson-warning-parser
 Repositorio: extra
-Versión: 0.1.1-192
+Versión: 0.1.1-193
 Arquitectura: x86_64
 Descripción: Library providing JSON parser that warns about unexpected fields in objects.
 Upstream: https://github.com/commercialhaskell/aeson-warning-parser#readme
@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. haskell alfred margaret
 Paquete: haskell-alfred-margaret
 Repositorio: extra
-Versión: 2.1.1.1-8
+Versión: 2.1.1.1-9
 Arquitectura: x86_64
 Descripción: Fast Aho-Corasick string searching
 Upstream: https://github.com/channable/alfred-margaret
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell citeproc
 Paquete: haskell-citeproc
 Repositorio: extra
-Versión: 0.14.2.1-8
+Versión: 0.14.2.1-9
 Arquitectura: x86_64
 Descripción: Generates citations and bibliography from CSL styles.
 Upstream: https://github.com/jgm/citeproc
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell hstringtemplate
 Paquete: haskell-hstringtemplate
 Repositorio: extra
-Versión: 0.8.8-228
+Versión: 0.8.8-229
 Arquitectura: x86_64
 Descripción: StringTemplate implementation in Haskell.
 Upstream: http://hub.darcs.net/sterlingclover/hstringtemplate
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell jira wiki markup
 Paquete: haskell-jira-wiki-markup
 Repositorio: extra
-Versión: 1.5.1-201
+Versión: 1.5.1-202
 Arquitectura: x86_64
 Descripción: Handle Jira wiki markup
 Upstream: https://github.com/tarleb/jira-wiki-markup
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell pandoc server
 Paquete: haskell-pandoc-server
 Repositorio: extra
-Versión: 0.1.5-2
+Versión: 0.1.5-5
 Arquitectura: x86_64
 Descripción: Pandoc document conversion as an HTTP servant-server
 Upstream: https://pandoc.org
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell temporary
 Paquete: haskell-temporary
 Repositorio: extra
-Versión: 1.3-1134
+Versión: 1.3-1136
 Arquitectura: x86_64
 Descripción: Portable temporary file and directory support
 Upstream: https://www.github.com/batterseapower/temporary
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell wl pprint terminfo
 Paquete: haskell-wl-pprint-terminfo
 Repositorio: extra
-Versión: 3.7.1.4-641
+Versión: 3.7.1.4-642
 Arquitectura: x86_64
 Descripción: A color pretty printer with terminfo support
 Upstream: https://github.com/ekmett/wl-pprint-terminfo/
@@ -751,7 +751,7 @@ Estado SST: [ ]
 51. python openai
 Paquete: python-openai
 Repositorio: extra
-Versión: 3.22.1-1
+Versión: 3.23.0-1
 Arquitectura: any
 Descripción: Python client library for the OpenAI API
 Upstream: https://github.com/openai/openai-python
@@ -759,7 +759,7 @@ Licencia: Apache-2.0, BSD-3-Clause
 Dependencias: python, python-anyio, python-h2, python-httpx2, python-jiter, python-pydantic, python-pydantic-core, python-sniffio, python-typing_extensions
 Opcionales: python-aiohttp: Use aiohttp as HTTP backend, python-httpx: Compatibility with legacy custom HTTP clients, python-numpy: Datalib support, python-pandas: Datalib support, python-websockets: Realtime support, python-botocore: AWS Bedrock OpenAI-compatible API support
 Compilación: git, python-build, python-hatchling, python-installer, python-wheel
-Pruebas: curl, nodejs-lts-krypton, procps-ng, python-dirty-equals, python-aiohttp, python-inline-snapshot, python-nest-asyncio, python-packaging, python-pytest, python-pytest-asyncio, python-pytest-xdist, python-rich, python-botocore, python-websockets, unzip
+Pruebas: curl, nodejs-lts-krypton, procps-ng, python-dirty-equals, python-aiohttp, python-inline-snapshot, python-nest-asyncio, python-packaging, python-pytest, python-pytest-asyncio, python-pytest-xdist, python-rich, python-botocore, python-trio, python-websockets, unzip
 Proporciona: —
 Estado SST: [ ]
 

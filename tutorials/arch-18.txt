@@ -61,12 +61,12 @@ Estado SST: [ ]
 5. certbot dns ovh
 Paquete: certbot-dns-ovh
 Repositorio: extra
-Versión: 5.12.0-1
+Versión: 5.12.1-1
 Arquitectura: any
 Descripción: OVH DNS Authenticator plugin for Certbot
 Upstream: https://pypi.python.org/pypi/certbot-dns-ovh
 Licencia: Apache-2.0
-Dependencias: certbot=5.12.0, python-acme=5.12.0, dns-lexicon
+Dependencias: certbot=5.12.1, python-acme=5.12.1, dns-lexicon
 Opcionales: —
 Compilación: git, python-build, python-installer, python-setuptools, python-wheel
 Pruebas: python-pytest
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. deepin file manager
 Paquete: deepin-file-manager
 Repositorio: extra
-Versión: 1:6.5.76-1
+Versión: 1:6.5.77-1
 Arquitectura: x86_64
 Descripción: Deepin File Manager
 Upstream: https://github.com/linuxdeepin/dde-file-manager
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell cborg json
 Paquete: haskell-cborg-json
 Repositorio: extra
-Versión: 0.2.7.0-7
+Versión: 0.2.7.0-8
 Arquitectura: x86_64
 Descripción: A library for encoding JSON as CBOR
 Upstream: https://github.com/well-typed/cborg-json
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell gi pango
 Paquete: haskell-gi-pango
 Repositorio: extra
-Versión: 1.0.32-7
+Versión: 1.0.32-8
 Arquitectura: x86_64
 Descripción: Pango bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell gridtables
 Paquete: haskell-gridtables
 Repositorio: extra
-Versión: 0.1.1.1-13
+Versión: 0.1.1.1-15
 Arquitectura: x86_64
 Descripción: Parser for reStructuredText-style grid tables
 Upstream: https://github.com/tarleb/gridtables
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell src
 Paquete: haskell-src
 Repositorio: extra
-Versión: 1.0.4.2-100
+Versión: 1.0.4.2-101
 Arquitectura: x86_64
 Descripción: Support for manipulating Haskell source code
 Upstream: https://github.com/haskell-pkg-janitors/haskell-src.git
@@ -796,7 +796,7 @@ Estado SST: [ ]
 54. python langcodes
 Paquete: python-langcodes
 Repositorio: extra
-Versión: 3.5.1-1
+Versión: 3.5.2-1
 Arquitectura: any
 Descripción: Tools for labeling human languages with IETF language tags
 Upstream: https://github.com/georgkrause/langcodes
@@ -991,14 +991,14 @@ Estado SST: [ ]
 67. telegram desktop
 Paquete: telegram-desktop
 Repositorio: extra
-Versión: 7.5.3-1
+Versión: 7.5.4-1
 Arquitectura: x86_64
 Descripción: Official Telegram Desktop client
 Upstream: https://desktop.telegram.org/
 Licencia: GPL-3.0-or-later WITH OpenSSL-exception
 Dependencias: abseil-cpp, cairo, ffmpeg, fontconfig, glib2, glibc, hicolor-icon-theme, hunspell, kcoreaddons, libavif, libdispatch, libdrm, libfido2, libgcc, libheif, libjpeg-turbo, libjxl, libpipewire, libsrtp, libstdc++, libvpx, libx11, libxcb, libxcomposite, libxdamage, libxext, libxfixes, libxkbcommon, libxrandr, libxtst, lz4, minizip, openal, openh264, openssl, opus, pango, pipewire, qrcodegencpp-cmake, qt6-base, qt6-declarative, qt6-imageformats, qt6-svg, qt6-wayland, rnnoise, ttf-opensans, xxhash, zlib
 Opcionales: crow-translate: translation provider, enchant: system spellcheck dictionaries support, geoclue: geoinformation support, webkit2gtk-4.1: embedded browser features provided by webkit2gtk-4.1 (gtk3), webkitgtk-6.0: embedded browser features provided by webkitgtk-6.0 (gtk4), xdg-desktop-portal: desktop integration
-Compilación: boost, boost-libs, cargo, cmake, git, glib2-devel, gobject-introspection, gperf, libepoxy, libva, microsoft-gsl, ninja, protobuf, python, qt6-shadertools, range-v3, tl-expected, vulkan-headers, yasm
+Compilación: boost, cargo, cmake, git, glib2-devel, gobject-introspection, gperf, libepoxy, libva, microsoft-gsl, ninja, protobuf, python, qt6-shadertools, range-v3, tl-expected, vulkan-headers, yasm
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

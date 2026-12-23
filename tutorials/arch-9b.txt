@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell bzlib
 Paquete: haskell-bzlib
 Repositorio: extra
-Versión: 0.5.3.0-37
+Versión: 0.5.3.0-38
 Arquitectura: x86_64
 Descripción: Compression and decompression in the bzip2 format
 Upstream: https://github.com/haskell/bzlib
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell pantry
 Paquete: haskell-pantry
 Repositorio: extra
-Versión: 0.11.1-20
+Versión: 0.11.1-22
 Arquitectura: x86_64
 Descripción: Content addressable Haskell package management
 Upstream: https://github.com/commercialhaskell/pantry
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell pointed
 Paquete: haskell-pointed
 Repositorio: extra
-Versión: 5.0.5-210
+Versión: 5.0.5-211
 Arquitectura: x86_64
 Descripción: Pointed and copointed data
 Upstream: https://github.com/ekmett/pointed/
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. meson
 Paquete: meson
 Repositorio: extra
-Versión: 1.13.0-1
+Versión: 1.13.1-1
 Arquitectura: any
 Descripción: High productivity build system
 Upstream: https://mesonbuild.com/
@@ -661,12 +661,12 @@ Estado SST: [ ]
 45. stk
 Paquete: stk
 Repositorio: extra
-Versión: 5.0.1-4
+Versión: 5.0.1-5
 Arquitectura: x86_64
 Descripción: The Synthesis ToolKit in C++
 Upstream: https://ccrma.stanford.edu/software/stk/
 Licencia: MIT
-Dependencias: alsa-lib, libasound.so=2-64, gcc-libs, glibc, jack, libjack.so=0-64
+Dependencias: alsa-lib, libasound.so=2-64, libgcc, libstdc++, glibc, jack, libjack.so=0-64
 Opcionales: stk-docs: for documentation, tk: for demos and samples
 Compilación: alsa-lib, doxygen, glibc, jack, libgcc
 Pruebas: —
