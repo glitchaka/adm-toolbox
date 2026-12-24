@@ -61,14 +61,14 @@ Estado SST: [ ]
 5. deepin session ui
 Paquete: deepin-session-ui
 Repositorio: extra
-Versión: 6.0.53-1
+Versión: 6.1.0-1
 Arquitectura: x86_64
 Descripción: Deepin desktop-environment - Session UI module
 Upstream: https://github.com/linuxdeepin/dde-session-ui
 Licencia: CC0-1.0, GPL-3.0-or-later
-Dependencias: deepin-daemon, deepin-wallpapers, deepin-pw-check, dtk6core, dtk6gui, dtk6widget, glib2, libxext, libxrandr, qt6-base, qt6-svg, systemd-libs, xcb-util-wm, libxcrypt, glibc, libgcc, libstdc++, hicolor-icon-theme
+Dependencias: deepin-daemon, deepin-wallpapers, deepin-pw-check, dtk6core, dtk6gui, dtk6widget, glib2, libxext, libxrandr, qt6-base, qt6-svg, qt6-wayland, systemd-libs, xcb-util-wm, libxcrypt, glibc, libgcc, libstdc++, hicolor-icon-theme
 Opcionales: —
-Compilación: git, cmake, deepin-tray-loader, deepin-gettext-tools, qt6-tools, gtest, ninja
+Compilación: git, cmake, deepin-tray-loader, deepin-gettext-tools, qt6-tools, gtest, ninja, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell hw prim
 Paquete: haskell-hw-prim
 Repositorio: extra
-Versión: 0.6.3.2-313
+Versión: 0.6.3.2-314
 Arquitectura: x86_64
 Descripción: Primitive functions and data types
 Upstream: https://github.com/haskell-works/hw-prim#readme
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell io streams
 Paquete: haskell-io-streams
 Repositorio: extra
-Versión: 1.5.2.2-243
+Versión: 1.5.2.2-245
 Arquitectura: x86_64
 Descripción: Simple, composable, and easy-to-use stream I/O
 Upstream: https://github.com/snapframework/io-streams
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell monad control
 Paquete: haskell-monad-control
 Repositorio: extra
-Versión: 1.0.3.1-430
+Versión: 1.0.3.1-432
 Arquitectura: x86_64
 Descripción: Lift control operations, like exception catching, through monad transformers
 Upstream: https://github.com/basvandijk/monad-control

@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell monad par
 Paquete: haskell-monad-par
 Repositorio: extra
-Versión: 0.3.6-201
+Versión: 0.3.6-202
 Arquitectura: x86_64
 Descripción: A library for parallel programming based on a monad
 Upstream: https://github.com/simonmar/monad-par
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell retry
 Paquete: haskell-retry
 Repositorio: extra
-Versión: 0.9.3.1-230
+Versión: 0.9.3.1-231
 Arquitectura: x86_64
 Descripción: Retry combinators for monadic actions that may fail
 Upstream: https://github.com/Soostone/retry
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell shakespeare
 Paquete: haskell-shakespeare
 Repositorio: extra
-Versión: 2.2.0-51
+Versión: 2.2.0-52
 Arquitectura: x86_64
 Descripción: A toolkit for making compile-time interpolated templates
 Upstream: https://www.yesodweb.com/book/shakespearean-templates
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell twain
 Paquete: haskell-twain
 Repositorio: extra
-Versión: 2.2.0.1-19
+Versión: 2.2.0.1-21
 Arquitectura: x86_64
 Descripción: Tiny web application framework for WAI
 Upstream: https://github.com/alexmingoia/twain
@@ -466,7 +466,7 @@ Estado SST: [ ]
 32. linux zen
 Paquete: linux-zen
 Repositorio: extra
-Versión: 7.3.9.zen1-1
+Versión: 7.3.10.zen1-1
 Arquitectura: x86_64
 Descripción: The Linux ZEN kernel and modules
 Upstream: https://github.com/zen-kernel/zen-kernel
@@ -898,7 +898,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. sugar activity browse
+61. sudoku
+Paquete: sudoku
+Repositorio: extra
+Versión: 1.8.0-1
+Arquitectura: any
+Descripción: Modern Sudoku app built with Python, GTK4 and libadwaita
+Upstream: https://apps.gnome.org/Sudoku/
+Licencia: GPL-3.0-or-later
+Dependencias: dconf, glib2, gtk4, hicolor-icon-theme, libadwaita, python, python-gobject, python-sudoku-engine
+Opcionales: —
+Compilación: appstream, blueprint-compiler, git, meson
+Pruebas: python-pytest
+Proporciona: —
+Estado SST: [ ]
+
+62. sugar activity browse
 Paquete: sugar-activity-browse
 Repositorio: extra
 Versión: 208-2
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. ufw extras
+63. ufw extras
 Paquete: ufw-extras
 Repositorio: extra
 Versión: 1.3.0-1
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. vim powerline
+64. vim powerline
 Paquete: vim-powerline
 Repositorio: extra
 Versión: 2.8.4-4
@@ -943,7 +958,7 @@ Pruebas: python-netifaces, python-pexpect, python-psutil
 Proporciona: powerline-vim
 Estado SST: [ ]
 
-64. vlc plugin vorbis
+65. vlc plugin vorbis
 Paquete: vlc-plugin-vorbis
 Repositorio: extra
 Versión: 3.0.24-8
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-65. xorg xprop
+66. xorg xprop
 Paquete: xorg-xprop
 Repositorio: extra
 Versión: 1.2.8-1
