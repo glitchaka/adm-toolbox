@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell pandoc server
 Paquete: haskell-pandoc-server
 Repositorio: extra
-Versión: 0.1.5-8
+Versión: 0.1.5-9
 Arquitectura: x86_64
 Descripción: Pandoc document conversion as an HTTP servant-server
 Upstream: https://pandoc.org
@@ -751,7 +751,7 @@ Estado SST: [ ]
 51. python openai
 Paquete: python-openai
 Repositorio: extra
-Versión: 3.24.0-1
+Versión: 3.25.0-1
 Arquitectura: any
 Descripción: Python client library for the OpenAI API
 Upstream: https://github.com/openai/openai-python
@@ -759,7 +759,7 @@ Licencia: Apache-2.0, BSD-3-Clause
 Dependencias: python, python-anyio, python-h2, python-httpx2, python-jiter, python-pydantic, python-pydantic-core, python-sniffio, python-typing_extensions
 Opcionales: python-aiohttp: Use aiohttp as HTTP backend, python-httpx: Compatibility with legacy custom HTTP clients, python-numpy: Datalib support, python-pandas: Datalib support, python-websockets: Realtime support, python-botocore: AWS Bedrock OpenAI-compatible API support
 Compilación: git, python-build, python-hatchling, python-installer, python-wheel
-Pruebas: curl, nodejs-lts-krypton, procps-ng, python-dirty-equals, python-aiohttp, python-inline-snapshot, python-nest-asyncio, python-packaging, python-pytest, python-pytest-asyncio, python-pytest-xdist, python-rich, python-botocore, python-trio, python-websockets, unzip
+Pruebas: curl, nodejs-lts-krypton, procps-ng, python-dirty-equals, python-griffe, python-aiohttp, python-inline-snapshot, python-nest-asyncio, python-packaging, python-pytest, python-pytest-asyncio, python-pytest-xdist, python-rich, python-botocore, python-trio, python-websockets, unzip
 Proporciona: —
 Estado SST: [ ]
 
