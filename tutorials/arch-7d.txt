@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. erlang ssh
 Paquete: erlang-ssh
 Repositorio: extra
-Versión: 29.2.1-1
+Versión: 29.2.1-2
 Arquitectura: x86_64
 Descripción: Secure Shell application with sftp and ssh support
 Upstream: https://erlang.org/
@@ -166,12 +166,12 @@ Estado SST: [ ]
 12. gnome builder
 Paquete: gnome-builder
 Repositorio: extra
-Versión: 50.0-4
+Versión: 50.0-5
 Arquitectura: x86_64
 Descripción: An IDE for writing GNOME-based software
 Upstream: https://apps.gnome.org/Builder/
 Licencia: GPL-3.0-or-later
-Dependencias: autoconf-archive, cairo, clang, cmark, ctags, dconf, desktop-file-utils, editorconfig-core-c, flatpak, gdk-pixbuf2, gjs, glib2, glibc, gobject-introspection-runtime, gom, gtk4, gtksourceview5, hicolor-icon-theme, json-glib, jsonrpc-glib, libadwaita, libdex, libgcc, libgirepository, libgit2-glib, libpanel, libpeas-2, libportal, libportal-gtk4, libsoup3, libspelling, libxml2, libyaml, meson, pango, python, python-lxml, python-sphinx, sysprof, template-glib, vala, vte4, webkitgtk-6.0, libgit2.so=1.9-64
+Dependencias: autoconf-archive, cairo, clang, clang-libs, cmark, ctags, dconf, desktop-file-utils, editorconfig-core-c, flatpak, flatpak-builder, gdk-pixbuf2, gjs, glib2, glibc, gobject-introspection-runtime, gom, gtk4, gtksourceview5, hicolor-icon-theme, json-glib, jsonrpc-glib, libadwaita, libdex, libgcc, libgirepository, libgit2-glib, libpanel, libpeas-2, libportal, libportal-gtk4, libsoup3, libspelling, libxml2, libyaml, meson, pango, python, python-lxml, python-sphinx, sysprof, template-glib, vala, vte4, webkitgtk-6.0, libgit2.so=1.9-64
 Opcionales: bash-language-server: Shell code assistance, python-lsp-server: Python code assistance
 Compilación: appstream, git, glib2-devel, gobject-introspection, llvm, mm-common, python-lsp-server, python-sphinx_rtd_theme, yelp-tools
 Pruebas: weston, xdg-desktop-portal-gnome
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell concise
 Paquete: haskell-concise
 Repositorio: extra
-Versión: 0.1.0.1-751
+Versión: 0.1.0.1-752
 Arquitectura: x86_64
 Descripción: Utilities for Control.Lens.Cons
 Upstream: https://github.com/frasertweedal/hs-concise
@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell ghc check
 Paquete: haskell-ghc-check
 Repositorio: extra
-Versión: 0.5.0.8-227
+Versión: 0.5.0.8-228
 Arquitectura: x86_64
 Descripción: detect mismatches between compile-time and run-time versions of the ghc api
 Upstream: https://hackage.haskell.org/package/ghc-check
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell gi xlib
 Paquete: haskell-gi-xlib
 Repositorio: extra
-Versión: 2.0.15-10
+Versión: 2.0.15-12
 Arquitectura: x86_64
 Descripción: xlib bindings
 Upstream: https://github.com/haskell-gi/haskell-gi
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell hxt
 Paquete: haskell-hxt
 Repositorio: extra
-Versión: 9.3.1.22-311
+Versión: 9.3.1.22-312
 Arquitectura: x86_64
 Descripción: A collection of tools for processing XML with Haskell.
 Upstream: https://github.com/UweSchmidt/hxt
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell network udp
 Paquete: haskell-network-udp
 Repositorio: extra
-Versión: 0.0.0-222
+Versión: 0.0.0-224
 Arquitectura: x86_64
 Descripción: UDP library
 Upstream: https://github.com/kazu-yamamoto/network-udp
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell optparse simple
 Paquete: haskell-optparse-simple
 Repositorio: extra
-Versión: 0.1.1.4-703
+Versión: 0.1.1.4-705
 Arquitectura: x86_64
 Descripción: Simple interface to optparse-applicative
 Upstream: https://hackage.haskell.org/package/optparse-simple
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell pathological bytestrings
 Paquete: haskell-pathological-bytestrings
 Repositorio: extra
-Versión: 0.1.0.0-3
+Versión: 0.1.0.0-4
 Arquitectura: x86_64
 Descripción: Pathological ByteStrings for testing
 Upstream: https://github.com/vmchale/pathological-bytestrings
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell quickcheck classes
 Paquete: haskell-quickcheck-classes
 Repositorio: extra
-Versión: 0.6.5.0-444
+Versión: 0.6.5.0-445
 Arquitectura: x86_64
 Descripción: QuickCheck common typeclasses
 Upstream: https://github.com/andrewthad/quickcheck-classes#readme
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell th expand syns
 Paquete: haskell-th-expand-syns
 Repositorio: extra
-Versión: 0.4.12.0-157
+Versión: 0.4.12.0-158
 Arquitectura: x86_64
 Descripción: Expands type synonyms in Template Haskell ASTs
 Upstream: https://hackage.haskell.org/package/th-expand-syns
@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. haskell time manager
 Paquete: haskell-time-manager
 Repositorio: extra
-Versión: 0.1.3-12
+Versión: 0.1.3-13
 Arquitectura: x86_64
 Descripción: Scalable timer
 Upstream: https://github.com/yesodweb/wai

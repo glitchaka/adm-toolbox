@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. ghcup
 Paquete: ghcup
 Repositorio: extra
-Versión: 0.2.7.1-4
+Versión: 0.2.7.1-6
 Arquitectura: x86_64
 Descripción: ghc toolchain installer
 Upstream: https://github.com/haskell/ghcup-hs
@@ -196,7 +196,7 @@ Estado SST: [ ]
 14. haskell string interpolate
 Paquete: haskell-string-interpolate
 Repositorio: extra
-Versión: 0.3.4.0-223
+Versión: 0.3.4.0-224
 Arquitectura: x86_64
 Descripción: Haskell string/text/bytestring interpolation that just works
 Upstream: https://gitlab.com/williamyaoh/string-interpolate/blob/master/README.md
@@ -376,11 +376,11 @@ Estado SST: [ ]
 26. linux firmware broadcom
 Paquete: linux-firmware-broadcom
 Repositorio: core
-Versión: 20261124-1
+Versión: 20261224-1
 Arquitectura: any
 Descripción: Firmware files for Linux - Firmware for Broadcom and Cypress network adapters
 Upstream: https://gitlab.com/kernel-firmware/linux-firmware
-Licencia: LicenseRef-WHENCE, LicenseRef-broadcom
+Licencia: LicenseRef-WHENCE, LicenseRef-bnx2, LicenseRef-broadcom, LicenseRef-cypress, LicenseRef-tigon
 Dependencias: linux-firmware-whence
 Opcionales: —
 Compilación: git, parallel, python, rdfind
@@ -391,11 +391,11 @@ Estado SST: [ ]
 27. linux firmware intel
 Paquete: linux-firmware-intel
 Repositorio: core
-Versión: 20261124-1
+Versión: 20261224-1
 Arquitectura: any
 Descripción: Firmware files for Linux - Firmware for Intel devices
 Upstream: https://gitlab.com/kernel-firmware/linux-firmware
-Licencia: LicenseRef-WHENCE, Apache-2.0, GPL-2.0-only, LicenseRef-intel
+Licencia: LicenseRef-WHENCE, Apache-2.0, GPL-2.0-only, LicenseRef-HP, LicenseRef-IntcSST2, LicenseRef-adsp-sst, LicenseRef-e100, LicenseRef-fw-sst-0f28, LicenseRef-lenovo, LicenseRef-ibt-firmware, LicenseRef-iwlwifi-firmware, LicenseRef-qat-firmware, LicenseRef-hfi1-firmware, LicenseRef-ipu3-firmware, LicenseRef-dell, LicenseRef-i915, LicenseRef-ice, LicenseRef-intel, LicenseRef-ivsc, LicenseRef-ixp4xx, LicenseRef-xe
 Dependencias: linux-firmware-whence
 Opcionales: —
 Compilación: git, parallel, python, rdfind
@@ -901,7 +901,7 @@ Estado SST: [ ]
 61. shellcheck
 Paquete: shellcheck
 Repositorio: extra
-Versión: 0.12.0-10
+Versión: 0.12.0-11
 Arquitectura: x86_64
 Descripción: Shell script analysis tool
 Upstream: https://www.shellcheck.net
@@ -1051,7 +1051,7 @@ Estado SST: [ ]
 71. zabbix agent2
 Paquete: zabbix-agent2
 Repositorio: extra
-Versión: 8.0.0-1
+Versión: 8.0.1-1
 Arquitectura: x86_64
 Descripción: Monitoring agent for Zabbix (version 2)
 Upstream: https://www.zabbix.com

@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell hashable
 Paquete: haskell-hashable
 Repositorio: extra
-Versión: 1.4.7.0-201
+Versión: 1.4.7.0-203
 Arquitectura: x86_64
 Descripción: A class for types that can be converted to a hash value
 Upstream: https://github.com/haskell-unordered-containers/hashable
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell tz
 Paquete: haskell-tz
 Repositorio: extra
-Versión: 0.1.3.6-284
+Versión: 0.1.3.6-286
 Arquitectura: x86_64
 Descripción: Efficient time zone handling
 Upstream: https://github.com/ysangkok/haskell-tz
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell with utf8
 Paquete: haskell-with-utf8
 Repositorio: extra
-Versión: 1.1.0.0-210
+Versión: 1.1.0.0-211
 Arquitectura: x86_64
 Descripción: Get your IO right on the first try
 Upstream: https://github.com/serokell/haskell-with-utf8#readme
@@ -571,11 +571,11 @@ Estado SST: [ ]
 39. linux firmware amd
 Paquete: linux-firmware-amd
 Repositorio: core
-Versión: 20261124-1
+Versión: 20261224-1
 Arquitectura: any
 Descripción: Firmware files for Linux - Firmware for non-GPU AMD devices
 Upstream: https://gitlab.com/kernel-firmware/linux-firmware
-Licencia: LicenseRef-WHENCE, LicenseRef-amd
+Licencia: LicenseRef-WHENCE, LicenseRef-amdnpu, LicenseRef-amd-pmf, LicenseRef-amd-sev, LicenseRef-amdsof
 Dependencias: linux-firmware-whence
 Opcionales: —
 Compilación: git, parallel, python, rdfind
@@ -586,7 +586,7 @@ Estado SST: [ ]
 40. linux rt lts headers
 Paquete: linux-rt-lts-headers
 Repositorio: extra
-Versión: 6.18.71.rt10.arch1-1
+Versión: 6.18.71.rt10.arch1-2
 Arquitectura: x86_64
 Descripción: Headers and scripts for building modules for the Linux RT LTS kernel
 Upstream: https://gitlab.archlinux.org/archlinux/packaging/upstream/linux-rt-lts
@@ -1051,16 +1051,16 @@ Estado SST: [ ]
 71. treedec
 Paquete: treedec
 Repositorio: extra
-Versión: 0.9.3-1
+Versión: 0.9.3-2
 Arquitectura: any
 Descripción: Algorithms for computing tree decompositions of graphs
-Upstream: https://github.com/freetdi/treedec/
+Upstream: https://github.com/freetdi/tdlib/
 Licencia: GPL-2.0-only, GPL-3.0-only
 Dependencias: —
 Opcionales: —
 Compilación: boost, git
 Pruebas: —
-Proporciona: tdlib
+Proporciona: —
 Estado SST: [ ]
 
 72. ttf nerd fonts symbols mono

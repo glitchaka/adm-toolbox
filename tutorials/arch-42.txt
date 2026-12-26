@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell atomic write
 Paquete: haskell-atomic-write
 Repositorio: extra
-Versión: 0.2.1.1-177
+Versión: 0.2.1.1-178
 Arquitectura: x86_64
 Descripción: Atomically write to a file
 Upstream: https://github.com/stackbuilders/atomic-write
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell concurrent extra
 Paquete: haskell-concurrent-extra
 Repositorio: extra
-Versión: 0.7.0.12-231
+Versión: 0.7.0.12-232
 Arquitectura: x86_64
 Descripción: Extra concurrency primitives
 Upstream: https://github.com/basvandijk/concurrent-extra
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell haddock library
 Paquete: haskell-haddock-library
 Repositorio: extra
-Versión: 1.11.0-296
+Versión: 1.11.0-297
 Arquitectura: x86_64
 Descripción: A documentation-generation tool for Haskell libraries
 Upstream: https://www.haskell.org/haddock/
@@ -286,7 +286,7 @@ Estado SST: [ ]
 20. haskell here
 Paquete: haskell-here
 Repositorio: extra
-Versión: 1.2.14-215
+Versión: 1.2.14-216
 Arquitectura: x86_64
 Descripción: Here docs & interpolated strings via quasiquotation
 Upstream: https://github.com/tmhedberg/here
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell transformers base
 Paquete: haskell-transformers-base
 Repositorio: extra
-Versión: 0.4.6.1-165
+Versión: 0.4.6.1-167
 Arquitectura: x86_64
 Descripción: Lift computations from the bottom of a transformer stack
 Upstream: https://github.com/mvv/transformers-base
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. jenkins
 Paquete: jenkins
 Repositorio: extra
-Versión: 2.595-1
+Versión: 2.596-1
 Arquitectura: any
 Descripción: Extendable continuous integration server (latest)
 Upstream: https://jenkins.io
@@ -751,15 +751,15 @@ Estado SST: [ ]
 51. python ulid
 Paquete: python-ulid
 Repositorio: extra
-Versión: 4.1.0-1
+Versión: 4.2.0-1
 Arquitectura: any
 Descripción: ULID implementation for Python
 Upstream: https://github.com/mdomke/python-ulid
 Licencia: MIT
 Dependencias: python
-Opcionales: python-pydantic: for pydantic integration
+Opcionales: python-pydantic: for pydantic integration, python-sqlalchemy: for sqlalchemy integration
 Compilación: python-build, python-hatch-fancy-pypi-readme, python-hatch-vcs, python-hatchling, python-installer, python-wheel
-Pruebas: python-freezegun, python-pydantic, python-pytest
+Pruebas: python-freezegun, python-pydantic, python-pytest, python-sqlalchemy, python-sqlmodel
 Proporciona: —
 Estado SST: [ ]
 

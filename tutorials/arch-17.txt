@@ -181,7 +181,7 @@ Estado SST: [ ]
 13. erlang observer
 Paquete: erlang-observer
 Repositorio: extra
-Versión: 29.2.1-1
+Versión: 29.2.1-2
 Arquitectura: x86_64
 Descripción: A set of tools for tracing and investigation of distributed systems
 Upstream: https://erlang.org/
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell deriving compat
 Paquete: haskell-deriving-compat
 Repositorio: extra
-Versión: 0.6.8-74
+Versión: 0.6.8-75
 Arquitectura: x86_64
 Descripción: Backports of GHC deriving extensions
 Upstream: https://github.com/haskell-compat/deriving-compat
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell libarchive
 Paquete: haskell-libarchive
 Repositorio: extra
-Versión: 3.0.6.0-3
+Versión: 3.0.6.0-4
 Arquitectura: x86_64
 Descripción: Haskell interface to libarchive
 Upstream: https://github.com/vmchale/libarchive
@@ -301,7 +301,7 @@ Estado SST: [ ]
 21. haskell skylighting format blaze html
 Paquete: haskell-skylighting-format-blaze-html
 Repositorio: extra
-Versión: 0.1.3-11
+Versión: 0.1.3-13
 Arquitectura: x86_64
 Descripción: HTML formatter for skylighting syntax highlighting library
 Upstream: https://github.com/jgm/skylighting
@@ -316,7 +316,7 @@ Estado SST: [ ]
 22. haskell slist
 Paquete: haskell-slist
 Repositorio: extra
-Versión: 0.3.0.0-41
+Versión: 0.3.0.0-42
 Arquitectura: x86_64
 Descripción: Sized list
 Upstream: https://github.com/kowainik/slist
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell tamarin prover utils
 Paquete: haskell-tamarin-prover-utils
 Repositorio: extra
-Versión: 1.12.0-112
+Versión: 1.12.0-113
 Arquitectura: x86_64
 Descripción: Utility library for the tamarin prover
 Upstream: http://www.infsec.ethz.ch/research/software/tamarin
@@ -691,15 +691,15 @@ Estado SST: [ ]
 47. python pytest httpx
 Paquete: python-pytest-httpx
 Repositorio: extra
-Versión: 0.36.2-1
+Versión: 1.0.0-1
 Arquitectura: any
-Descripción: Send responses to httpx
+Descripción: Send responses to httpx2 and httpx
 Upstream: https://colin-b.github.io/pytest_httpx
 Licencia: MIT
-Dependencias: python-httpx, python-pytest
-Opcionales: —
+Dependencias: python-pytest
+Opcionales: python-httpx: for httpx support, python-httpx2: for httpx2 support
 Compilación: git, python-build, python-installer, python-setuptools-scm, python-wheel
-Pruebas: python-pytest-asyncio
+Pruebas: python-httpx, python-httpx2, python-pytest-asyncio, python-pytest-cov
 Proporciona: —
 Estado SST: [ ]
 
