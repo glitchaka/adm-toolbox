@@ -211,14 +211,14 @@ Estado SST: [ ]
 15. haskell ghcide
 Paquete: haskell-ghcide
 Repositorio: extra
-Versión: 2.5.0.0-25
+Versión: 2.6.0.0-3
 Arquitectura: x86_64
 Descripción: The core of an IDE
 Upstream: https://github.com/haskell/haskell-language-server/tree/master/ghcide#readme
 Licencia: Apache-2.0
-Dependencias: ghc-libs, haskell-diff, haskell-glob, haskell-aeson, haskell-async, haskell-base16-bytestring, haskell-case-insensitive, haskell-co-log-core, haskell-cryptohash-sha1, haskell-data-default, haskell-dependent-map, haskell-dependent-sum, haskell-dlist, haskell-enummapset, haskell-extra, haskell-fingertree, haskell-ghc, haskell-ghc-check, haskell-ghc-paths, haskell-ghc-trace-events, haskell-gitrev, haskell-haddock-library, haskell-hashable, haskell-hie-bios, haskell-hie-compat, haskell-hiedb, haskell-hls-graph, haskell-hls-plugin-api, haskell-implicit-hie-cradle, haskell-lens, haskell-list-t, haskell-lsp, haskell-lsp-types, haskell-opentelemetry, haskell-optparse-applicative, haskell-parallel, haskell-prettyprinter, haskell-prettyprinter-ansi-terminal, haskell-random, haskell-regex-tdfa, haskell-row-types, haskell-safe-exceptions, haskell-sorted-list, haskell-sqlite-simple, haskell-stm-containers, haskell-syb, haskell-text-rope, haskell-unliftio, haskell-unliftio-core, haskell-unordered-containers, haskell-vector
+Dependencias: ghc-libs, haskell-diff, haskell-glob, haskell-aeson, haskell-async, haskell-base16-bytestring, haskell-case-insensitive, haskell-co-log-core, haskell-cryptohash-sha1, haskell-data-default, haskell-dependent-map, haskell-dependent-sum, haskell-dlist, haskell-enummapset, haskell-extra, haskell-fingertree, haskell-ghc, haskell-ghc-check, haskell-ghc-paths, haskell-ghc-trace-events, haskell-gitrev, haskell-haddock-library, haskell-hashable, haskell-hie-bios, haskell-hie-compat, haskell-hiedb, haskell-hls-graph, haskell-hls-plugin-api, haskell-implicit-hie, haskell-lens, haskell-list-t, haskell-lsp, haskell-lsp-types, haskell-opentelemetry, haskell-optparse-applicative, haskell-parallel, haskell-prettyprinter, haskell-prettyprinter-ansi-terminal, haskell-random, haskell-regex-tdfa, haskell-row-types, haskell-safe-exceptions, haskell-sorted-list, haskell-sqlite-simple, haskell-stm-containers, haskell-syb, haskell-text-rope, haskell-unliftio, haskell-unliftio-core, haskell-unordered-containers, haskell-vector
 Opcionales: —
-Compilación: ghc, uusi, haskell-quickcheck, haskell-fuzzy, haskell-ghc-typelits-knownnat, haskell-implicit-hie, haskell-lsp-test, haskell-monoid-subclasses, haskell-network-uri, haskell-shake, haskell-tasty, haskell-tasty-expected-failure, haskell-tasty-hunit, haskell-tasty-quickcheck, haskell-tasty-rerun
+Compilación: ghc, uusi, haskell-quickcheck, haskell-enummapset, haskell-fuzzy, haskell-ghc-typelits-knownnat, haskell-lsp-test, haskell-monoid-subclasses, haskell-network-uri, haskell-shake, haskell-tasty, haskell-tasty-expected-failure, haskell-tasty-hunit, haskell-tasty-quickcheck, haskell-tasty-rerun
 Pruebas: cabal-install
 Proporciona: —
 Estado SST: [ ]
@@ -496,7 +496,7 @@ Estado SST: [ ]
 34. openbao plugin kms aws
 Paquete: openbao-plugin-kms-aws
 Repositorio: extra
-Versión: 0.1.0-1
+Versión: 0.1.1-1
 Arquitectura: x86_64
 Descripción: OpenBao Plugin - Auto Unseal KMS using AWS
 Upstream: https://openbao.org/docs/next/configuration/seal/awskms/

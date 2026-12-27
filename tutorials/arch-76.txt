@@ -61,13 +61,13 @@ Estado SST: [ ]
 5. deepin session
 Paquete: deepin-session
 Repositorio: extra
-Versión: 6.3.2-1
+Versión: 6.3.2-2
 Arquitectura: x86_64
 Descripción: New deepin session, based on systemd and existing projects
 Upstream: https://github.com/linuxdeepin/dde-session
 Licencia: GPL-3.0-or-later, LGPL-3.0-or-later, CC0-1.0
-Dependencias: bash, glibc, glib2, libcap-ng, libgcc, libstdc++, libx11, libxcb, libsecret, qt6-base, dtk6core, libxcursor, libxfixes, systemd-libs, deepin-session-ui, deepin-kwin, deepin-shell, deepin-qt5platform-plugins, deepin-qt5integration, deepin-qt6platform-plugins, deepin-qt6integration
-Opcionales: —
+Dependencias: bash, glibc, glib2, libcap-ng, libgcc, libstdc++, libx11, libxcb, libsecret, qt6-base, dtk6core, libxcursor, libxfixes, systemd-libs, deepin-session-ui, deepin-shell, deepin-qt5platform-plugins, deepin-qt5integration, deepin-qt6platform-plugins, deepin-qt6integration
+Opcionales: deepin-kwin: legacy KWin session for X11 support
 Compilación: git, cmake, ninja
 Pruebas: —
 Proporciona: —
@@ -706,7 +706,7 @@ Estado SST: [ ]
 48. taffybar
 Paquete: taffybar
 Repositorio: extra
-Versión: 7.4.7-3
+Versión: 7.4.7-6
 Arquitectura: x86_64
 Descripción: A desktop bar similar to xmobar, but with more GUI
 Upstream: https://github.com/taffybar/taffybar

@@ -466,14 +466,14 @@ Estado SST: [ ]
 32. kiwix desktop
 Paquete: kiwix-desktop
 Repositorio: extra
-Versión: 2.5.1-2
+Versión: 2.6.0-1
 Arquitectura: x86_64
 Descripción: Offline reader for Web content, especially intended to make Wikipedia available offline
 Upstream: https://github.com/kiwix/kiwix-desktop
 Licencia: GPL-3.0-or-later
-Dependencias: libkiwix>=14.2.0, qt6-base, qt6-webengine, aria2
+Dependencias: libkiwix>=15.0.0, qt6-base, qt6-webengine, libtorrent-rasterbar
 Opcionales: —
-Compilación: qt6-tools
+Compilación: qt6-tools, boost
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -601,7 +601,7 @@ Estado SST: [ ]
 41. nng
 Paquete: nng
 Repositorio: extra
-Versión: 1.12.4-2
+Versión: 1.12.4-3
 Arquitectura: x86_64
 Descripción: A lightweight, broker-less messaging library
 Upstream: https://nng.nanomsg.org/
