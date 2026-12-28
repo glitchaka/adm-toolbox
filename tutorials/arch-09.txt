@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell cryptonite conduit
 Paquete: haskell-cryptonite-conduit
 Repositorio: extra
-Versión: 0.2.2-906
+Versión: 0.2.2-907
 Arquitectura: x86_64
 Descripción: Conduit bridge for cryptonite
 Upstream: https://github.com/haskell-crypto/cryptonite-conduit
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell dns
 Paquete: haskell-dns
 Repositorio: extra
-Versión: 4.2.2-17
+Versión: 4.2.2-18
 Arquitectura: x86_64
 Descripción: DNS library in Haskell
 Upstream: https://hackage.haskell.org/package/dns
@@ -271,7 +271,7 @@ Estado SST: [ ]
 19. haskell hls explicit imports plugin
 Paquete: haskell-hls-explicit-imports-plugin
 Repositorio: extra
-Versión: 2.6.0.0-3
+Versión: 2.6.0.0-6
 Arquitectura: x86_64
 Descripción: Explicit imports plugin for Haskell Language Server
 Upstream: https://hackage.haskell.org/package/hls-explicit-imports-plugin
@@ -331,7 +331,7 @@ Estado SST: [ ]
 23. haskell wai cors
 Paquete: haskell-wai-cors
 Repositorio: extra
-Versión: 0.2.7-577
+Versión: 0.2.7-578
 Arquitectura: x86_64
 Descripción: CORS for WAI
 Upstream: https://github.com/larskuhtz/wai-cors
@@ -898,7 +898,22 @@ Pruebas: ruby-rake, ruby-rspec, ruby-bundler
 Proporciona: —
 Estado SST: [ ]
 
-61. systemd sysvcompat
+61. rust analyzer pgo data
+Paquete: rust-analyzer-pgo-data
+Repositorio: extra
+Versión: 20261221-1
+Arquitectura: x86_64
+Descripción: PGO profile used to build rust-analyzer
+Upstream: https://rust-analyzer.github.io/
+Licencia: MIT OR Apache-2.0
+Dependencias: —
+Opcionales: —
+Compilación: cargo, git, jemalloc, llvm, rust-src
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+62. systemd sysvcompat
 Paquete: systemd-sysvcompat
 Repositorio: core
 Versión: 263-1
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. ttf charis
+63. ttf charis
 Paquete: ttf-charis
 Repositorio: extra
 Versión: 7.000-1
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: charis-font=7.000, ttf-charis=7.000
 Estado SST: [ ]
 
-63. ttf iosevkatermslab nerd
+64. ttf iosevkatermslab nerd
 Paquete: ttf-iosevkatermslab-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-64. virtualgl
+65. virtualgl
 Paquete: virtualgl
 Repositorio: extra
 Versión: 3.1.5-1

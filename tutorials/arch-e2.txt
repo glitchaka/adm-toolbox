@@ -1,12 +1,12 @@
 1. bitcoin daemon
 Paquete: bitcoin-daemon
 Repositorio: extra
-Versión: 32.1-2
+Versión: 32.1-3
 Arquitectura: x86_64
 Descripción: Fully validating Bitcoin peer-to-peer network node - daemon
 Upstream: https://bitcoin.org/en/wallets/desktop/linux/bitcoincore/
 Licencia: MIT
-Dependencias: bitcoin-tx, capnproto, libcapnp.so=1.5.0-64, libcapnp-rpc.so=1.5.0-64, glibc, libevent, libgcc, libstdc++, libstdc++.so=6-64, sqlite, libsqlite3.so=0-64
+Dependencias: bitcoin-tx, capnproto, libcapnp.so=1.6.1-64, libcapnp-rpc.so=1.6.1-64, glibc, libevent, libgcc, libstdc++, libstdc++.so=6-64, sqlite, libsqlite3.so=0-64
 Opcionales: —
 Compilación: boost, capnproto, cmake, capnproto, libevent, libgcc, libstdc++, qrencode, qt6-base, qt6-tools, sqlite
 Pruebas: python
@@ -496,7 +496,7 @@ Estado SST: [ ]
 34. pandoc plot
 Paquete: pandoc-plot
 Repositorio: extra
-Versión: 1.9.3-12
+Versión: 1.9.3-15
 Arquitectura: x86_64
 Descripción: A Pandoc filter to include figures generated from code blocks using your plotting toolkit of choice.
 Upstream: https://github.com/LaurentRDC/pandoc-plot#readme

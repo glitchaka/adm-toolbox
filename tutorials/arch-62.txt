@@ -481,15 +481,15 @@ Estado SST: [ ]
 33. python syrupy
 Paquete: python-syrupy
 Repositorio: extra
-Versión: 7.0.4-1
+Versión: 8.0.1-1
 Arquitectura: any
 Descripción: Pytest Snapshot Test Utility
 Upstream: https://github.com/syrupy-project/syrupy
 Licencia: MIT
 Dependencias: python-pytest
-Opcionales: python-attrs: attrs serializer plugin, python-pydantic: Pydantic serializer plugin
+Opcionales: python-attrs: attrs serializer plugin, python-numpy: NumPy serializer plugin, python-pandas: pandas serializer plugin, python-pydantic: Pydantic serializer plugin, python-pillow: Pillow support for visual PNG snapshots, python-pixelmatch: visual PNG snapshot extension
 Compilación: git, python-build, python-hatchling, python-installer
-Pruebas: python-attrs, python-hypothesis, python-pydantic, python-pytest-xdist
+Pruebas: python-attrs, python-hypothesis, python-numpy, python-pandas, python-pillow, python-pixelmatch, python-pydantic, python-pytest-xdist
 Proporciona: —
 Estado SST: [ ]
 
