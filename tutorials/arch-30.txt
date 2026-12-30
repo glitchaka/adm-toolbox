@@ -346,7 +346,7 @@ Estado SST: [ ]
 24. linux firmware mellanox
 Paquete: linux-firmware-mellanox
 Repositorio: core
-Versión: 20261224-1
+Versión: 20261224-2
 Arquitectura: any
 Descripción: Firmware files for Linux - Firmware for Mellanox Spectrum switches
 Upstream: https://gitlab.com/kernel-firmware/linux-firmware
@@ -451,13 +451,13 @@ Estado SST: [ ]
 31. niri
 Paquete: niri
 Repositorio: extra
-Versión: 26.04-2
+Versión: 26.12-1
 Arquitectura: x86_64
 Descripción: A scrollable-tiling Wayland compositor
 Upstream: https://github.com/niri-wm/niri
 Licencia: GPL-3.0-or-later
-Dependencias: cairo, glib2, glibc, libdisplay-info, libgcc, libinput, libpipewire, libxkbcommon, mesa, pango, pixman, seatd, systemd-libs, xdg-desktop-portal-impl
-Opcionales: alacritty: a suggested GPU-accelerated terminal emulator, bash: for niri-session script, fuzzel: a suggested Wayland application launcher, mako: a suggested Wayland notification daemon, org.freedesktop.secrets: for apps to rely on secrets portal, swaybg: a suggested Wayland wallpaper tool, swaylock: a suggested Wayland screen locker, waybar: a suggested Wayland customizable desktop bar, xwayland-satellite: for running X11 apps in XWayland, xdg-desktop-portal-gtk: a suggested XDG desktop portal, xdg-desktop-portal-gnome: a XDG desktop portal required for screencasting
+Dependencias: cairo, glib2, glibc, hicolor-icon-theme, libdisplay-info, libgcc, libinput, libpipewire, libxkbcommon, mesa, pango, pixman, seatd, systemd-libs, xdg-desktop-portal-impl
+Opcionales: alacritty: a suggested GPU-accelerated terminal emulator, bash: for niri-session script, fuzzel: a suggested Wayland application launcher, mako: a suggested Wayland notification daemon, org.freedesktop.secrets: for apps to rely on secrets portal, swaybg: a suggested Wayland wallpaper tool, swaylock: a suggested Wayland screen locker, gnome-control-center: for the global shortcuts portal, waybar: a suggested Wayland customizable desktop bar, xwayland-satellite: for running X11 apps in XWayland, xdg-desktop-portal-gtk: a suggested XDG desktop portal, xdg-desktop-portal-gnome: a XDG desktop portal required for screencasting
 Compilación: clang, git, rust
 Pruebas: —
 Proporciona: wayland-compositor

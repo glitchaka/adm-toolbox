@@ -676,15 +676,15 @@ Estado SST: [ ]
 46. python granian
 Paquete: python-granian
 Repositorio: extra
-Versión: 2.8.10-1
+Versión: 3.0.0-1
 Arquitectura: x86_64
 Descripción: Rust HTTP server for Python applications
 Upstream: https://github.com/emmett-framework/granian
 Licencia: BSD-3-Clause
 Dependencias: glibc, libgcc, python, python-click
-Opcionales: python-dotenv: load environment files, python-setproctitle: set worker process names, python-uvloop: alternative asyncio event loop, python-watchfiles: automatically reload on source changes
+Opcionales: python-dotenv: load environment files, python-gevent: gevent runtime for WSGI applications, python-setproctitle: set worker process names, python-trio: trio runtime for ASGI and RSGI applications, python-uvloop: alternative asyncio event loop, python-watchfiles: automatically reload on source changes, python-zuvloop: alternative asyncio event loop
 Compilación: cargo, git, python-build, python-installer, python-maturin
-Pruebas: python-httpx, python-pytest, python-pytest-asyncio, python-sniffio, python-websockets
+Pruebas: python-punkreq, python-pytest, python-pytest-asyncio, python-websockets
 Proporciona: —
 Estado SST: [ ]
 

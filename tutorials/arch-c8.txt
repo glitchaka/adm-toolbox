@@ -43,7 +43,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-4. espflash
+4. erlang erlware commons
+Paquete: erlang-erlware_commons
+Repositorio: extra
+Versión: 1.9.1-1
+Arquitectura: any
+Descripción: Additional standard library for Erlang
+Upstream: https://github.com/erlware/erlware_commons
+Licencia: Apache-2.0 AND MIT
+Dependencias: erlang-cf, erlang-core
+Opcionales: —
+Compilación: git, rebar3
+Pruebas: erlang-eunit, erlang-tools
+Proporciona: —
+Estado SST: [ ]
+
+5. espflash
 Paquete: espflash
 Repositorio: extra
 Versión: 4.7.0-1
@@ -58,7 +73,7 @@ Pruebas: —
 Proporciona: cargo-espflash
 Estado SST: [ ]
 
-5. git revise
+6. git revise
 Paquete: git-revise
 Repositorio: extra
 Versión: 0.8.0-2
@@ -73,7 +88,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-6. glib2 docs
+7. glib2 docs
 Paquete: glib2-docs
 Repositorio: core
 Versión: 2.90.3-1
@@ -88,7 +103,7 @@ Pruebas: desktop-file-utils, glib2
 Proporciona: —
 Estado SST: [ ]
 
-7. glu
+8. glu
 Paquete: glu
 Repositorio: extra
 Versión: 9.0.3-3
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. gvfs
+9. gvfs
 Paquete: gvfs
 Repositorio: extra
 Versión: 1.62.0-3
@@ -118,7 +133,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. gzip
+10. gzip
 Paquete: gzip
 Repositorio: core
 Versión: 1.15-1
@@ -133,10 +148,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. haskell dav
+11. haskell dav
 Paquete: haskell-dav
 Repositorio: extra
-Versión: 1.3.4-1009
+Versión: 1.3.4-1010
 Arquitectura: x86_64
 Descripción: RFC 4918 WebDAV support
 Upstream: http://floss.scru.org/hDAV
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. haskell fourmolu
+12. haskell fourmolu
 Paquete: haskell-fourmolu
 Repositorio: extra
 Versión: 0.14.0.0-110
@@ -163,10 +178,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. haskell hpack
+13. haskell hpack
 Paquete: haskell-hpack
 Repositorio: extra
-Versión: 0.39.6-24
+Versión: 0.39.6-25
 Arquitectura: x86_64
 Descripción: A modern format for Haskell packages
 Upstream: https://github.com/sol/hpack#readme
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. haskell language c99 util
+14. haskell language c99 util
 Paquete: haskell-language-c99-util
 Repositorio: extra
 Versión: 0.2.0-5
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. intel oneapi toolkit
+15. intel oneapi toolkit
 Paquete: intel-oneapi-toolkit
 Repositorio: extra
 Versión: 2026.0.1.27+c9c3d3e3_ddb4_490e_bb41_6e9041ba32a7-3
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: intel-oneapi-mkl, intel-oneapi-dnnl, intel-oneapi-tbb, intel-oneapi-dpl, intel-oneapi-ccl, intel-oneapi-dpcpp-cpp-compiler, intel-oneapi-dal, intel-oneapi-tcm, intel-oneapi-compiler-shared-runtime-libs, intel-oneapi-compiler-shared-opencl-cpu, intel-oneapi-compiler-shared-runtime, intel-oneapi-compiler-dpcpp-cpp-runtime-libs, intel-oneapi-compiler-dpcpp-cpp-runtime, intel-oneapi-compiler-shared, intel-oneapi-openmp, intel-oneapi-dpcpp-debugger, intel-oneapi-dev-utilities, intel-oneapi-dpcpp-cpp, intel-oneapi-vpl, intel-oneapi-ipp, intel-oneapi-ippcp, intel-oneapi-advisor, intel-oneapi-vtune, intel-oneapi-fpga-group, intel-oneapi-basekit=2026.0.1.27+c9c3d3e3_ddb4_490e_bb41_6e9041ba32a7, intel-oneapi-base-toolkit=2026.0.1.27+c9c3d3e3_ddb4_490e_bb41_6e9041ba32a7
 Estado SST: [ ]
 
-15. jq
+16. jq
 Paquete: jq
 Repositorio: extra
 Versión: 1.8.2-1
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. khal
+17. khal
 Paquete: khal
 Repositorio: extra
 Versión: 0.14.1-1
@@ -238,7 +253,7 @@ Pruebas: python-pytest, python-freezegun, python-hypothesis, python-packaging, v
 Proporciona: —
 Estado SST: [ ]
 
-17. laptop detect
+18. laptop detect
 Paquete: laptop-detect
 Repositorio: extra
 Versión: 0.16-2
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. lib32 vulkan dzn
+19. lib32 vulkan dzn
 Paquete: lib32-vulkan-dzn
 Repositorio: multilib
 Versión: 1:26.3.3-1
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: lib32-vulkan-driver
 Estado SST: [ ]
 
-19. libcap
+20. libcap
 Paquete: libcap
 Repositorio: core
 Versión: 2.78-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: libcap.so=2-64, libpsx.so=2-64
 Estado SST: [ ]
 
-20. libgcobol
+21. libgcobol
 Paquete: libgcobol
 Repositorio: core
 Versión: 16.2.1+r23+gd564253eb6c8-1
@@ -298,7 +313,7 @@ Pruebas: dejagnu, expect, inetutils, python-pytest, tcl
 Proporciona: libgcobol.so=2-64
 Estado SST: [ ]
 
-21. libgnome games support
+22. libgnome games support
 Paquete: libgnome-games-support
 Repositorio: extra
 Versión: 1.8.2-4
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: libgnome-games-support-1.so=3-64
 Estado SST: [ ]
 
-22. libsrtp docs
+23. libsrtp docs
 Paquete: libsrtp-docs
 Repositorio: extra
 Versión: 1:2.8.3-1
@@ -328,7 +343,7 @@ Pruebas: procps-ng
 Proporciona: —
 Estado SST: [ ]
 
-23. libxrandr
+24. libxrandr
 Paquete: libxrandr
 Repositorio: extra
 Versión: 1.5.5-1
@@ -343,10 +358,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. linux firmware nfp
+25. linux firmware nfp
 Paquete: linux-firmware-nfp
 Repositorio: core
-Versión: 20261224-1
+Versión: 20261224-2
 Arquitectura: any
 Descripción: Firmware files for Linux - Firmware for Netronome Flow Processors
 Upstream: https://gitlab.com/kernel-firmware/linux-firmware
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-25. linux lts headers
+26. linux lts headers
 Paquete: linux-lts-headers
 Repositorio: core
 Versión: 6.18.71-2
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: LINUX-HEADERS
 Estado SST: [ ]
 
-26. lxqt powermanagement
+27. lxqt powermanagement
 Paquete: lxqt-powermanagement
 Repositorio: extra
 Versión: 2.5.0-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-27. man pages da
+28. man pages da
 Paquete: man-pages-da
 Repositorio: extra
 Versión: 4.31.0-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. mkvtoolnix gui
+29. mkvtoolnix gui
 Paquete: mkvtoolnix-gui
 Repositorio: extra
 Versión: 103.0-2
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-29. notification daemon
+30. notification daemon
 Paquete: notification-daemon
 Repositorio: extra
 Versión: 3.20.0-8
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-30. otf2 docs
+31. otf2 docs
 Paquete: otf2-docs
 Repositorio: extra
 Versión: 3.2-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. perl data hexdump
+32. perl data hexdump
 Paquete: perl-data-hexdump
 Repositorio: extra
 Versión: 0.04-3
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. perl dbd mysql
+33. perl dbd mysql
 Paquete: perl-dbd-mysql
 Repositorio: extra
 Versión: 4.055-2
@@ -478,7 +493,7 @@ Pruebas: mariadb, perl-test-deep
 Proporciona: —
 Estado SST: [ ]
 
-33. perl lingua translit
+34. perl lingua translit
 Paquete: perl-lingua-translit
 Repositorio: extra
 Versión: 0.29-6
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. plank
+35. plank
 Paquete: plank
 Repositorio: extra
 Versión: 0.11.89-6
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. pnetcdf openmpi
+36. pnetcdf openmpi
 Paquete: pnetcdf-openmpi
 Repositorio: extra
 Versión: 1.15.1-1
@@ -523,7 +538,22 @@ Pruebas: bc
 Proporciona: parallel-netcdf, parallel-netcdf-openmpi
 Estado SST: [ ]
 
-36. python inwx domrobot
+37. python hatch ziglang
+Paquete: python-hatch-ziglang
+Repositorio: extra
+Versión: 0.2.1-1
+Arquitectura: any
+Descripción: A Hatch build hook that compiles a Zig extension into the wheel
+Upstream: https://github.com/Kludex/hatch-ziglang
+Licencia: BSD-3-Clause
+Dependencias: python, python-hatchling, zig
+Opcionales: —
+Compilación: git, python-build, python-installer, python-uv-dynamic-versioning
+Pruebas: python-pytest
+Proporciona: —
+Estado SST: [ ]
+
+38. python inwx domrobot
 Paquete: python-inwx-domrobot
 Repositorio: extra
 Versión: 3.2.0-3
@@ -538,7 +568,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-37. python libguestfs
+39. python libguestfs
 Paquete: python-libguestfs
 Repositorio: extra
 Versión: 1.60.1-3
@@ -553,7 +583,7 @@ Pruebas: linux-lts, libvirt-python, ruby-minitest, ruby-test-unit
 Proporciona: —
 Estado SST: [ ]
 
-38. python overrides
+40. python overrides
 Paquete: python-overrides
 Repositorio: extra
 Versión: 7.7.0-4
@@ -568,7 +598,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-39. python pylint venv
+41. python pylint venv
 Paquete: python-pylint-venv
 Repositorio: extra
 Versión: 3.0.4-3
@@ -583,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. python pymupdf
+42. python pymupdf
 Paquete: python-pymupdf
 Repositorio: extra
 Versión: 2.3-1
@@ -598,7 +628,7 @@ Pruebas: mypy, python-fonttools, python-pandas, python-pillow, python-pytest, te
 Proporciona: —
 Estado SST: [ ]
 
-41. python virtualenv clone
+43. python virtualenv clone
 Paquete: python-virtualenv-clone
 Repositorio: extra
 Versión: 0.5.7-8
@@ -613,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python whitenoise
+44. python whitenoise
 Paquete: python-whitenoise
 Repositorio: extra
 Versión: 6.12.0-1
@@ -628,7 +658,7 @@ Pruebas: python-brotli, python-django, python-pytest, python-requests
 Proporciona: —
 Estado SST: [ ]
 
-43. python z3 solver
+45. python z3 solver
 Paquete: python-z3-solver
 Repositorio: extra
 Versión: 5.3.3-1
@@ -643,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. python zabbix api
+46. python zabbix api
 Paquete: python-zabbix-api
 Repositorio: extra
 Versión: 0.5.6-5
@@ -658,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. qemu ui sdl
+47. qemu ui sdl
 Paquete: qemu-ui-sdl
 Repositorio: extra
 Versión: 11.2.0-1
@@ -673,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. rocq stdlib
+48. rocq stdlib
 Paquete: rocq-stdlib
 Repositorio: extra
 Versión: 9.2.0-2
@@ -688,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. ruby rspec memory
+49. ruby rspec memory
 Paquete: ruby-rspec-memory
 Repositorio: extra
 Versión: 1.0.4-6
@@ -703,7 +733,7 @@ Pruebas: ruby-bake, ruby-bake-test, ruby-bake-test-external, ruby-bundler, ruby-
 Proporciona: —
 Estado SST: [ ]
 
-48. rxvt unicode terminfo
+50. rxvt unicode terminfo
 Paquete: rxvt-unicode-terminfo
 Repositorio: extra
 Versión: 9.32-1
@@ -718,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. soqt
+51. soqt
 Paquete: soqt
 Repositorio: extra
 Versión: 1.6.4-2
@@ -733,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. texlive formatsextra
+52. texlive formatsextra
 Paquete: texlive-formatsextra
 Repositorio: extra
 Versión: 2026.1-1
@@ -748,7 +778,7 @@ Pruebas: —
 Proporciona: texlive-aleph, texlive-antomega, texlive-eplain, texlive-hitex, texlive-jadetex, texlive-lambda, texlive-lollipop, texlive-mltex, texlive-mxedruli, texlive-omega, texlive-omegaware, texlive-otibet, texlive-passivetex, texlive-psizzl, texlive-startex, texlive-texsis, texlive-xmltex
 Estado SST: [ ]
 
-51. wayvnc
+53. wayvnc
 Paquete: wayvnc
 Repositorio: extra
 Versión: 0.10.2-1
@@ -763,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. wgetpaste
+54. wgetpaste
 Paquete: wgetpaste
 Repositorio: extra
 Versión: 2.34-2
@@ -778,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. xdg desktop portal pantheon
+55. xdg desktop portal pantheon
 Paquete: xdg-desktop-portal-pantheon
 Repositorio: extra
 Versión: 9.0.0-1
@@ -793,7 +823,7 @@ Pruebas: —
 Proporciona: xdg-desktop-portal-impl
 Estado SST: [ ]
 
-54. xorg server src
+56. xorg server src
 Paquete: xorg-server-src
 Repositorio: extra
 Versión: 26.1.0-5
@@ -808,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. xviewer
+57. xviewer
 Paquete: xviewer
 Repositorio: extra
 Versión: 3.4.21-1
@@ -823,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. yubikey personalization gui
+58. yubikey personalization gui
 Paquete: yubikey-personalization-gui
 Repositorio: extra
 Versión: 3.1.25-4

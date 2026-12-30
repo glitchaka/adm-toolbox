@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. dux qt runtime
 Paquete: dux-qt-runtime
 Repositorio: extra
-Versión: 0.4.92-1
+Versión: 0.4.93-1
 Arquitectura: x86_64
 Descripción: Quickshell QML runtime as a shared library with a C entry point
 Upstream: https://github.com/duxlabs-dev/dux-qt-runtime
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. eksctl
 Paquete: eksctl
 Repositorio: extra
-Versión: 0.232.0-1
+Versión: 0.233.0-1
 Arquitectura: x86_64
 Descripción: Command line tool for creating clusters on Amazon EKS
 Upstream: https://github.com/eksctl-io/eksctl
@@ -796,15 +796,15 @@ Estado SST: [ ]
 54. python pytrie
 Paquete: python-pytrie
 Repositorio: extra
-Versión: 0.4.0-10
+Versión: 0.5.0-1
 Arquitectura: any
 Descripción: A pure Python implementation of the trie data structure
 Upstream: https://github.com/gsakkis/pytrie
 Licencia: BSD-3-Clause
 Dependencias: python, python-sortedcontainers
 Opcionales: —
-Compilación: python-build, python-installer, python-setuptools, python-wheel
-Pruebas: python-tests
+Compilación: git, python-build, python-installer, python-uv-build
+Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 

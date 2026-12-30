@@ -46,7 +46,7 @@ Estado SST: [ ]
 4. deepin network core
 Paquete: deepin-network-core
 Repositorio: extra
-Versión: 6.3.2-1
+Versión: 6.3.3-1
 Arquitectura: x86_64
 Descripción: DDE network library and plugins
 Upstream: https://github.com/linuxdeepin/dde-network-core
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell dbus
 Paquete: haskell-dbus
 Repositorio: extra
-Versión: 1.4.1-2
+Versión: 1.4.2-1
 Arquitectura: x86_64
 Descripción: A client library for the D-Bus IPC system
 Upstream: https://john-millikin.com/software/haskell-dbus/
@@ -556,15 +556,15 @@ Estado SST: [ ]
 38. python primp
 Paquete: python-primp
 Repositorio: extra
-Versión: 2.0.3-1
+Versión: 2.1.0-1
 Arquitectura: x86_64
 Descripción: HTTP client that can impersonate web browsers
 Upstream: https://github.com/deedy5/primp
 Licencia: MIT
 Dependencias: glibc, libgcc, python, zstd
-Opcionales: —
+Opcionales: chromium: for CDP browser rendering
 Compilación: cargo, cmake, git, python-build, python-installer, python-maturin
-Pruebas: python-certifi, python-pytest, python-pytest-asyncio
+Pruebas: chromium, python-certifi, python-pytest, python-pytest-asyncio
 Proporciona: —
 Estado SST: [ ]
 
