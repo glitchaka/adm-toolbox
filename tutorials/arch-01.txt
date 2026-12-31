@@ -31,7 +31,7 @@ Estado SST: [ ]
 3. cabal install
 Paquete: cabal-install
 Repositorio: extra
-Versión: 3.10.3.0-198
+Versión: 3.10.3.0-199
 Arquitectura: x86_64
 Descripción: The command-line interface for Cabal and Hackage.
 Upstream: https://hackage.haskell.org/package/cabal-install
@@ -58,7 +58,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-5. dpf plugins clap
+5. dotnet runtime 11 0
+Paquete: dotnet-runtime-11.0
+Repositorio: extra
+Versión: 11.0.1.sdk101-2
+Arquitectura: x86_64
+Descripción: The .NET Core runtime
+Upstream: https://dotnet.microsoft.com
+Licencia: MIT
+Dependencias: dotnet-host, glibc, icu, krb5, libgcc, libstdc++, libunwind, zlib, openssl-3
+Opcionales: lttng-ust2.12: CoreCLR tracing
+Compilación: bash, clang20, cmake, dotnet-sdk, dotnet-source-built-artifacts, git, icu, krb5, libgit2, libunwind, libxml2, lldb, llvm20, lttng-ust2.12, ninja, nodejs, openssl-3, systemd, zlib
+Pruebas: —
+Proporciona: dotnet-runtime=11.0, dotnet-runtime-11.0
+Estado SST: [ ]
+
+6. dpf plugins clap
 Paquete: dpf-plugins-clap
 Repositorio: extra
 Versión: 1.7-3
@@ -73,7 +88,7 @@ Pruebas: lv2lint, kxstudio-lv2-extensions
 Proporciona: —
 Estado SST: [ ]
 
-6. egl x11
+7. egl x11
 Paquete: egl-x11
 Repositorio: extra
 Versión: 1.0.7-1
@@ -88,7 +103,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-7. elementary wallpapers
+8. elementary wallpapers
 Paquete: elementary-wallpapers
 Repositorio: extra
 Versión: 8.0.0-2
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. firefox developer edition i18n is
+9. firefox developer edition i18n is
 Paquete: firefox-developer-edition-i18n-is
 Repositorio: extra
 Versión: 163.0b7-1
@@ -118,7 +133,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. firefox i18n ka
+10. firefox i18n ka
 Paquete: firefox-i18n-ka
 Repositorio: extra
 Versión: 162.0.2-1
@@ -133,7 +148,7 @@ Pruebas: —
 Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
-10. firefox i18n ne np
+11. firefox i18n ne np
 Paquete: firefox-i18n-ne-np
 Repositorio: extra
 Versión: 162.0.2-1
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
-11. fluidsynth
+12. fluidsynth
 Paquete: fluidsynth
 Repositorio: extra
 Versión: 2.6.4-1
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: libfluidsynth.so=3-64, soundfont-synthesizer
 Estado SST: [ ]
 
-12. freeplane
+13. freeplane
 Paquete: freeplane
 Repositorio: extra
 Versión: 1.13.5-1
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. gambas3 gb hash
+14. gambas3 gb hash
 Paquete: gambas3-gb-hash
 Repositorio: extra
 Versión: 3.22.2-3
@@ -193,10 +208,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. glacier calc
+15. glacier calc
 Paquete: glacier-calc
 Repositorio: extra
-Versión: 0.4.6-1
+Versión: 0.4.7-1
 Arquitectura: x86_64
 Descripción: Nemo calculator
 Upstream: https://github.com/nemomobile-ux/glacier-calc
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. gst plugins base libs
+16. gst plugins base libs
 Paquete: gst-plugins-base-libs
 Repositorio: extra
 Versión: 1.28.10-3
@@ -223,10 +238,10 @@ Pruebas: xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-16. haskell cryptohash sha1
+17. haskell cryptohash sha1
 Paquete: haskell-cryptohash-sha1
 Repositorio: extra
-Versión: 0.11.101.0-264
+Versión: 0.11.101.0-265
 Arquitectura: x86_64
 Descripción: Fast, pure and practical SHA-1 implementation
 Upstream: https://github.com/hvr/cryptohash-sha1
@@ -238,10 +253,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. haskell css text
+18. haskell css text
 Paquete: haskell-css-text
 Repositorio: extra
-Versión: 0.1.3.0-467
+Versión: 0.1.3.0-468
 Arquitectura: x86_64
 Descripción: CSS parser and renderer.
 Upstream: https://www.yesodweb.com/
@@ -253,10 +268,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. haskell lambdabot trusted
+19. haskell lambdabot trusted
 Paquete: haskell-lambdabot-trusted
 Repositorio: extra
-Versión: 5.3.1.2-369
+Versión: 5.3.1.2-370
 Arquitectura: x86_64
 Descripción: Lambdabot trusted code.
 Upstream: https://wiki.haskell.org/Lambdabot
@@ -268,10 +283,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. haskell nanospec
+20. haskell nanospec
 Paquete: haskell-nanospec
 Repositorio: extra
-Versión: 0.2.2-694
+Versión: 0.2.2-696
 Arquitectura: x86_64
 Descripción: A lightweight implementation of a subset of Hspec's API
 Upstream: https://github.com/commercialhaskell/nanospec
@@ -283,10 +298,10 @@ Pruebas: haskell-hspec, haskell-silently
 Proporciona: —
 Estado SST: [ ]
 
-20. haskell persistent
+21. haskell persistent
 Paquete: haskell-persistent
 Repositorio: extra
-Versión: 2.14.6.3-58
+Versión: 2.14.6.3-59
 Arquitectura: x86_64
 Descripción: Type-safe, multi-backend data serialization
 Upstream: http://www.yesodweb.com/book/persistent
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. iddawc
+22. iddawc
 Paquete: iddawc
 Repositorio: extra
 Versión: 1.1.9-2
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: libiddawc.so=1.1-64
 Estado SST: [ ]
 
-22. junit
+23. junit
 Paquete: junit
 Repositorio: extra
 Versión: 4.13.2-2
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. level zero headers
+24. level zero headers
 Paquete: level-zero-headers
 Repositorio: extra
 Versión: 1.34.0-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. libhx
+25. libhx
 Paquete: libhx
 Repositorio: extra
 Versión: 5.8-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: libHX.so=43-64
 Estado SST: [ ]
 
-25. libnma gtk4
+26. libnma gtk4
 Paquete: libnma-gtk4
 Repositorio: extra
 Versión: 1.10.6-3
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: libnma-gtk4.so=0-64
 Estado SST: [ ]
 
-26. libpcap
+27. libpcap
 Paquete: libpcap
 Repositorio: core
 Versión: 1.11.1-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libpcap.so=1-64
 Estado SST: [ ]
 
-27. libreoffice fresh pt
+28. libreoffice fresh pt
 Paquete: libreoffice-fresh-pt
 Repositorio: extra
 Versión: 26.8.3-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: libreoffice-pt, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-28. libreoffice fresh vi
+29. libreoffice fresh vi
 Paquete: libreoffice-fresh-vi
 Repositorio: extra
 Versión: 26.8.3-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: libreoffice-vi, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-29. libreoffice still mn
+30. libreoffice still mn
 Paquete: libreoffice-still-mn
 Repositorio: extra
 Versión: 26.2.7-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: libreoffice-mn, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-30. libvoikko
+31. libvoikko
 Paquete: libvoikko
 Repositorio: extra
 Versión: 4.3.3-3
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. libxdamage
+32. libxdamage
 Paquete: libxdamage
 Repositorio: extra
 Versión: 1.1.7-1
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. llvm21 libs
+33. llvm21 libs
 Paquete: llvm21-libs
 Repositorio: extra
 Versión: 21.1.8-2
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. loongarch64 linux gnu binutils
+34. loongarch64 linux gnu binutils
 Paquete: loongarch64-linux-gnu-binutils
 Repositorio: extra
 Versión: 2.47-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. monitoring plugins
+35. monitoring plugins
 Paquete: monitoring-plugins
 Repositorio: extra
 Versión: 3.0.3-3
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: nagios-plugins
 Estado SST: [ ]
 
-35. neko
+36. neko
 Paquete: neko
 Repositorio: extra
 Versión: 2.4.1-7
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. nextcloud app notes
+37. nextcloud app notes
 Paquete: nextcloud-app-notes
 Repositorio: extra
 Versión: 6.1.2-1
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-37. notmuch runtime
+38. notmuch runtime
 Paquete: notmuch-runtime
 Repositorio: extra
 Versión: 0.40-2
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. opensearch discovery ec2 plugin
+39. opensearch discovery ec2 plugin
 Paquete: opensearch-discovery-ec2-plugin
 Repositorio: extra
 Versión: 3.10.1-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. oxygen icons svg
+40. oxygen icons svg
 Paquete: oxygen-icons-svg
 Repositorio: extra
 Versión: 1:6.33.0-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. pacoloco
+41. pacoloco
 Paquete: pacoloco
 Repositorio: extra
 Versión: 1.9-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. perl config general
+42. perl config general
 Paquete: perl-config-general
 Repositorio: extra
 Versión: 2.69-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. perl guard
+43. perl guard
 Paquete: perl-guard
 Repositorio: extra
 Versión: 1.023-19
@@ -628,7 +643,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-43. perl www robotrules
+44. perl www robotrules
 Paquete: perl-www-robotrules
 Repositorio: extra
 Versión: 6.03-1
@@ -643,7 +658,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-44. python cysignals
+45. python cysignals
 Paquete: python-cysignals
 Repositorio: extra
 Versión: 1.13.1-2
@@ -658,10 +673,10 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-45. python jsbeautifier
+46. python jsbeautifier
 Paquete: python-jsbeautifier
 Repositorio: extra
-Versión: 2.0.3-1
+Versión: 2.1.0-1
 Arquitectura: any
 Descripción: JavaScript unobfuscator and beautifier
 Upstream: https://github.com/beautify-web/js-beautify
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. python mailmanclient
+47. python mailmanclient
 Paquete: python-mailmanclient
 Repositorio: extra
 Versión: 3.3.5-10
@@ -688,7 +703,7 @@ Pruebas: mailman3, python-falcon, python-httpx, python-pytest, python-pytest-asy
 Proporciona: —
 Estado SST: [ ]
 
-47. python shellingham
+48. python shellingham
 Paquete: python-shellingham
 Repositorio: extra
 Versión: 1.5.4-4
@@ -703,7 +718,7 @@ Pruebas: python-pytest, python-pytest-mock
 Proporciona: —
 Estado SST: [ ]
 
-48. python twisted
+49. python twisted
 Paquete: python-twisted
 Repositorio: extra
 Versión: 26.10.0-1
@@ -718,7 +733,7 @@ Pruebas: cairo, git, glib2, gtk3, libffi, libgirepository, openssh, python-bcryp
 Proporciona: —
 Estado SST: [ ]
 
-49. qemu system alpha firmware
+50. qemu system alpha firmware
 Paquete: qemu-system-alpha-firmware
 Repositorio: extra
 Versión: 11.2.0-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. qmidiarp standalone
+51. qmidiarp standalone
 Paquete: qmidiarp-standalone
 Repositorio: extra
 Versión: 0.7.5-1
@@ -748,7 +763,7 @@ Pruebas: lv2lint
 Proporciona: —
 Estado SST: [ ]
 
-51. rav1e
+52. rav1e
 Paquete: rav1e
 Repositorio: extra
 Versión: 0.8.1-3
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: librav1e.so=0.8-64
 Estado SST: [ ]
 
-52. samplv1 lv2
+53. samplv1 lv2
 Paquete: samplv1-lv2
 Repositorio: extra
 Versión: 1.5.3-1
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. solr
+54. solr
 Paquete: solr
 Repositorio: extra
 Versión: 10.1.0-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. synbak
+55. synbak
 Paquete: synbak
 Repositorio: extra
 Versión: 3.8.5-1
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. tesseract data ara
+56. tesseract data ara
 Paquete: tesseract-data-ara
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-56. tesseract data kaz
+57. tesseract data kaz
 Paquete: tesseract-data-kaz
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-57. tesseract data slv
+58. tesseract data slv
 Paquete: tesseract-data-slv
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-58. tflint
+59. tflint
 Paquete: tflint
 Repositorio: extra
 Versión: 0.65.0-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. vlc plugin xml
+60. vlc plugin xml
 Paquete: vlc-plugin-xml
 Repositorio: extra
 Versión: 3.0.24-8
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. vulkan utility libraries
+61. vulkan utility libraries
 Paquete: vulkan-utility-libraries
 Repositorio: extra
 Versión: 1.4.370.0-1
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. webkit2gtk 4 1
+62. webkit2gtk 4 1
 Paquete: webkit2gtk-4.1
 Repositorio: extra
 Versión: 2.54.6-1
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: libjavascriptcoregtk-4.1.so=0-64, libwebkit2gtk-4.1.so=0-64
 Estado SST: [ ]
 
-62. wtype
+63. wtype
 Paquete: wtype
 Repositorio: extra
 Versión: 0.4-2
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. xfdesktop
+64. xfdesktop
 Paquete: xfdesktop
 Repositorio: extra
 Versión: 4.20.3-1
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-64. zita resampler
+65. zita resampler
 Paquete: zita-resampler
 Repositorio: extra
 Versión: 1.11.2-3

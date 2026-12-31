@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell microaeson
 Paquete: haskell-microaeson
 Repositorio: extra
-Versión: 0.1.0.3-145
+Versión: 0.1.0.3-146
 Arquitectura: x86_64
 Descripción: A tiny JSON library with light dependency footprint
 Upstream: https://github.com/haskell-hvr/microaeson.git
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell tasty discover
 Paquete: haskell-tasty-discover
 Repositorio: extra
-Versión: 5.2.0-8
+Versión: 5.2.0-9
 Arquitectura: x86_64
 Descripción: Test discovery for the tasty framework
 Upstream: https://github.com/haskell-works/tasty-discover
@@ -271,15 +271,15 @@ Estado SST: [ ]
 19. haskell tasty expected failure
 Paquete: haskell-tasty-expected-failure
 Repositorio: extra
-Versión: 0.12.3-903
+Versión: 0.12.4-2
 Arquitectura: x86_64
 Descripción: Mark tasty tests as failure expected
 Upstream: https://github.com/nomeata/tasty-expected-failure
 Licencia: MIT
-Dependencias: ghc-libs, haskell-tagged, haskell-tasty, haskell-unbounded-delays
+Dependencias: ghc-libs, haskell-tasty
 Opcionales: —
-Compilación: ghc
-Pruebas: haskell-hedgehog, haskell-tasty-golden, haskell-tasty-hedgehog, haskell-tasty-hunit
+Compilación: ghc, uusi
+Pruebas: haskell-hedgehog, haskell-monad-control, haskell-tasty-golden, haskell-tasty-hedgehog, haskell-tasty-hunit
 Proporciona: —
 Estado SST: [ ]
 

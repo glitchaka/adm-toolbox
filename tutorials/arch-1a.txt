@@ -73,7 +73,22 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-6. ausweisapp
+6. aspnet targeting pack 11 0
+Paquete: aspnet-targeting-pack-11.0
+Repositorio: extra
+Versión: 11.0.1.sdk101-2
+Arquitectura: x86_64
+Descripción: The ASP.NET Core targeting pack
+Upstream: https://dotnet.microsoft.com
+Licencia: MIT
+Dependencias: dotnet-targeting-pack
+Opcionales: bash-completion: Bash completion support
+Compilación: bash, clang20, cmake, dotnet-sdk, dotnet-source-built-artifacts, git, icu, krb5, libgit2, libunwind, libxml2, lldb, llvm20, lttng-ust2.12, ninja, nodejs, openssl-3, systemd, zlib
+Pruebas: —
+Proporciona: aspnet-targeting-pack=11.0, aspnet-targeting-pack-11.0
+Estado SST: [ ]
+
+7. ausweisapp
 Paquete: ausweisapp
 Repositorio: extra
 Versión: 2.6.3-2
@@ -88,7 +103,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-7. botan
+8. botan
 Paquete: botan
 Repositorio: extra
 Versión: 3.14.1-1
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. ca certificates mozilla
+9. ca certificates mozilla
 Paquete: ca-certificates-mozilla
 Repositorio: core
 Versión: 3.135-1
@@ -118,7 +133,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. cl asdf flv
+10. cl asdf flv
 Paquete: cl-asdf-flv
 Repositorio: extra
 Versión: 2.2-1
@@ -133,7 +148,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. clangd tidy
+11. clangd tidy
 Paquete: clangd-tidy
 Repositorio: extra
 Versión: 1.1.1-1
@@ -148,7 +163,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-11. comrak
+12. comrak
 Paquete: comrak
 Repositorio: extra
 Versión: 1.5.0-1
@@ -163,7 +178,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-12. dcmtk
+13. dcmtk
 Paquete: dcmtk
 Repositorio: extra
 Versión: 3.7.1-2
@@ -178,7 +193,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-13. deepin gomoku
+14. deepin gomoku
 Paquete: deepin-gomoku
 Repositorio: extra
 Versión: 6.0.7-3
@@ -193,7 +208,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. drupal
+15. drupal
 Paquete: drupal
 Repositorio: extra
 Versión: 12.0.1-1
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. dump1090 rs
+16. dump1090 rs
 Paquete: dump1090_rs
 Repositorio: extra
 Versión: 0.8.1-2
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. firefox i18n oc
+17. firefox i18n oc
 Paquete: firefox-i18n-oc
 Repositorio: extra
 Versión: 162.0.2-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
-17. gexiv2
+18. gexiv2
 Paquete: gexiv2
 Repositorio: extra
 Versión: 0.16.2-2
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: libgexiv2-0.16.so=4-64
 Estado SST: [ ]
 
-18. haskell annotated wl pprint
+19. haskell annotated wl pprint
 Paquete: haskell-annotated-wl-pprint
 Repositorio: extra
 Versión: 0.7.0-29
@@ -268,10 +283,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. haskell optics
+20. haskell optics
 Paquete: haskell-optics
 Repositorio: extra
-Versión: 0.4.2.1-4
+Versión: 0.4.2.1-5
 Arquitectura: x86_64
 Descripción: Optics as an abstract interface
 Upstream: https://github.com/well-typed/optics
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. haskell placeholders
+21. haskell placeholders
 Paquete: haskell-placeholders
 Repositorio: extra
 Versión: 0.1-28
@@ -298,10 +313,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. haskell witherable
+22. haskell witherable
 Paquete: haskell-witherable
 Repositorio: extra
-Versión: 0.5-42
+Versión: 0.5-43
 Arquitectura: x86_64
 Descripción: filterable traversable
 Upstream: https://github.com/fumieval/witherable
@@ -313,10 +328,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. haskell yesod static
+23. haskell yesod static
 Paquete: haskell-yesod-static
 Repositorio: extra
-Versión: 1.6.1.3-132
+Versión: 1.6.1.3-133
 Arquitectura: x86_64
 Descripción: Static file serving subsite for Yesod Web Framework.
 Upstream: http://www.yesodweb.com/
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. innoextract
+24. innoextract
 Paquete: innoextract
 Repositorio: extra
 Versión: 1.9-18
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-24. libcrypto awslc
+25. libcrypto awslc
 Paquete: libcrypto-awslc
 Repositorio: extra
 Versión: 5.19.0-1
@@ -358,7 +373,7 @@ Pruebas: —
 Proporciona: aws-lc, libcrypto-awslc.so=1-64
 Estado SST: [ ]
 
-25. liboggz
+26. liboggz
 Paquete: liboggz
 Repositorio: extra
 Versión: 1.1.3-1
@@ -373,7 +388,7 @@ Pruebas: —
 Proporciona: liboggz.so=2-64
 Estado SST: [ ]
 
-26. libplacebo
+27. libplacebo
 Paquete: libplacebo
 Repositorio: extra
 Versión: 7.387.0-2
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libplacebo.so=387-64
 Estado SST: [ ]
 
-27. librevenge
+28. librevenge
 Paquete: librevenge
 Repositorio: extra
 Versión: 0.0.7-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-28. libsidplayfp
+29. libsidplayfp
 Paquete: libsidplayfp
 Repositorio: extra
 Versión: 3.3.0-1
@@ -418,7 +433,7 @@ Pruebas: —
 Proporciona: libsidplayfp.so=7-64, libstilview.so=0-64
 Estado SST: [ ]
 
-29. llm manager
+30. llm manager
 Paquete: llm-manager
 Repositorio: extra
 Versión: 1.2.1-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: ollama-environment
 Estado SST: [ ]
 
-30. lv2lint
+31. lv2lint
 Paquete: lv2lint
 Repositorio: extra
 Versión: 0.16.2-3
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. lxterminal
+32. lxterminal
 Paquete: lxterminal
 Repositorio: extra
 Versión: 0.4.1-2
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. pastel
+33. pastel
 Paquete: pastel
 Repositorio: extra
 Versión: 0.12.0-1
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. perl algorithm annotate
+34. perl algorithm annotate
 Paquete: perl-algorithm-annotate
 Repositorio: extra
 Versión: 0.10-18
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl inline
+35. perl inline
 Paquete: perl-inline
 Repositorio: extra
 Versión: 0.87-1
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl sort naturally
+36. perl sort naturally
 Paquete: perl-sort-naturally
 Repositorio: extra
 Versión: 1.03-13
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. python astor
+37. python astor
 Paquete: python-astor
 Repositorio: extra
 Versión: 0.8.1-10
@@ -538,7 +553,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-37. python bluepy
+38. python bluepy
 Paquete: python-bluepy
 Repositorio: extra
 Versión: 1.3.0-12
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. python hatch gettext
+39. python hatch gettext
 Paquete: python-hatch-gettext
 Repositorio: extra
 Versión: 1.1.5-1
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. python mdx gh links
+40. python mdx gh links
 Paquete: python-mdx-gh-links
 Repositorio: extra
 Versión: 0.4-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. python openapi core
+41. python openapi core
 Paquete: python-openapi-core
 Repositorio: extra
 Versión: 0.23.1-1
@@ -598,7 +613,7 @@ Pruebas: python-aiohttp, python-aioitertools, python-django, python-django-rest-
 Proporciona: —
 Estado SST: [ ]
 
-41. python pysmbc
+42. python pysmbc
 Paquete: python-pysmbc
 Repositorio: extra
 Versión: 1.0.25.1-6
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. python qiniu
+43. python qiniu
 Paquete: python-qiniu
 Repositorio: extra
 Versión: 7.20.1-1
@@ -628,7 +643,7 @@ Pruebas: python-pytest, python-freezegun
 Proporciona: —
 Estado SST: [ ]
 
-43. python sentinels
+44. python sentinels
 Paquete: python-sentinels
 Repositorio: extra
 Versión: 1.1.1-2
@@ -643,7 +658,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python validate email
+45. python validate email
 Paquete: python-validate-email
 Repositorio: extra
 Versión: 1.3-14
@@ -658,7 +673,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-45. ruby get process mem
+46. ruby get process mem
 Paquete: ruby-get_process_mem
 Repositorio: extra
 Versión: 1.0.0-1
@@ -673,7 +688,7 @@ Pruebas: ruby-bundler
 Proporciona: —
 Estado SST: [ ]
 
-46. rustdesk server
+47. rustdesk server
 Paquete: rustdesk-server
 Repositorio: extra
 Versión: 1.1.16-2
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. skanpage
+48. skanpage
 Paquete: skanpage
 Repositorio: extra
 Versión: 26.12.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. stunnel
+49. stunnel
 Paquete: stunnel
 Repositorio: extra
 Versión: 5.83-1
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. texlive langcjk
+50. texlive langcjk
 Paquete: texlive-langcjk
 Repositorio: extra
 Versión: 2026.1-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: texlive-adobemapping, texlive-c90, texlive-cjk, texlive-cjk-gs-integrate, texlive-cjkpunct, texlive-cjkutils, texlive-dnp, texlive-evangelion-jfm, texlive-fixjfm, texlive-garuda-c90, texlive-jfmutil, texlive-norasi-c90, texlive-pxtatescale, texlive-xcjk2uni, texlive-xecjk, texlive-zitie, texlive-zxjafont
 Estado SST: [ ]
 
-50. vim ansible
+51. vim ansible
 Paquete: vim-ansible
 Repositorio: extra
 Versión: 5.0-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. vlc plugin aalib
+52. vlc plugin aalib
 Paquete: vlc-plugin-aalib
 Repositorio: extra
 Versión: 3.0.24-8
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. xf86 video ati
+53. xf86 video ati
 Paquete: xf86-video-ati
 Repositorio: extra
 Versión: 1:22.0.0-4
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. xf86 video intel
+54. xf86 video intel
 Paquete: xf86-video-intel
 Repositorio: extra
 Versión: 1:2.99.917+939+g4a64400e-3
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: xf86-video-intel-uxa, xf86-video-intel-sna
 Estado SST: [ ]
 
-54. xfwm4
+55. xfwm4
 Paquete: xfwm4
 Repositorio: extra
 Versión: 4.20.0-2
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. xorg bdftopcf
+56. xorg bdftopcf
 Paquete: xorg-bdftopcf
 Repositorio: extra
 Versión: 1.1.2-1
@@ -823,7 +838,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-56. xorg setxkbmap
+57. xorg setxkbmap
 Paquete: xorg-setxkbmap
 Repositorio: extra
 Versión: 1.3.5-1
@@ -838,7 +853,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-57. yajl
+58. yajl
 Paquete: yajl
 Repositorio: extra
 Versión: 2.1.0-7
@@ -853,7 +868,7 @@ Pruebas: —
 Proporciona: libyajl.so=2-64
 Estado SST: [ ]
 
-58. yoshimi standalone
+59. yoshimi standalone
 Paquete: yoshimi-standalone
 Repositorio: extra
 Versión: 2.3.6.6-1

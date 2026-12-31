@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell apply refact
 Paquete: haskell-apply-refact
 Repositorio: extra
-Versión: 0.15.0.0-56
+Versión: 0.15.0.0-57
 Arquitectura: x86_64
 Descripción: Perform refactorings specified by the refact library.
 Upstream: https://github.com/mpickering/apply-refact
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell hasql transaction
 Paquete: haskell-hasql-transaction
 Repositorio: extra
-Versión: 1.1.0.1-34
+Versión: 1.1.0.1-35
 Arquitectura: x86_64
 Descripción: A composable abstraction over the retryable transactions for Hasql
 Upstream: https://github.com/nikita-volkov/hasql-transaction
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. haskell hls floskell plugin
 Paquete: haskell-hls-floskell-plugin
 Repositorio: extra
-Versión: 2.6.0.0-8
+Versión: 2.6.0.0-9
 Arquitectura: x86_64
 Descripción: Integration with the Floskell code formatter
 Upstream: https://hackage.haskell.org/package/hls-floskell-plugin
@@ -523,7 +523,22 @@ Pruebas: protobuf, python-aiobotocore, python-aiohttp, python-aiopg, python-aios
 Proporciona: —
 Estado SST: [ ]
 
-36. python pysocks
+36. python pyfiglet
+Paquete: python-pyfiglet
+Repositorio: extra
+Versión: 1.0.4-3
+Arquitectura: any
+Descripción: An implementation of figlet written in Python
+Upstream: https://github.com/pwaller/pyfiglet
+Licencia: MIT
+Dependencias: python
+Opcionales: —
+Compilación: git, python-build, python-installer, python-setuptools, python-wheel
+Pruebas: —
+Proporciona: —
+Estado SST: [ ]
+
+37. python pysocks
 Paquete: python-pysocks
 Repositorio: extra
 Versión: 1.7.1-12
@@ -538,7 +553,7 @@ Pruebas: —
 Proporciona: python-socks
 Estado SST: [ ]
 
-37. python suds
+38. python suds
 Paquete: python-suds
 Repositorio: extra
 Versión: 1.4.5.0-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. python thrift
+39. python thrift
 Paquete: python-thrift
 Repositorio: extra
 Versión: 0.22.0-7
@@ -568,7 +583,7 @@ Pruebas: python-tornado, python-twisted
 Proporciona: —
 Estado SST: [ ]
 
-39. python typer
+40. python typer
 Paquete: python-typer
 Repositorio: extra
 Versión: 0.29.5-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. qt5 translations
+41. qt5 translations
 Paquete: qt5-translations
 Repositorio: extra
 Versión: 5.15.19-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. qtforkawesome doc
+42. qtforkawesome doc
 Paquete: qtforkawesome-doc
 Repositorio: extra
 Versión: 0.3.5-1
@@ -613,7 +628,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-42. ruby crass
+43. ruby crass
 Paquete: ruby-crass
 Repositorio: extra
 Versión: 1.0.8-1
@@ -628,7 +643,7 @@ Pruebas: ruby-minitest
 Proporciona: —
 Estado SST: [ ]
 
-43. ruby faraday retry
+44. ruby faraday retry
 Paquete: ruby-faraday-retry
 Repositorio: extra
 Versión: 1.0.4-1
@@ -643,7 +658,7 @@ Pruebas: ruby-bundler, ruby-faraday-multipart, ruby-rake, ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-44. ruby loofah
+45. ruby loofah
 Paquete: ruby-loofah
 Repositorio: extra
 Versión: 2.25.3-1
@@ -658,7 +673,7 @@ Pruebas: ruby-minitest, ruby-rake, ruby-rr
 Proporciona: —
 Estado SST: [ ]
 
-45. thunderbird i18n zh tw
+46. thunderbird i18n zh tw
 Paquete: thunderbird-i18n-zh-tw
 Repositorio: extra
 Versión: 162.0-1
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. timescaledb tune
+47. timescaledb tune
 Paquete: timescaledb-tune
 Repositorio: extra
 Versión: 0.19.1-1
@@ -688,7 +703,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-47. tldp howtos html single
+48. tldp howtos html single
 Paquete: tldp-howtos-html-single
 Repositorio: extra
 Versión: 20161114-4
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. vim spell pl
+49. vim spell pl
 Paquete: vim-spell-pl
 Repositorio: extra
 Versión: 20220628-2
@@ -718,7 +733,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-49. vlc plugin freetype
+50. vlc plugin freetype
 Paquete: vlc-plugin-freetype
 Repositorio: extra
 Versión: 3.0.24-8
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. xfce4 volumed pulse
+51. xfce4 volumed pulse
 Paquete: xfce4-volumed-pulse
 Repositorio: extra
 Versión: 0.3.1-1
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. zabbix frontend php
+52. zabbix frontend php
 Paquete: zabbix-frontend-php
 Repositorio: extra
 Versión: 8.0.1-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. znc clientbuffer
+53. znc clientbuffer
 Paquete: znc-clientbuffer
 Repositorio: extra
 Versión: 1.0.53-2

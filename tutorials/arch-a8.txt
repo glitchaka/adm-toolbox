@@ -91,7 +91,7 @@ Estado SST: [ ]
 7. haskell commonmark extensions
 Paquete: haskell-commonmark-extensions
 Repositorio: extra
-Versión: 0.2.8-14
+Versión: 0.2.8-15
 Arquitectura: x86_64
 Descripción: Pure Haskell commonmark parser
 Upstream: https://github.com/jgm/commonmark-hs
@@ -106,7 +106,7 @@ Estado SST: [ ]
 8. haskell generic arbitrary
 Paquete: haskell-generic-arbitrary
 Repositorio: extra
-Versión: 1.0.1.2-4
+Versión: 1.0.1.2-5
 Arquitectura: x86_64
 Descripción: Generic implementation for QuickCheck's Arbitrary
 Upstream: https://github.com/typeable/generic-arbitrary#readme
@@ -121,7 +121,7 @@ Estado SST: [ ]
 9. haskell generically
 Paquete: haskell-generically
 Repositorio: extra
-Versión: 0.1.1-171
+Versión: 0.1.1-172
 Arquitectura: x86_64
 Descripción: Generically newtype to use with DerivingVia
 Upstream: https://github.com/haskell-compat/generically.git
@@ -136,7 +136,7 @@ Estado SST: [ ]
 10. haskell rio
 Paquete: haskell-rio
 Repositorio: extra
-Versión: 0.1.25.0-39
+Versión: 0.1.25.0-40
 Arquitectura: x86_64
 Descripción: A standard library for Haskell
 Upstream: https://github.com/commercialhaskell/rio
@@ -151,7 +151,7 @@ Estado SST: [ ]
 11. haskell unicode show
 Paquete: haskell-unicode-show
 Repositorio: extra
-Versión: 0.1.1.1-248
+Versión: 0.1.1.1-249
 Arquitectura: x86_64
 Descripción: Print and show in unicode
 Upstream: https://github.com/nushio3/unicode-show#readme
@@ -346,16 +346,16 @@ Estado SST: [ ]
 24. obs studio
 Paquete: obs-studio
 Repositorio: extra
-Versión: 33.0.3-1
+Versión: 33.1.0-1
 Arquitectura: x86_64
 Descripción: Free, open source software for live streaming and recording
 Upstream: https://obsproject.com
 Licencia: GPL-2.0-only
 Dependencias: alsa-lib, cef, curl, ffmpeg, fontconfig, freetype2, glib2, glibc, hicolor-icon-theme, jack, jansson, libdatachannel, libdrm, libfdk-aac, libgcc, libglvnd, libpipewire, libpulse, libstdc++, libva, libvpl, libx11, libxcb, libxkbcommon, luajit, mbedtls3, pciutils, python, qrcodegencpp-cmake, qt6-base, qt6-svg, rnnoise, speexdsp, systemd-libs, util-linux-libs, v4l-utils, wayland, x264, zlib
-Opcionales: libva-intel-driver: hardware encoding for older Intel GPUs, intel-media-driver: hardware encoding for recent Intel GPUs, libva-mesa-driver: hardware encoding, sndio: Sndio input client, v4l2loopback-dkms: virtual camera support, xdg-desktop-portal-impl: Wayland window/screen capture
-Compilación: asio, cmake, extra-cmake-modules, ffnvcodec-headers, git, nlohmann-json, simde, sndio, swig, uthash, websocketpp
+Opcionales: libva-intel-driver: hardware encoding for older Intel GPUs, intel-media-driver: hardware encoding for recent Intel GPUs, libva-mesa-driver: hardware encoding, v4l2loopback-dkms: virtual camera support, xdg-desktop-portal-impl: Wayland window/screen capture
+Compilación: asio, cmake, extra-cmake-modules, ffnvcodec-headers, git, nlohmann-json, simde, swig, uthash, vst3sdk, websocketpp
 Pruebas: —
-Proporciona: obs-studio-plugin-browser=33.0.3
+Proporciona: obs-studio-plugin-browser=33.1.0
 Estado SST: [ ]
 
 25. openbao plugin auth aws

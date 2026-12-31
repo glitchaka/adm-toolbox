@@ -58,7 +58,22 @@ Pruebas: kxstudio-lv2-extensions, lv2lint, xorg-server-xvfb
 Proporciona: —
 Estado SST: [ ]
 
-5. f2fs tools
+5. dotnet sdk 11 0
+Paquete: dotnet-sdk-11.0
+Repositorio: extra
+Versión: 11.0.1.sdk101-2
+Arquitectura: x86_64
+Descripción: The .NET Core SDK
+Upstream: https://dotnet.microsoft.com
+Licencia: MIT
+Dependencias: dotnet-runtime-11.0, dotnet-targeting-pack-11.0, glibc, libgcc, libstdc++
+Opcionales: aspnet-targeting-pack: Build ASP.NET Core applications
+Compilación: bash, clang20, cmake, dotnet-sdk, dotnet-source-built-artifacts, git, icu, krb5, libgit2, libunwind, libxml2, lldb, llvm20, lttng-ust2.12, ninja, nodejs, openssl-3, systemd, zlib
+Pruebas: —
+Proporciona: dotnet-sdk=11.0, dotnet-sdk-11.0
+Estado SST: [ ]
+
+6. f2fs tools
 Paquete: f2fs-tools
 Repositorio: extra
 Versión: 1.17.0-1
@@ -73,7 +88,7 @@ Pruebas: —
 Proporciona: libf2fs.so=11-64, libf2fs_format.so=10-64
 Estado SST: [ ]
 
-6. firefox i18n tg
+7. firefox i18n tg
 Paquete: firefox-i18n-tg
 Repositorio: extra
 Versión: 162.0.2-1
@@ -88,7 +103,7 @@ Pruebas: —
 Proporciona: firefox-i18n=162.0.2-1
 Estado SST: [ ]
 
-7. fluxbox
+8. fluxbox
 Paquete: fluxbox
 Repositorio: extra
 Versión: 1.3.7+383+g03e5db83-1
@@ -103,7 +118,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-8. gambas3 gb gmp
+9. gambas3 gb gmp
 Paquete: gambas3-gb-gmp
 Repositorio: extra
 Versión: 3.22.2-3
@@ -118,7 +133,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-9. goaccess
+10. goaccess
 Paquete: goaccess
 Repositorio: extra
 Versión: 1.13.1-1
@@ -133,7 +148,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-10. graphite
+11. graphite
 Paquete: graphite
 Repositorio: extra
 Versión: 1:1.3.15-1
@@ -148,7 +163,7 @@ Pruebas: python-fonttools
 Proporciona: libgraphite2.so=3-64
 Estado SST: [ ]
 
-11. grilo plugins
+12. grilo plugins
 Paquete: grilo-plugins
 Repositorio: extra
 Versión: 1:0.3.18-3
@@ -163,7 +178,7 @@ Pruebas: gst-plugins-base, gst-plugins-good, localsearch, python-gobject
 Proporciona: —
 Estado SST: [ ]
 
-12. gsl
+13. gsl
 Paquete: gsl
 Repositorio: extra
 Versión: 2.9-1
@@ -178,10 +193,10 @@ Pruebas: —
 Proporciona: libgsl.so=28-64
 Estado SST: [ ]
 
-13. haskell direct sqlite
+14. haskell direct sqlite
 Paquete: haskell-direct-sqlite
 Repositorio: extra
-Versión: 2.3.29-188
+Versión: 2.3.29-189
 Arquitectura: x86_64
 Descripción: Low-level binding to SQLite3. Includes UTF8 and BLOB support.
 Upstream: https://github.com/IreneKnapp/direct-sqlite
@@ -193,10 +208,10 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-14. haskell persistent sqlite
+15. haskell persistent sqlite
 Paquete: haskell-persistent-sqlite
 Repositorio: extra
-Versión: 2.13.3.0-96
+Versión: 2.13.3.0-97
 Arquitectura: x86_64
 Descripción: Backend for the persistent library using sqlite3
 Upstream: https://www.yesodweb.com/book/persistent
@@ -208,7 +223,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-15. haskell polyparse
+16. haskell polyparse
 Paquete: haskell-polyparse
 Repositorio: extra
 Versión: 1.13.1-3
@@ -223,7 +238,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-16. hevea
+17. hevea
 Paquete: hevea
 Repositorio: extra
 Versión: 2.38-1
@@ -238,7 +253,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-17. jad
+18. jad
 Paquete: jad
 Repositorio: extra
 Versión: 1.5.8e-12
@@ -253,7 +268,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-18. jkqtplotter
+19. jkqtplotter
 Paquete: jkqtplotter
 Repositorio: extra
 Versión: 5.0.0git20251013-2
@@ -268,7 +283,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-19. kdevelop php
+20. kdevelop php
 Paquete: kdevelop-php
 Repositorio: extra
 Versión: 26.12.0-1
@@ -283,7 +298,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-20. lazarus qt5
+21. lazarus qt5
 Paquete: lazarus-qt5
 Repositorio: extra
 Versión: 4.8-2
@@ -298,7 +313,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-21. lib32 alsa plugins
+22. lib32 alsa plugins
 Paquete: lib32-alsa-plugins
 Repositorio: multilib
 Versión: 1.2.12-1
@@ -313,7 +328,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-22. lib32 libelf
+23. lib32 libelf
 Paquete: lib32-libelf
 Repositorio: multilib
 Versión: 0.197-1
@@ -328,7 +343,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-23. libinstpatch
+24. libinstpatch
 Paquete: libinstpatch
 Repositorio: extra
 Versión: 1.1.8-1
@@ -343,7 +358,7 @@ Pruebas: —
 Proporciona: libinstpatch-1.0.so=2-64
 Estado SST: [ ]
 
-24. libportal gtk4
+25. libportal gtk4
 Paquete: libportal-gtk4
 Repositorio: extra
 Versión: 0.11.0-1
@@ -358,7 +373,7 @@ Pruebas: python-dbusmock, python-pytest, xorg-server-xvfb
 Proporciona: libportal-gtk4.so=1-64
 Estado SST: [ ]
 
-25. libqtxdg
+26. libqtxdg
 Paquete: libqtxdg
 Repositorio: extra
 Versión: 4.5.0-2
@@ -373,7 +388,7 @@ Pruebas: xorg-server-xvfb
 Proporciona: libQt6Xdg.so=4-64, libQt6XdgIconLoader.so=4-64
 Estado SST: [ ]
 
-26. libreoffice fresh ka
+27. libreoffice fresh ka
 Paquete: libreoffice-fresh-ka
 Repositorio: extra
 Versión: 26.8.3-1
@@ -388,7 +403,7 @@ Pruebas: —
 Proporciona: libreoffice-ka, libreoffice-fresh-i18n=26.8.3-1
 Estado SST: [ ]
 
-27. libreoffice still lb
+28. libreoffice still lb
 Paquete: libreoffice-still-lb
 Repositorio: extra
 Versión: 26.2.7-1
@@ -403,7 +418,7 @@ Pruebas: —
 Proporciona: libreoffice-lb, libreoffice-still-i18n=26.2.7-1
 Estado SST: [ ]
 
-28. lua luaepnf
+29. lua luaepnf
 Paquete: lua-luaepnf
 Repositorio: extra
 Versión: 0.3-10
@@ -418,7 +433,7 @@ Pruebas: lua-lpeg
 Proporciona: lua-epnf=0.3
 Estado SST: [ ]
 
-29. mpfr
+30. mpfr
 Paquete: mpfr
 Repositorio: core
 Versión: 4.2.2-1
@@ -433,7 +448,7 @@ Pruebas: —
 Proporciona: libmpfr.so=6-64
 Estado SST: [ ]
 
-30. nemo media columns
+31. nemo media columns
 Paquete: nemo-media-columns
 Repositorio: extra
 Versión: 6.8.2-1
@@ -448,7 +463,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-31. opencamlib
+32. opencamlib
 Paquete: opencamlib
 Repositorio: extra
 Versión: 2023.01.11-4
@@ -463,7 +478,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-32. pam mount
+33. pam mount
 Paquete: pam_mount
 Repositorio: extra
 Versión: 2.23-2
@@ -478,7 +493,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-33. pcp pmda nginx
+34. pcp pmda nginx
 Paquete: pcp-pmda-nginx
 Repositorio: extra
 Versión: 7.2.4-1
@@ -493,7 +508,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-34. perl extutils pkgconfig
+35. perl extutils pkgconfig
 Paquete: perl-extutils-pkgconfig
 Repositorio: extra
 Versión: 1.16-15
@@ -508,7 +523,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-35. perl mail domainkeys
+36. perl mail domainkeys
 Paquete: perl-mail-domainkeys
 Repositorio: extra
 Versión: 1.0-9
@@ -523,7 +538,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-36. perl module manifest
+37. perl module manifest
 Paquete: perl-module-manifest
 Repositorio: extra
 Versión: 1.09-2
@@ -538,7 +553,7 @@ Pruebas: perl-test-exception, perl-test-warn
 Proporciona: —
 Estado SST: [ ]
 
-37. perl module runtime conflicts
+38. perl module runtime conflicts
 Paquete: perl-module-runtime-conflicts
 Repositorio: extra
 Versión: 0.003-1
@@ -553,7 +568,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-38. perl parse yapp
+39. perl parse yapp
 Paquete: perl-parse-yapp
 Repositorio: extra
 Versión: 1.21-10
@@ -568,7 +583,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-39. perl ppix quotelike
+40. perl ppix quotelike
 Paquete: perl-ppix-quotelike
 Repositorio: extra
 Versión: 0.024-1
@@ -583,7 +598,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-40. phrase pinyin data
+41. phrase pinyin data
 Paquete: phrase-pinyin-data
 Repositorio: extra
 Versión: 0.20.1-1
@@ -598,7 +613,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-41. python autobahn
+42. python autobahn
 Paquete: python-autobahn
 Repositorio: extra
 Versión: 26.11.2-1
@@ -613,7 +628,7 @@ Pruebas: python-pytest, python-pytest-asyncio
 Proporciona: —
 Estado SST: [ ]
 
-42. python claripy
+43. python claripy
 Paquete: python-claripy
 Repositorio: extra
 Versión: 9.3.7-2
@@ -628,7 +643,7 @@ Pruebas: python-pytest, python-pytest-xdist
 Proporciona: —
 Estado SST: [ ]
 
-43. python cwcwidth
+44. python cwcwidth
 Paquete: python-cwcwidth
 Repositorio: extra
 Versión: 0.1.13-1
@@ -643,7 +658,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-44. python langgraph prebuilt
+45. python langgraph prebuilt
 Paquete: python-langgraph-prebuilt
 Repositorio: extra
 Versión: 1.2.0-1
@@ -658,7 +673,7 @@ Pruebas: pifpaf, postgresql, python-anyio, python-langgraph-checkpoint-postgres,
 Proporciona: —
 Estado SST: [ ]
 
-45. python oauth2client
+46. python oauth2client
 Paquete: python-oauth2client
 Repositorio: extra
 Versión: 4.1.3-12
@@ -673,7 +688,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-46. python pygit2
+47. python pygit2
 Paquete: python-pygit2
 Repositorio: extra
 Versión: 1.21.1-1
@@ -688,7 +703,7 @@ Pruebas: python-pytest
 Proporciona: —
 Estado SST: [ ]
 
-47. python pythran
+48. python pythran
 Paquete: python-pythran
 Repositorio: extra
 Versión: 0.19.0-1
@@ -703,7 +718,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-48. python scapy
+49. python scapy
 Paquete: python-scapy
 Repositorio: extra
 Versión: 2.8.0-1
@@ -718,7 +733,7 @@ Pruebas: graphviz, python-cryptography, python-matplotlib, python-pyx, sox
 Proporciona: —
 Estado SST: [ ]
 
-49. python wn
+50. python wn
 Paquete: python-wn
 Repositorio: extra
 Versión: 1.1.1-1
@@ -733,7 +748,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-50. python xlwt
+51. python xlwt
 Paquete: python-xlwt
 Repositorio: extra
 Versión: 1.3.0-12
@@ -748,7 +763,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-51. qemu hw display virtio gpu pci gl
+52. qemu hw display virtio gpu pci gl
 Paquete: qemu-hw-display-virtio-gpu-pci-gl
 Repositorio: extra
 Versión: 11.2.0-1
@@ -763,7 +778,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-52. read edid
+53. read edid
 Paquete: read-edid
 Repositorio: extra
 Versión: 3.0.2-5
@@ -778,7 +793,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-53. rocs
+54. rocs
 Paquete: rocs
 Repositorio: extra
 Versión: 26.12.0-1
@@ -793,7 +808,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-54. ruby forwardable extended
+55. ruby forwardable extended
 Paquete: ruby-forwardable-extended
 Repositorio: extra
 Versión: 2.6.0-10
@@ -808,7 +823,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-55. ruby introspection
+56. ruby introspection
 Paquete: ruby-introspection
 Repositorio: extra
 Versión: 0.0.4-6
@@ -823,7 +838,7 @@ Pruebas: ruby-rake
 Proporciona: —
 Estado SST: [ ]
 
-56. ruby maxitest
+57. ruby maxitest
 Paquete: ruby-maxitest
 Repositorio: extra
 Versión: 6.2.0-1
@@ -838,7 +853,7 @@ Pruebas: procps-ng, ruby-bundler, ruby-rake, ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-57. ruby nio4r
+58. ruby nio4r
 Paquete: ruby-nio4r
 Repositorio: extra
 Versión: 2.7.5-1
@@ -853,7 +868,7 @@ Pruebas: ruby-bundler, ruby-rake, ruby-rake-compiler, ruby-rspec
 Proporciona: —
 Estado SST: [ ]
 
-58. sniffnet
+59. sniffnet
 Paquete: sniffnet
 Repositorio: extra
 Versión: 1.6.0-1
@@ -868,7 +883,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-59. soapyuhd
+60. soapyuhd
 Paquete: soapyuhd
 Repositorio: extra
 Versión: 0.4.3-1
@@ -883,7 +898,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-60. soundconverter
+61. soundconverter
 Paquete: soundconverter
 Repositorio: extra
 Versión: 4.2.2-1
@@ -898,7 +913,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-61. sunxi tools
+62. sunxi tools
 Paquete: sunxi-tools
 Repositorio: extra
 Versión: 1.4.2-4
@@ -913,7 +928,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-62. systemd ui
+63. systemd ui
 Paquete: systemd-ui
 Repositorio: extra
 Versión: 3-6
@@ -928,7 +943,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-63. tesseract data tgk
+64. tesseract data tgk
 Paquete: tesseract-data-tgk
 Repositorio: extra
 Versión: 2:4.1.0-5
@@ -943,7 +958,7 @@ Pruebas: —
 Proporciona: tessdata
 Estado SST: [ ]
 
-64. ttf zed mono nerd
+65. ttf zed mono nerd
 Paquete: ttf-zed-mono-nerd
 Repositorio: extra
 Versión: 3.5.1-2
@@ -958,7 +973,7 @@ Pruebas: —
 Proporciona: ttf-font-nerd
 Estado SST: [ ]
 
-65. xorg iceauth
+66. xorg iceauth
 Paquete: xorg-iceauth
 Repositorio: extra
 Versión: 1.0.11-1
@@ -973,7 +988,7 @@ Pruebas: —
 Proporciona: —
 Estado SST: [ ]
 
-66. zoxide
+67. zoxide
 Paquete: zoxide
 Repositorio: extra
 Versión: 0.11.0-1

@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell filelock
 Paquete: haskell-filelock
 Repositorio: extra
-Versión: 0.1.1.9-44
+Versión: 0.1.1.9-45
 Arquitectura: x86_64
 Descripción: Portable interface to file locking (flock / LockFileEx)
 Upstream: https://github.com/haskell-pkg-janitors/filelock
@@ -226,7 +226,7 @@ Estado SST: [ ]
 16. haskell generic random
 Paquete: haskell-generic-random
 Repositorio: extra
-Versión: 1.5.0.1-268
+Versión: 1.5.0.1-269
 Arquitectura: x86_64
 Descripción: Generic random generators for QuickCheck
 Upstream: https://github.com/lysxia/generic-random
@@ -241,7 +241,7 @@ Estado SST: [ ]
 17. haskell network uri
 Paquete: haskell-network-uri
 Repositorio: extra
-Versión: 2.6.4.2-217
+Versión: 2.6.4.2-218
 Arquitectura: x86_64
 Descripción: A library for client-side HTTP
 Upstream: https://hackage.haskell.org/package/network-uri
@@ -736,15 +736,15 @@ Estado SST: [ ]
 50. ratspace
 Paquete: ratspace
 Repositorio: extra
-Versión: 0.5.0-1
+Versión: 0.6.0-1
 Arquitectura: x86_64
-Descripción: A terminal-first desktop environment with a built-in multiplexer
+Descripción: A programmable desktop accessible from anywhere
 Upstream: https://ratspace.io
 Licencia: MIT, Apache-2.0
-Dependencias: fontconfig, glibc, libdrm, libgcc, libinput, libxkbcommon, mesa, seatd, systemd-libs, wayland, pixman
-Opcionales: i3status: default status bar provider
+Dependencias: fontconfig, glibc, libdrm, libgcc, libinput, libxkbcommon, mesa, pam, seatd, systemd-libs, wayland, pixman
+Opcionales: i3status: optional status bar provider
 Compilación: cargo, pkgconf
-Pruebas: —
+Pruebas: git
 Proporciona: —
 Estado SST: [ ]
 
