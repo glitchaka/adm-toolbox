@@ -616,15 +616,15 @@ Estado SST: [ ]
 42. python elastic transport
 Paquete: python-elastic-transport
 Repositorio: extra
-Versión: 9.6.0-1
+Versión: 9.6.1-1
 Arquitectura: any
 Descripción: Transport classes and utilities shared among Python Elastic client libraries
 Upstream: https://github.com/elastic/elastic-transport-python
 Licencia: Apache-2.0
-Dependencias: python, python-aiohttp, python-certifi, python-httpx, python-orjson, python-requests, python-sniffio, python-urllib3
-Opcionales: —
+Dependencias: python, python-aiohttp, python-certifi, python-httpx, python-requests, python-sniffio, python-urllib3
+Opcionales: python-meteorjson: faster serialization for large JSON
 Compilación: python-build, python-installer, python-setuptools, python-wheel
-Pruebas: python-pytest, python-pytest-asyncio, python-pytest-httpbin, python-pytest-httpserver, python-pytest-rerunfailures, python-respx, python-trio, python-trustme
+Pruebas: python-meteorjson, python-pytest, python-pytest-asyncio, python-pytest-httpbin, python-pytest-httpserver, python-pytest-rerunfailures, python-respx, python-trio, python-trustme
 Proporciona: —
 Estado SST: [ ]
 

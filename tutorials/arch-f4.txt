@@ -211,7 +211,7 @@ Estado SST: [ ]
 15. haskell coinbase pro
 Paquete: haskell-coinbase-pro
 Repositorio: extra
-Versión: 0.9.3.2-643
+Versión: 0.9.3.2-644
 Arquitectura: x86_64
 Descripción: Client for Coinbase Pro
 Upstream: https://github.com/mdunnio/coinbase-pro#readme
@@ -661,15 +661,15 @@ Estado SST: [ ]
 45. python netcdf4 openmpi
 Paquete: python-netcdf4-openmpi
 Repositorio: extra
-Versión: 1.7.2-5
+Versión: 1.7.6-1
 Arquitectura: x86_64
-Descripción: Python/NumPy interface to the netCDF C library ( version)
+Descripción: Python/NumPy interface to the netCDF C library (openmpi version)
 Upstream: https://unidata.github.io/netcdf4-python
 Licencia: MIT
-Dependencias: python-numpy, python-cftime, python-mpi4py, netcdf-openmpi, python-certifi
+Dependencias: python-numpy, python-cftime, python-mpi4py, netcdf-openmpi, python-certifi, python-packaging
 Opcionales: —
 Compilación: cython, git, python-build, python-installer, python-wheel, python-setuptools, python-setuptools-scm
-Pruebas: —
+Pruebas: python-pytest
 Proporciona: python-netcdf4
 Estado SST: [ ]
 

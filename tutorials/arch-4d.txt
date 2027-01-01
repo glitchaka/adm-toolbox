@@ -781,14 +781,14 @@ Estado SST: [ ]
 53. sequoia chameleon gnupg
 Paquete: sequoia-chameleon-gnupg
 Repositorio: extra
-Versión: 0.13.1-3
+Versión: 0.13.2-1
 Arquitectura: x86_64
 Descripción: A re-implementation and drop-in replacement of gpg and gpgv
 Upstream: https://gitlab.com/sequoia-pgp/sequoia-chameleon-gnupg
 Licencia: GPL-3.0-or-later
-Dependencias: libgcc, glibc, bzip2, libbz2.so=1.0-64, openssl, libcrypto.so=4-64, libssl.so=4-64, sqlite, libsqlite3.so=0-64
+Dependencias: libgcc, glibc, openssl, libcrypto.so=4-64, libssl.so, sqlite, libsqlite3.so=0-64
 Opcionales: —
-Compilación: bzip2, cargo, clang, git, openssl, sqlite
+Compilación: capnproto, cargo, clang, git, openssl, sqlite
 Pruebas: gnupg, sequoia-sq
 Proporciona: —
 Estado SST: [ ]

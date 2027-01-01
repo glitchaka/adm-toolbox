@@ -76,14 +76,14 @@ Estado SST: [ ]
 6. deepin screen recorder
 Paquete: deepin-screen-recorder
 Repositorio: extra
-Versión: 6.7.3-1
+Versión: 6.7.4-1
 Arquitectura: x86_64
 Descripción: Deepin Screen Recorder
 Upstream: https://github.com/linuxdeepin/deepin-screen-recorder
 Licencia: GPL-3.0-or-later
-Dependencias: deepin-qt6integration, deepin-tray-loader, dtk6core, dtk6gui, dtk6widget, dtk6multimedia, qt6-base, qt6-multimedia, qt6-svg, qt6-wayland, deepin-turbo, ffmpeg4.4, libxtst, opencv, dconf, libdrm, libglvnd, libprocps, libxext, libx11, libxfixes, libxinerama, mesa, glibc, libgcc, libstdc++, wayland, hicolor-icon-theme
+Dependencias: deepin-qt6integration, deepin-tray-loader, dtk6core, dtk6gui, dtk6widget, dtk6log, dtk6multimedia, qt6-base, qt6-multimedia, qt6-svg, qt6-wayland, deepin-turbo, ffmpeg4.4, libxtst, opencv, dconf, libdrm, libglvnd, libprocps, libxext, libx11, libxfixes, libxinerama, mesa, glibc, libgcc, libstdc++, wayland, hicolor-icon-theme
 Opcionales: deepin-shortcut-viewer: for shortcut display
-Compilación: git, qt6-tools
+Compilación: git, cmake, qt6-tools
 Pruebas: —
 Proporciona: deepin-screenshot
 Estado SST: [ ]
@@ -166,7 +166,7 @@ Estado SST: [ ]
 12. hotdoc
 Paquete: hotdoc
 Repositorio: extra
-Versión: 0.18.3-1
+Versión: 0.18.4-1
 Arquitectura: x86_64
 Descripción: The tastiest API documentation system
 Upstream: https://github.com/hotdoc/hotdoc

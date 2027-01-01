@@ -526,12 +526,12 @@ Estado SST: [ ]
 36. pnetcdf openmpi
 Paquete: pnetcdf-openmpi
 Repositorio: extra
-Versión: 1.15.1-1
+Versión: 1.15.1-2
 Arquitectura: x86_64
 Descripción: Parallel I/O Library for NetCDF File Access (openmpi version)
 Upstream: https://parallel-netcdf.github.io/
-Licencia: custom
-Dependencias: openmpi, netcdf-openmpi
+Licencia: LicenseRef-PnetCDF
+Dependencias: openmpi, glibc, libgcc, libgfortran, libstdc++
 Opcionales: —
 Compilación: gcc-fortran
 Pruebas: bc

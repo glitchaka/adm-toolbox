@@ -856,14 +856,14 @@ Estado SST: [ ]
 58. yosys
 Paquete: yosys
 Repositorio: extra
-Versión: 0.66-1
+Versión: 0.67-1
 Arquitectura: x86_64
 Descripción: A framework for RTL synthesis
 Upstream: https://yosyshq.net/yosys/
 Licencia: ISC
 Dependencias: abc, bash, glibc, libffi, libgcc, python, protobuf, readline, tcl, zlib, libstdc++
 Opcionales: graphviz: Schematics display support, xdot: Display netlists, yices: default solver for yosys-smtbmc, cvc4: alternative solver for yosys-smtbmc, z3: alternative solver for yosys-smtbmc
-Compilación: boost, git, pybind11, python-cxxheaderparser
+Compilación: boost, cmake, git, pybind11, python-cxxheaderparser
 Pruebas: gmock, iverilog, gtkwave
 Proporciona: —
 Estado SST: [ ]
