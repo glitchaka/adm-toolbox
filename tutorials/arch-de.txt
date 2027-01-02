@@ -16,14 +16,14 @@ Estado SST: [ ]
 2. appmenu glib translator
 Paquete: appmenu-glib-translator
 Repositorio: extra
-Versión: 26.12-1
+Versión: 26.12.1-1
 Arquitectura: x86_64
 Descripción: Application Menu GTK Module
 Upstream: https://gitlab.com/vala-panel-project/vala-panel-appmenu/
 Licencia: LGPL-3.0-only
-Dependencias: gdk-pixbuf2, glib2, glibc, libgcc
-Opcionales: —
-Compilación: git, glib2-devel, gobject-introspection, meson, vala, wayland-protocols
+Dependencias: glib2, glibc, libgcc
+Opcionales: gtk3: GTK+3 module, gtk4: GTK+4 module
+Compilación: git, glib2-devel, gobject-introspection, gtk3, gtk4, meson, vala, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]

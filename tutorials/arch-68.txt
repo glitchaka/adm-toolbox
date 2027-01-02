@@ -1,14 +1,14 @@
 1. appmenu gtk module
 Paquete: appmenu-gtk-module
 Repositorio: extra
-Versión: 26.12-1
+Versión: 26.12.1-1
 Arquitectura: x86_64
 Descripción: Application Menu GTK Module
 Upstream: https://gitlab.com/vala-panel-project/vala-panel-appmenu/
 Licencia: LGPL-3.0-only
-Dependencias: at-spi2-core, bash, cairo, dconf, gdk-pixbuf2, glib2, glibc, gtk3, libgcc, wayland, appmenu-glib-translator
-Opcionales: —
-Compilación: git, glib2-devel, gobject-introspection, meson, vala, wayland-protocols
+Dependencias: at-spi2-core, bash, cairo, gdk-pixbuf2, glib2, glibc, libgcc, wayland, appmenu-glib-translator
+Opcionales: gtk3: GTK+3 module, gtk4: GTK+4 module
+Compilación: git, glib2-devel, gobject-introspection, gtk3, gtk4, meson, vala, wayland-protocols
 Pruebas: —
 Proporciona: —
 Estado SST: [ ]
@@ -256,7 +256,7 @@ Estado SST: [ ]
 18. haskell unagi streams
 Paquete: haskell-unagi-streams
 Repositorio: extra
-Versión: 0.2.7-248
+Versión: 0.2.7-249
 Arquitectura: x86_64
 Descripción: Unagi Chan IO-Streams
 Upstream: https://github.com/bitnomial/unagi-streams
